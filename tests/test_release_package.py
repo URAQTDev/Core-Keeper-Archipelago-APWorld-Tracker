@@ -89,14 +89,14 @@ class ReleasePackageTests(unittest.TestCase):
 
     def test_component_versions_are_aligned(self) -> None:
         self.assertIn(
-            '"world_version": "1.0.1"',
+            '"world_version": "1.1.0"',
             (ROOT / "apworld" / "core_keeper" / "archipelago.json").read_text(encoding="utf-8"),
         )
         self.assertIn(
-            '"package_version": "1.0.1"',
+            '"package_version": "1.1.0"',
             (ROOT / "poptracker" / "manifest.json").read_text(encoding="utf-8"),
         )
-        self.assertEqual("1.0.1", RELEASE.VERSION)
+        self.assertEqual("1.1.0", RELEASE.VERSION)
 
     def test_release_uses_texture_free_tracker_distribution(self) -> None:
         packaging = (ROOT / "tools" / "package_release.py").read_text(encoding="utf-8")

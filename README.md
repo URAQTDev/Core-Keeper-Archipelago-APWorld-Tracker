@@ -15,8 +15,8 @@ Download the files from the
    Launcher. This is also required before creating a Core Keeper options YAML.
 2. Subscribe to **Core Keeper Archipelago** through Core Keeper's in-game
    **Mods** menu.
-3. Optionally install `core_keeper_poptracker_texture_free_1.0.1.zip` in
-   PopTracker, or run `CoreKeeperArchipelago-Tracker-Setup-1.0.1.zip` to create
+3. Optionally install `core_keeper_poptracker_texture_free_1.1.0.zip` in
+   PopTracker, or run `CoreKeeperArchipelago-Tracker-Setup-1.1.0.zip` to create
    the locally textured tracker from your installed Core Keeper files.
 
 The APWorld, mod, and tracker must use the same release version.
@@ -29,7 +29,7 @@ The matching in-game client mod is maintained at
 [Core-Keeper-Archipelago](https://github.com/URAQTDev/Core-Keeper-Archipelago)
 and is installed through Core Keeper's in-game **Mods** menu.
 
-Current public-testing release: `1.0.1`
+Current public-testing release: `1.1.0`
 
 ## Public testing
 

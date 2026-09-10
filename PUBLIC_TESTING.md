@@ -1,6 +1,6 @@
 # Core Keeper Archipelago public testing
 
-Core Keeper Archipelago 1.0.1 is a custom-world community testing release. The
+Core Keeper Archipelago 1.1.0 is a custom-world community testing release. The
 goal of this phase is to establish real play history across different players,
 computers, option sets, and multiworlds before requesting inclusion in the
 official Archipelago distribution.

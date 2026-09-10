@@ -167,4 +167,63 @@ Assert(roomAProvenance.Pending[1001] == 2 && roomAProvenance.Held[1003] == 4
 Assert(restoredProvenance.Get("room-b").Held.Count == 0,
     "reward provenance must remain isolated by AP room");
 
-Console.WriteLine("Client state tests passed.");
+var coreStorage = new CoreRewardStorage { Columns = 2, Capacity = 2 };
+coreStorage.Accept("0:a", 101, 10, true);
+coreStorage.Accept("1:b", 102, 1, false);
+coreStorage.Accept("2:c", 103, 1, false);
+coreStorage.Accept("3:d", 104, 1, false);
+Assert(coreStorage.Slots.Count == 2 && coreStorage.Pending.Count == 2,
+    "a full Core must queue excess rewards without enlarging the chest");
+Assert(!coreStorage.TryTake(0, item => false) && coreStorage.Slots[0].Amount == 10
+    && coreStorage.Pending.Count == 2, "a full player inventory must not consume a Core reward");
+Assert(coreStorage.TryTake(0, item => item.ObjectId == 101 && item.Amount == 10),
+    "pickup must deliver exactly the selected stack");
+Assert(coreStorage.Slots[0].ObjectId == 103 && coreStorage.Pending.Count == 1,
+    "the oldest queued reward must fill the freed slot");
+coreStorage.Accept("0:a", 101, 10, true);
+Assert(coreStorage.Pending.Count == 1 && coreStorage.Slots.All(item => item.ObjectId != 101),
+    "a reconnect must not duplicate a reward that was already collected");
+string coreJson = System.Text.Json.JsonSerializer.Serialize(coreStorage);
+var coreRestored = System.Text.Json.JsonSerializer.Deserialize<CoreRewardStorage>(coreJson)!;
+Assert(coreRestored.Capacity == 2 && coreRestored.Columns == 2
+    && coreRestored.Slots[0].ObjectId == 103 && coreRestored.Pending[0].ObjectId == 104
+    && coreRestored.HasReceipt("0:a"), "restart must preserve Core contents, overflow, layout and receipts");
+Assert(coreRestored.TryTake(1, _ => true) && coreRestored.Slots[1].ObjectId == 104,
+    "overflow must resume after a restart");
+var stacks = new CoreRewardStorage { Columns = 1, Capacity = 1 };
+stacks.Accept("0", 101, 10, true);
+stacks.Accept("1", 101, 15, true);
+Assert(stacks.Slots[0].Amount == 25 && stacks.Pending.Count == 0,
+    "matching stackable rewards must combine even when all slots are occupied");
+stacks.Accept("2", 102, 2, false);
+Assert(stacks.Pending.Count == 2 && stacks.Pending.All(item => item.Amount == 1),
+    "non-stackable rewards must occupy separate slots");
+Assert(!stacks.TryTake(-1, _ => true) && !stacks.TryTake(99, _ => true),
+    "invalid UI slot selections must leave the inventory unchanged");
+Assert(new CoreRewardStorage { Columns = 1, Capacity = 1 }.Slots.Count == 0,
+    "separate room inventories must not share storage");
+Console.WriteLine("Client state tests passed, including Core reward storage and restart coverage.");
+
+var nativeCore = new CoreRewardStorage { Columns = 2, Capacity = 2 };
+nativeCore.Accept("native-0", 101, 10, true);
+nativeCore.Accept("native-1", 102, 1, false);
+nativeCore.Accept("native-2", 103, 1, false);
+Assert(nativeCore.ReconcileWithdrawals(new[] {
+    new CoreRewardStack { ObjectId = 101, Amount = 6, Stackable = true },
+    new CoreRewardStack { ObjectId = 102, Amount = 1, Stackable = false },
+}, out var withdrawn) && withdrawn[101] == 4 && nativeCore.Pending.Count == 1,
+    "native partial-stack pickup must preserve the remaining stack and queued items");
+Assert(!nativeCore.ReconcileWithdrawals(new[] {
+    new CoreRewardStack { ObjectId = 101, Amount = 7, Stackable = true },
+    new CoreRewardStack { ObjectId = 102, Amount = 1, Stackable = false },
+}, out _) && nativeCore.Slots[0].Amount == 6, "native deposits must not enter the durable Core bank");
+Assert(nativeCore.ReconcileWithdrawals(new[] {
+    new CoreRewardStack { ObjectId = 102, Amount = 1, Stackable = false },
+    new CoreRewardStack { ObjectId = 101, Amount = 6, Stackable = true },
+}, out var sorted) && sorted.Count == 0, "native sorting must preserve totals without creating pickup provenance");
+Assert(nativeCore.ReconcileWithdrawals(new[] {
+    new CoreRewardStack(),
+    new CoreRewardStack { ObjectId = 101, Amount = 6, Stackable = true },
+}, out var taken) && taken[102] == 1 && nativeCore.Slots[0].ObjectId == 103,
+    "native pickup must refill the vacated slot from overflow");
+Console.WriteLine("Native Core inventory reconciliation tests passed.");

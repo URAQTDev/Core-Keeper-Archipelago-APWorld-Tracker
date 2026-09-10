@@ -339,6 +339,16 @@ class PreventPriorityInOptionalChecks(Toggle):
     default = 1
 
 
+class CoreRewards(Toggle):
+    """
+    AP sent rewards are held by the Core until player pickup.
+    Access rewards by right-clicking the Core.
+    """
+
+    display_name = "Core Rewards"
+    default = 1
+
+
 class InfiniteMerchantStock(Toggle):
     """Restocks currently available merchant offers to their normal maximum."""
     display_name = "Infinite Merchant Stock"
@@ -842,6 +852,7 @@ class CoreKeeperOptions(PerGameCommonOptions):
     death_link: DeathLink
     skill_xp_multiplier: SkillXpMultiplier
     infinite_merchant_stock: InfiniteMerchantStock
+    core_rewards: CoreRewards
     merchant_sells_crown_summon: MerchantSellsCrownSummon
     early_repair_and_salvage: EarlyRepairAndSalvage
     prevent_priority_in_optional_checks: PreventPriorityInOptionalChecks
@@ -937,6 +948,7 @@ option_groups = [
     ]),
     OptionGroup("Game Options", [DeathLink]),
     OptionGroup("Quality of Life", [
+        CoreRewards,
         SkillXpMultiplier,
         InfiniteMerchantStock,
         MerchantSellsCrownSummon,

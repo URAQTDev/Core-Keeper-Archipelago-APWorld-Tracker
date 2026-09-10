@@ -12,11 +12,36 @@ class RuntimeHookContractTests(unittest.TestCase):
         queue_method = connection.split("public void QueueLocationCheck", 1)[1].split(
             "private void SetGoalAchieved", 1
         )[0]
-        self.assertIn("if (!HasRoomScope(roomKey))", queue_method)
+        self.assertIn("if (!HasRoomScope(roomKey) || !Volatile.Read(ref enabledLocations).Contains(locationId))", queue_method)
         self.assertLess(
-            queue_method.index("if (!HasRoomScope(roomKey))"),
+            queue_method.index("if (!HasRoomScope(roomKey) || !Volatile.Read(ref enabledLocations).Contains(locationId))"),
             queue_method.index("pendingChecks.Add(locationId)"),
         )
+
+    def test_offline_checks_are_visible_durable_and_wake_reconnect(self) -> None:
+        connection = (ROOT / "client" / "ArchipelagoConnection.cs").read_text(encoding="utf-8")
+        queue_method = connection.split("public void QueueLocationCheck", 1)[1].split(
+            "private void SetGoalAchieved", 1
+        )[0]
+        self.assertLess(queue_method.index("PersistPendingChecks()"),
+                        queue_method.index("FlushChecksOrReconnectAsync(current!"))
+        self.assertIn("(queued offline)", queue_method)
+        self.assertIn("bool appearsConnected", queue_method)
+        self.assertLess(queue_method.index("notify("),
+                        queue_method.index("FlushChecksOrReconnectAsync(current"))
+        guarded_flush = connection.split("private async Task FlushChecksOrReconnectAsync", 1)[1].split(
+            "private async Task FlushChecksAsync", 1
+        )[0]
+        self.assertIn("await FlushChecksAsync(current)", guarded_flush)
+        self.assertIn("await SafeDisconnectAsync(current)", guarded_flush)
+        socket_error = connection.split("private void OnSocketError", 1)[1].split(
+            "private async Task FlushChecksOrReconnectAsync", 1
+        )[0]
+        self.assertIn("SignalReconnect(source)", socket_error)
+        self.assertIn("Interlocked.CompareExchange(ref session, null, source)", socket_error)
+        self.assertIn("Unhook(source)", socket_error)
+        self.assertIn("MaxMainThreadActionsPerUpdate", connection)
+        self.assertIn("ReferenceEquals(session, source)", socket_error)
 
     def test_world_entry_inventory_is_checked_after_warmup(self) -> None:
         inventory = (ROOT / "client" / "Runtime" / "NaturalInventoryObserver.cs").read_text(
@@ -174,7 +199,7 @@ class RuntimeHookContractTests(unittest.TestCase):
         self.assertIn("target.MessageLog.OnMessageReceived += OnMessageReceived", connection)
         self.assertIn("message is not ItemSendLogMessage", connection)
         self.assertIn("itemMessage.IsRelatedToActivePlayer", connection)
-        self.assertIn('itemMessage.Item.LocationDisplayName', connection)
+        self.assertNotIn('itemMessage.Item.LocationDisplayName', connection)
         self.assertIn('HarmonyLib.AccessTools.Method(typeof(ChatWindow), "RenderText"', entry)
         self.assertIn("Manager.saves.SetObjectAsDiscovered", entry)
         self.assertIn("markRewardDiscovered(objectId);", rewards)
@@ -462,17 +487,14 @@ class RuntimeHookContractTests(unittest.TestCase):
         self.assertIn("text.style.supportColorTags = true", entry)
         self.assertIn("EnableReceivedColorTags", entry)
         self.assertIn("ApColoredGlyphFade", entry)
-        self.assertIn("color.a *= alpha", entry)
-        self.assertIn("text.SetOutlineColor(outlineColor)", entry)
-        self.assertIn("alpha <= 0.001f", entry)
-        self.assertIn("? (PugTextStyle.Outline)0", entry)
-        self.assertIn("text.glyphs[index].color = color", entry)
-        self.assertIn("nativeFade?.ResetEffect(rewind: true)", entry)
-        self.assertIn("nativeFade?.FadeOut()", entry)
-        self.assertNotIn("NativeCurrent.SetValue(nativeFade, visibleAlpha)", entry)
-        self.assertIn("Time.unscaledDeltaTime", entry)
-        self.assertIn("nativeFade.fadeOutCurve.Evaluate", entry)
+        self.assertIn("ApplyNativeTempColor", entry)
+        self.assertIn("glyphColorOverrides", entry)
+        self.assertIn("baseColors[glyph].a * nativeColor.a", entry)
+        self.assertIn("glyph.color = color", entry)
+        self.assertNotIn("nativeFade?.ResetEffect(rewind: true)", entry)
         self.assertNotIn("gameObject.SetActive(false)", entry.split("internal sealed class ApColoredGlyphFade", 1)[1])
+        self.assertIn("Dictionary<SpriteRenderer, UnityEngine.Color>", entry)
+        self.assertIn("liveTaggedGlyphs", entry)
 
     def test_native_discovery_messages_are_suppressed_at_their_actual_entrypoint(self) -> None:
         hooks = (ROOT / "client" / "Runtime" / "RuntimeHooks.cs").read_text(
@@ -492,7 +514,7 @@ class RuntimeHookContractTests(unittest.TestCase):
         self.assertIn('self ? "EE00EEFF" : "FAFAD2FF"', connection)
         self.assertIn("ColorizePlayerName(itemMessage.Sender.Name)", connection)
         self.assertIn("ColorizePlayerName(itemMessage.Receiver.Name)", connection)
-        self.assertIn('itemMessage.Item.LocationDisplayName', connection)
+        self.assertNotIn('itemMessage.Item.LocationDisplayName', connection)
 
     def test_ap_feed_item_names_use_official_classification_colors(self) -> None:
         connection = (ROOT / "client" / "ArchipelagoConnection.cs").read_text(

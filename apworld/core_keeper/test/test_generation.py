@@ -42,6 +42,7 @@ class TestMainVersionSlice(CoreKeeperTestBase):
         self.assertEqual(10, len(slot_data["enabled_licenses"]))
         self.assertEqual(3.0, slot_data["skill_xp_multiplier"])
         self.assertFalse(slot_data["skill_points"])
+        self.assertTrue(slot_data["core_rewards"])
         for key in (
             "soul_seeker_cache", "titan_breath_cache", "phantom_spark_cache",
             "rune_song_cache", "credence_of_ruin_cache", "stormbringer_cache",
@@ -1378,3 +1379,17 @@ class TestDeathLinkKeepInventory(CoreKeeperTestBase):
 
     def test_slot_data_enables_keep_inventory_mode(self) -> None:
         self.assertEqual(2, self.world.fill_slot_data()["death_link"])
+
+
+class TestCoreRewards(CoreKeeperTestBase):
+    options = {"core_rewards": True}
+
+    def test_core_rewards_enabled_in_slot_data(self) -> None:
+        self.assertIs(self.world.fill_slot_data()["core_rewards"], True)
+
+
+class TestCoreRewardsDisabled(CoreKeeperTestBase):
+    options = {"core_rewards": False}
+
+    def test_core_rewards_can_be_disabled(self) -> None:
+        self.assertIs(self.world.fill_slot_data()["core_rewards"], False)

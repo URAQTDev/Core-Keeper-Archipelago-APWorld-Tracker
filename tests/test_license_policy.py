@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import ast
 import json
 import unittest
 from pathlib import Path
@@ -58,10 +59,8 @@ class LicensePolicyTests(unittest.TestCase):
         options = (ROOT / "apworld" / "core_keeper" / "options.py").read_text(
             encoding="utf-8"
         )
-        self.assertIn(
-            'class PouchWorkbenchLicense(LicenseToggle): display_name = "Pouch Workbench License"; default = 0',
-            options,
-        )
+        self.assertIn("class PouchWorkbenchLicense(LicenseToggle):", options)
+        self.assertIn('display_name = "Pouch Workbench License"', options)
         self.assertLess(
             options.index('OptionGroup("Rewards (Licenses)"'),
             options.index('OptionGroup("Rewards (Items)"'),
@@ -89,6 +88,18 @@ class LicensePolicyTests(unittest.TestCase):
         ]
         positions = [dataclass_body.index(f"    {option_name}:") for option_name in expected]
         self.assertEqual(sorted(positions), positions)
+
+    def test_every_license_option_has_reviewer_visible_help_text(self) -> None:
+        options_path = ROOT / "apworld" / "core_keeper" / "options.py"
+        module = ast.parse(options_path.read_text(encoding="utf-8"))
+        license_classes = [
+            node
+            for node in module.body
+            if isinstance(node, ast.ClassDef)
+            and any(isinstance(base, ast.Name) and base.id == "LicenseToggle" for base in node.bases)
+        ]
+        self.assertEqual(29, len(license_classes))
+        self.assertTrue(all(ast.get_docstring(node) for node in license_classes))
 
 
 if __name__ == "__main__":

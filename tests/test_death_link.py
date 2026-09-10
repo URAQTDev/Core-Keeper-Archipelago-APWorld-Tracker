@@ -21,7 +21,8 @@ class DeathLinkTests(unittest.TestCase):
         self.assertIn("EnableDeathLink", connection)
         self.assertIn("SendDeathLink", connection)
         self.assertIn("HealthCD", controller)
-        self.assertIn("PlayerState.DeathStateCD", controller)
+        self.assertIn("HasAnyState(PlayerState.PlayerStateEnum.Death)", controller)
+        self.assertNotIn("GetComponentData<PlayerState.DeathStateCD>", controller)
         self.assertIn("CharacterType.Casual", controller)
         self.assertIn("suppressOutgoingDeath", controller)
 

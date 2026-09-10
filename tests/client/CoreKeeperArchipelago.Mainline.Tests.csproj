@@ -7,6 +7,7 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="..\..\client\State\CoreRewardStorage.cs" Link="CoreRewardStorage.cs" />
     <Compile Include="..\..\client\State\PendingLocationChecks.cs" Link="PendingLocationChecks.cs" />
     <Compile Include="..\..\client\State\ReceivedItemCursor.cs" Link="ReceivedItemCursor.cs" />
     <Compile Include="..\..\client\State\ReconnectBackoff.cs" Link="ReconnectBackoff.cs" />

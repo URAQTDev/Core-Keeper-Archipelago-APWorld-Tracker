@@ -1,0 +1,3 @@
+806df1152d0385ac365bd2e59e42f9d946c83f511c1e823d1b4b35c759609a2d  CoreKeeperArchipelago-Tracker-Setup-1.1.0.zip
+b7856130db766ec6780236b40d18f0c26cbee0bf22b317f17eb0acd94a1176d7  core_keeper.apworld
+6efe5febd377b5a7946d0cf20c55e88156160307ee3cf7654f5519a6cdb45e9c  core_keeper_poptracker_texture_free_1.1.0.zip

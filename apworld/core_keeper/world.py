@@ -236,6 +236,7 @@ class CoreKeeperWorld(World):
             ),
             "prevent_priority_in_sanity": bool(self.options.prevent_priority_in_sanity),
             "infinite_merchant_stock": bool(self.options.infinite_merchant_stock),
+            "core_rewards": bool(self.options.core_rewards),
             "merchant_sells_crown_summon": bool(self.options.merchant_sells_crown_summon),
             "randomize_enemies": False,
             "randomizer_difficulty": 0,
