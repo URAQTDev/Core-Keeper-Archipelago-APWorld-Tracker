@@ -56,7 +56,7 @@ CHECK_ORDER_OVERRIDES = {
         "collect_dodo_egg", "collect_paradise_fruit_basket", "collect_pewpaya",
         "collect_pinegrapple", "collect_splendid_amalgam", "collect_sunrice",
         "collect_lunacorn", "collect_atlantean_worm_heart",
-        "collect_glowing_mushroom", "collect_oblidra_heart",
+        "collect_glowing_mushroom", "collect_oblidra_heart", "collect_moorshroom", "collect_orex_truffle",
     ],
     "unique_materials": [
         "collect_crystal_skull_shard", "collect_clear_gemstone", "collect_chipped_blade",
@@ -80,7 +80,7 @@ CHECK_ORDER_OVERRIDES = {
     ],
     "cattle_mutilation": [
         "slay_strolly_poly", "slay_moolin", "slay_bambuck", "slay_kelple",
-        "slay_dodo", "slay_drohmble", "slay_crystal_snail",
+        "slay_dodo", "slay_drohmble", "slay_crystal_snail", "slay_orex",
     ],
 }
 

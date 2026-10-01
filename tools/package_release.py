@@ -9,7 +9,7 @@ import zipfile
 from pathlib import Path
 
 
-VERSION = "1.1.0"
+VERSION = "1.2.0-rc.2"
 ZIP_TIME = (1980, 1, 1, 0, 0, 0)
 
 

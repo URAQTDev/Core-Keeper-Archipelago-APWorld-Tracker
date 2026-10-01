@@ -21,6 +21,8 @@ jobs:
         run: >-
           gh release create "$GITHUB_REF_NAME"
           release-assets/*
+          --prerelease
+          --latest=false
           --verify-tag
           --title "Core Keeper Archipelago APWorld and Tracker ${GITHUB_REF_NAME#v}"
           --notes-file RELEASE_NOTES.md

@@ -53,7 +53,7 @@ class PolicyTests(unittest.TestCase):
         item_rewards = groups[groups.index('OptionGroup("Rewards (Items)"'):groups.index('OptionGroup("Rewards (Caches)"')]
         cache_rewards = groups[groups.index('OptionGroup("Rewards (Caches)"'):groups.index('OptionGroup("Quality of Life"')]
         self.assertIn("        RewardArmor,", item_rewards)
-        legendary_classes = ["SoulSeekerCache", "TitanBreathCache", "PhantomSparkCache", "RuneSongCache", "CredenceOfRuinCache", "StormbringerCache"]
+        legendary_classes = ["SoulSeekerCache", "TitanBreathCache", "PhantomSparkCache", "RuneSongCache", "CredenceOfRuinCache", "StormbringerCache", "VeilCruxCache"]
         positions = [cache_rewards.index(f"        {name},") for name in legendary_classes]
         self.assertEqual(sorted(positions), positions)
         self.assertLess(cache_rewards.index("        EmptyCacheWeight,"), positions[0])

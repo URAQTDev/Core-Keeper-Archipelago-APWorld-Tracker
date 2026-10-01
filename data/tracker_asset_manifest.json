@@ -12983,133 +12983,133 @@
     },
     {
       "check_key": "slay_moolin",
-      "sprite_name": "lootsprites_creative_mode_212",
+      "sprite_name": "cow_icon",
       "unity_object_type": "ObjectInfo.icon",
       "source": "local_game_creature_icon/Cow:0",
-      "source_sha256": "2dd770d8148228e31a9b50b533beb75f95fbed395d407c44ca94722d60e9567c",
+      "source_sha256": "1f1a7223093daf65d215bf64b83275a013ebf1b7032fd866ca38f4a79da4382d",
       "usage_status": "verified_exact_game_creature_loot_sprite",
       "outputs": {
         "checked": {
           "path": "slay_moolin_checked.png",
-          "sha256": "13260e1059a19536cdb2bef98f2d13f26b590bfb7e836532fb6d0df2658b8662"
+          "sha256": "c421d5669ba699e2d5010518b3ab4401228343e5312329ea55ea7029dbc17588"
         },
         "unchecked": {
           "path": "slay_moolin_unchecked.png",
-          "sha256": "b8662ed6adfdc664e1105ef3816b1ed8d3b3d04356768dacb4a831af94ff2652"
+          "sha256": "bfc7d9e83931554fdb47d78b0ed1449a6beedf00c7f03419f5b0ea793e106b39"
         },
         "unavailable": {
           "path": "slay_moolin_unavailable.png",
-          "sha256": "5166af9c85c037ccf7c438bc94562e89549c9fc78972f636066da00d39c9c175"
+          "sha256": "1af01a68a568d3fe2a42b6a5e49488756b032e5fb57433ee2497dd51e0ed3b92"
         }
       }
     },
     {
       "check_key": "slay_bambuck",
-      "sprite_name": "lootsprites_creative_mode_213",
+      "sprite_name": "goat_icon",
       "unity_object_type": "ObjectInfo.icon",
       "source": "local_game_creature_icon/Goat:0",
-      "source_sha256": "b18d340f6ba71d152a581ca03822e88e6983f4e09c0087db15a6d7975fca6427",
+      "source_sha256": "0d3c7506dde1ea1cff9b2f381970a9a09dcce279feb20a6f28aa3a8d7cfc5525",
       "usage_status": "verified_exact_game_creature_loot_sprite",
       "outputs": {
         "checked": {
           "path": "slay_bambuck_checked.png",
-          "sha256": "d6d17c3cdd3a4d92ae23b28723c1295e46ee184d84ef0fe91db2b9c571636c34"
+          "sha256": "239701265978a1b2131dfb9b90b76b7443928f220153d3199b567ef59256820c"
         },
         "unchecked": {
           "path": "slay_bambuck_unchecked.png",
-          "sha256": "03b4875dc3499946de1913ca3254f09f7f73c895e78a668eed2fda9835077147"
+          "sha256": "a266e01ca81848f7b9afc771b1f2ab774f2473ea4c6b842206c22bffbadef8f6"
         },
         "unavailable": {
           "path": "slay_bambuck_unavailable.png",
-          "sha256": "490a2e431cf3cd7abcc41eadcdabf485bf8ef7de2f193d90454e5d38fb2eac09"
+          "sha256": "d03e017d0f0d1c30384537afdda2498559a69d3e126eba4c2c977c0acc74f9c5"
         }
       }
     },
     {
       "check_key": "slay_strolly_poly",
-      "sprite_name": "lootsprites_creative_mode_214",
+      "sprite_name": "rolyPoly_icon",
       "unity_object_type": "ObjectInfo.icon",
       "source": "local_game_creature_icon/RolyPoly:0",
-      "source_sha256": "0428933812cbe304d0b85c62d7b21a8a9849954b18215c7b99c0535f48eac2f1",
+      "source_sha256": "fc65a92aecb39966fc5df2b0d32dfdab045787bb5cd299c7e233f0e2b12eb92e",
       "usage_status": "verified_exact_game_creature_loot_sprite",
       "outputs": {
         "checked": {
           "path": "slay_strolly_poly_checked.png",
-          "sha256": "b7e447501861e5ea47bca691c6c93166af7dff197db594cace139f4a5c9ab278"
+          "sha256": "cc3c57f7e5d3bd74c8f28b6289c01415e565c3a994d976a16940f3b3389b9e0f"
         },
         "unchecked": {
           "path": "slay_strolly_poly_unchecked.png",
-          "sha256": "af68255070c19a6c8c09fe8f4c1a9786870882976be0c0e8f4c48e3ec7c00962"
+          "sha256": "4e6d659c90d364afc1a2f75cebb30683ffca84e58308030c1778551aa0668ce2"
         },
         "unavailable": {
           "path": "slay_strolly_poly_unavailable.png",
-          "sha256": "1ddbd9f7f03c99ebc5a57d55ff73795338282fe7f1b68b42a9a00836dd3d278a"
+          "sha256": "5604d22bacdcd8b8cb207e8e9403af961ff9adbc7d18c6ff6b4357eaa20ff9c0"
         }
       }
     },
     {
       "check_key": "slay_kelple",
-      "sprite_name": "lootsprites_creative_mode_230",
+      "sprite_name": "turtle_icon",
       "unity_object_type": "ObjectInfo.icon",
       "source": "local_game_creature_icon/Turtle:0",
-      "source_sha256": "4a57b691835331910f02e078a8da1b336a1eaa6285c2c082e745b50cd3971079",
+      "source_sha256": "d4e0eb587e76051ef361c7bd6e5c73a6a8054c1aac09d2e6370b6bc96a2f911d",
       "usage_status": "verified_exact_game_creature_loot_sprite",
       "outputs": {
         "checked": {
           "path": "slay_kelple_checked.png",
-          "sha256": "89c0c0fe2a34e669cf26f76c996875f0ef2cd547018f52a8150f797cbce74570"
+          "sha256": "c3ade99f2e946696091e6627d8036dc827de465604cb652ec03084e4b9b374b1"
         },
         "unchecked": {
           "path": "slay_kelple_unchecked.png",
-          "sha256": "22468f975df5dcdd0b7f20d7d8a1074c53a9fe90bdb1b95d1dcf60f88728771d"
+          "sha256": "9b8c4e2f68771250df5ac322c23f0e5e94ad45bde9ca5d0c7fb3aa581820860c"
         },
         "unavailable": {
           "path": "slay_kelple_unavailable.png",
-          "sha256": "3c4d0f17b5a5eca3068c077f4f24dd214e74b3a5abeeb43943fe03943c98a623"
+          "sha256": "5fb4446467727f6910f6221fbc25861b55f6b894821d63ee2e48acf49c2fa24b"
         }
       }
     },
     {
       "check_key": "slay_dodo",
-      "sprite_name": "lootsprites_creative_mode_248",
+      "sprite_name": "dodo_icon",
       "unity_object_type": "ObjectInfo.icon",
       "source": "local_game_creature_icon/Dodo:0",
-      "source_sha256": "d43172eda04f76ef288ce1b3f3026e34be1f81580f76a34b48d205bd6310b522",
+      "source_sha256": "e134197f10daafff8e07456112d1d1e994ed98227ca2f3d34710fcf74e059c13",
       "usage_status": "verified_exact_game_creature_loot_sprite",
       "outputs": {
         "checked": {
           "path": "slay_dodo_checked.png",
-          "sha256": "b6705ff2cdd2dd54518562ea432eccb56207a09fc15bee9ec876e60965b94db7"
+          "sha256": "68249326be35a0002c69c2d8c0912927e49e389708f307ff7f55f27ecabba9a8"
         },
         "unchecked": {
           "path": "slay_dodo_unchecked.png",
-          "sha256": "4998694d027cb80a88cc8fac6e771848fafe7fe661af6f3a3043020fb7bb3cc4"
+          "sha256": "c4d6d10a66a3a20e5cda6f167492ef445a783735ecf346b8b67df06a964e47c8"
         },
         "unavailable": {
           "path": "slay_dodo_unavailable.png",
-          "sha256": "7844a79f51a922332781a951be02101fa9b8439fabb6379d95847eff06868cc0"
+          "sha256": "727420a460896a22678ae8eae1eb25a4f15f5d4777e2b648d89a4c370bfac498"
         }
       }
     },
     {
       "check_key": "slay_drohmble",
-      "sprite_name": "lootsprite_camel",
+      "sprite_name": "camel_icon",
       "unity_object_type": "ObjectInfo.icon",
       "source": "local_game_creature_icon/Camel:0",
-      "source_sha256": "9dd097922aeb61b45d517767d79d247954238cf3087912301834fa2faef6c140",
+      "source_sha256": "a81ec7fb3b518bd52618ce2614ba36ebf72e4725e7bd6e54d3cdc7034f2ed23d",
       "usage_status": "verified_exact_game_creature_loot_sprite",
       "outputs": {
         "checked": {
           "path": "slay_drohmble_checked.png",
-          "sha256": "321a813fc96ed8869d9b42038967a57198336fe93098f0f9aeaf46559becb07b"
+          "sha256": "d102eca6328bf09f8fa8429b696955c52380efd4e3f0fe3d1b2a6bd56838e5cf"
         },
         "unchecked": {
           "path": "slay_drohmble_unchecked.png",
-          "sha256": "04c06526d5c51fe45371af45f1a921869383c1325e2e5e5345f803df909c540a"
+          "sha256": "e9c421636251ae144c08d25a070b483dbe84ef5b7356e52902804a6402289fcf"
         },
         "unavailable": {
           "path": "slay_drohmble_unavailable.png",
-          "sha256": "3e9153a9bb83219fb614c835fe804623664dca69d57c69fe01480c62c7a34ebc"
+          "sha256": "abad06ae988b057fff94487c2ebe3a34e7aa24995c8a158a139c6803ea6ff146"
         }
       }
     },
@@ -23499,11 +23499,11 @@
     },
     {
       "check_key": "hatch_electro_pet",
-      "sprite_name": "pet_electropest_icon",
+      "sprite_name": "ElectroPest_icon",
       "unity_object_type": "ObjectInfo.icon",
       "source": "local_game_object_icon/PetElectric:0",
-      "source_sha256": "56de7ce81728268d8e86bd03c2c7ce4d1f6e951f2c326b19cc6a434c3c279e78",
-      "usage_status": "verified_exact_local_game_object_icon",
+      "source_sha256": "0e08d664d1ad3acdbcd4132a2e468add05a4873ae2ef187de5a589bf3147fb6c",
+      "usage_status": "verified_exact_local_game_pet_skin_gradient",
       "outputs": {
         "checked": {
           "path": "hatch_electro_pet_checked.png",
@@ -23854,8 +23854,8 @@
       "sprite_name": "parasite_icon",
       "unity_object_type": "ObjectInfo.icon",
       "source": "local_game_object_icon/PetMagic:0",
-      "source_sha256": "722af9905de2947aed542c5fd2bd8d003c8b453d63074917b725fd817fef0936",
-      "usage_status": "verified_exact_local_game_object_icon",
+      "source_sha256": "166f515527fe9cd423e28284c27c5ef7453e843db049224deff8268c75ed8e27",
+      "usage_status": "verified_exact_local_game_pet_skin_gradient",
       "outputs": {
         "checked": {
           "path": "hatch_arcane_symbiote_checked.png",
@@ -24528,6 +24528,1480 @@
         "unavailable": {
           "path": "collect_void_larvlet_unavailable.png",
           "sha256": "a22a7a5b976e4543f83a7348ac2a973bd8e1ec486567f94909a1bb153308f727"
+        }
+      }
+    },
+    {
+      "check_key": "collect_hookshot",
+      "sprite_name": "lootsprite_grapplingHookLowTier",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/GrapplingHook:0",
+      "source_sha256": "d9cd2204d0bc04a3375c99678892f03064e739b9299f9d73006bfb36006dfcfe",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_hookshot_checked.png",
+          "sha256": "f0021f59be5dc648787850137120677859a956941f9608e60d740a61f62f7fae"
+        },
+        "unchecked": {
+          "path": "collect_hookshot_unchecked.png",
+          "sha256": "fea3d615d5f888fed8ff8d12b08d4196dc27b83c7ff80f2a1759df8003d98086"
+        },
+        "unavailable": {
+          "path": "collect_hookshot_unavailable.png",
+          "sha256": "2bbf30e27e3744978a6755e10e2e82005a76f26277cf714a2b126ca7aa76de00"
+        }
+      }
+    },
+    {
+      "check_key": "collect_gilded_hookshot",
+      "sprite_name": "lootsprite_grapplingHookHighTier",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/StrongGrapplingHook:0",
+      "source_sha256": "e9a0865577323fe25bc0689f770c7db28f581435a90f4b1fe7da3499096dbead",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_gilded_hookshot_checked.png",
+          "sha256": "a0318a5203e47a49c40ecc7e68d7dec7ae97f26e9a806176390717c88a11462d"
+        },
+        "unchecked": {
+          "path": "collect_gilded_hookshot_unchecked.png",
+          "sha256": "1126e88d760ac5e8154a50e5ecde4bc001cc622a6db094ecf44e3ec1578c03da"
+        },
+        "unavailable": {
+          "path": "collect_gilded_hookshot_unavailable.png",
+          "sha256": "0a100859bb059c2f04796b85efa00c705bcb18c96c6cc9af8d75bda4d285ec24"
+        }
+      }
+    },
+    {
+      "check_key": "collect_withered_scepter",
+      "sprite_name": "lootsprite_scepterWood",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/BasicScepter:0",
+      "source_sha256": "1cb2c49fa964d5af99150ccba0e106d056ab261b8340bec86b277913de2ff4b3",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_withered_scepter_checked.png",
+          "sha256": "b97943bcd8816bc7e2d59db921020ac637cf7c420661849fd114d6d9ce021004"
+        },
+        "unchecked": {
+          "path": "collect_withered_scepter_unchecked.png",
+          "sha256": "de088a5a4719435bca95b005a62fe95f5c959fa21898acffc18f4071f61bd8cc"
+        },
+        "unavailable": {
+          "path": "collect_withered_scepter_unavailable.png",
+          "sha256": "723f94b4262f6b40f5da6a3e4eca655efc49313f594f32f7c5b34e8468767910"
+        }
+      }
+    },
+    {
+      "check_key": "collect_runestone_scepter",
+      "sprite_name": "lootsprite_scepterStone",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/StoneScepter:0",
+      "source_sha256": "da590bc8d16979f3dfa9da8b8b0c9866d5b7b599e20bb3e0a1251fe6d51a39cb",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_runestone_scepter_checked.png",
+          "sha256": "da667998cbea585a4b28a9f266abd54765e929164c016308d935ccdeed322208"
+        },
+        "unchecked": {
+          "path": "collect_runestone_scepter_unchecked.png",
+          "sha256": "9ea46c2d2e056cc7192ac800e9b57151a86d1d1ac550967dd066de1221b4ac76"
+        },
+        "unavailable": {
+          "path": "collect_runestone_scepter_unavailable.png",
+          "sha256": "43b21c3ea154124821aab8606bb5773281271e1a01f9ec2c2c40a8fcce656c79"
+        }
+      }
+    },
+    {
+      "check_key": "collect_blightbloom_scepter",
+      "sprite_name": "lootsprite_scepterBulb",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/NatureScepter:0",
+      "source_sha256": "b9db97435e34b1812b06db43219282d17944668ff227e3a6e2d2ef08839452dd",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_blightbloom_scepter_checked.png",
+          "sha256": "b76f947cabec399c55afcf8c71736ccfb0e50e1c0528ad5b5aaffa1bb42b60dd"
+        },
+        "unchecked": {
+          "path": "collect_blightbloom_scepter_unchecked.png",
+          "sha256": "183cf57eeffeca1e3372453b8b1f366f638f31b8872f8b72e4e74b2c9f210a9d"
+        },
+        "unavailable": {
+          "path": "collect_blightbloom_scepter_unavailable.png",
+          "sha256": "aaea8ecbd34d552caa9ae336f2a21abacf3188b19a187b6724987cb103bb3916"
+        }
+      }
+    },
+    {
+      "check_key": "collect_abyssal_scepter",
+      "sprite_name": "lootsprite_scepterCoral",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/SeaScepter:0",
+      "source_sha256": "88d318b99e74050c77a2c9ac81a5de273f595eaf13863381fa0da6bc7110651c",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_abyssal_scepter_checked.png",
+          "sha256": "ee086753d5589394a83bcd76a027e9d85cc0cdc2a3f89a369ca4a43f00e6d028"
+        },
+        "unchecked": {
+          "path": "collect_abyssal_scepter_unchecked.png",
+          "sha256": "d16144dcc1e97f27927f3e72c038fa3efa95b12ad4d5d97308ef3a62bf447fc5"
+        },
+        "unavailable": {
+          "path": "collect_abyssal_scepter_unavailable.png",
+          "sha256": "96092d24290a3b38787a082c1b8479854d1a11c3d6d081e4943afef9c04e3e40"
+        }
+      }
+    },
+    {
+      "check_key": "collect_hollowcore_scepter",
+      "sprite_name": "lootsprite_scepterCrystal",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/CrystalScepter:0",
+      "source_sha256": "c169339dbc9a4303abfcab18dedfd9ab3e4047ddb65414061c53b5eeaf371c7e",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_hollowcore_scepter_checked.png",
+          "sha256": "1c5aad2e8b23ef4456acbf3012811f5c39e16f61009ef71dedb703da96d38081"
+        },
+        "unchecked": {
+          "path": "collect_hollowcore_scepter_unchecked.png",
+          "sha256": "718247cc0f16c7337fab346dd8f5b46885981010097fdca414ab493631bfc502"
+        },
+        "unavailable": {
+          "path": "collect_hollowcore_scepter_unavailable.png",
+          "sha256": "b94c5526ab1d025c4d1abaaf34a01948f4b871fdb00ecd53a066515b330e287b"
+        }
+      }
+    },
+    {
+      "check_key": "collect_pandoric_scepter",
+      "sprite_name": "lootsprite_scepterPandorium",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/PandoriumScepter:0",
+      "source_sha256": "afb5b63a301cdb376b4046d4b050b35327d816b0c2622c0832af827ee9530def",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_pandoric_scepter_checked.png",
+          "sha256": "c0884290c68ef35c515e9513fc5c846d91a288d8fd348654123ac43c538d799c"
+        },
+        "unchecked": {
+          "path": "collect_pandoric_scepter_unchecked.png",
+          "sha256": "bfb373a7ea101b1e49a9623f3c958cf9215875e3f0fe19b5800e7466e99bc576"
+        },
+        "unavailable": {
+          "path": "collect_pandoric_scepter_unavailable.png",
+          "sha256": "c6d9935c49c574c69cfcbe1f3db8b7f787752ef7d33ad8f4ce3a916133b0a9a7"
+        }
+      }
+    },
+    {
+      "check_key": "collect_corrosion_staff",
+      "sprite_name": "lootsprite_acidStaff",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/AcidBeam:0",
+      "source_sha256": "a7cd9adb2029d7893b8a14dfe147da5a71097ac63a8b47e8e011075da5f6d956",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_corrosion_staff_checked.png",
+          "sha256": "fa86ea12b2b18b9bbff1b3d33dd54fa7c3132f4debe3c3c6c0d46c628484c70a"
+        },
+        "unchecked": {
+          "path": "collect_corrosion_staff_unchecked.png",
+          "sha256": "47271edd4e8303d1d5a495f61d018507b0eee4c3400988683c0be9e067ff3027"
+        },
+        "unavailable": {
+          "path": "collect_corrosion_staff_unavailable.png",
+          "sha256": "c5956222023b8959d41debdc124156e6351ad7b710d935434836bf1989c17696"
+        }
+      }
+    },
+    {
+      "check_key": "collect_blizzard_staff",
+      "sprite_name": "lootsprite_blizzardStaff",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/BlizzardStaff:0",
+      "source_sha256": "605765a2b92ead459d1125b9c3bb0d79c0daeb5a76bce8d5fcb2604a570e2517",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_blizzard_staff_checked.png",
+          "sha256": "dea7a4415402e48214cb3590bd885c04ff800fef23272a6e5a33aa1b5a6499d8"
+        },
+        "unchecked": {
+          "path": "collect_blizzard_staff_unchecked.png",
+          "sha256": "2c3278051be99b74a3a1c3c95807cd8fc79f0fb0cbc58aff357883c1156cb647"
+        },
+        "unavailable": {
+          "path": "collect_blizzard_staff_unavailable.png",
+          "sha256": "442d4c185b62caaa7e053c2863895ae081138d1cda36ea63b351875e027bf522"
+        }
+      }
+    },
+    {
+      "check_key": "collect_sniper_rifle",
+      "sprite_name": "lootsprite_lavaSniper",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/SniperRifle:0",
+      "source_sha256": "8356d6893cf83ee3d5b66ad268151ce13de0e673574fff2478e2bd27828e20bf",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_sniper_rifle_checked.png",
+          "sha256": "2d16c49db93a0f696ca757cf10cdc2e2e84607c166ea631a934524f5f86d054a"
+        },
+        "unchecked": {
+          "path": "collect_sniper_rifle_unchecked.png",
+          "sha256": "67f063de525df87ca4bbaacf8073c559e0594e99170d18778896aa3e194a4918"
+        },
+        "unavailable": {
+          "path": "collect_sniper_rifle_unavailable.png",
+          "sha256": "ea38e5b6021f815991f1c45f91fbaaab4b99661702229c1617a30d65f6339058"
+        }
+      }
+    },
+    {
+      "check_key": "collect_toothed_ring",
+      "sprite_name": "lootsprite_toothedRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/ToothedRing:0",
+      "source_sha256": "b22f5c6467fbc6f9b8ba016004d1242008cdfce2c0cd085b6002a374ff948fc4",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_toothed_ring_checked.png",
+          "sha256": "84355bdb64c2d7d56ea2c33f53d2872d5ad8877869b232917f60c5a49a07cf2f"
+        },
+        "unchecked": {
+          "path": "collect_toothed_ring_unchecked.png",
+          "sha256": "7d8c82d8197774904b3bcb8c50da9acb093a1d8504f35e8f55da45ab2ec3303c"
+        },
+        "unavailable": {
+          "path": "collect_toothed_ring_unavailable.png",
+          "sha256": "48f5d538c2efce7501fd3aaaa0fe409a822010e3807792ee4c6be8a1157b9270"
+        }
+      }
+    },
+    {
+      "check_key": "collect_azure_ring",
+      "sprite_name": "lootsprite_azureRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/AzureRing:0",
+      "source_sha256": "3236ed1db250b9adcc019ff092fa868b909f03ed8bf067fae9fd980a3c4dfab3",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_azure_ring_checked.png",
+          "sha256": "9c0ceeb537f8d8ea1742f9315324b4c29874438771979889357f5b7c75275326"
+        },
+        "unchecked": {
+          "path": "collect_azure_ring_unchecked.png",
+          "sha256": "e05aa416be76d53450a58d72e5955f62e60216c9ee889bd5ddb08b2624d001e1"
+        },
+        "unavailable": {
+          "path": "collect_azure_ring_unavailable.png",
+          "sha256": "b4ab33d394c03caa34161e1c262c3620be3582d579e1ed926afe9593ce15abfa"
+        }
+      }
+    },
+    {
+      "check_key": "collect_singed_ring",
+      "sprite_name": "lootsprite_sootyRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/SingedRing:0",
+      "source_sha256": "b6119cb323a20696141a592f206330b4e159e6eb472d4ca0a506c5ad767a1fdc",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_singed_ring_checked.png",
+          "sha256": "d57dc8e4782515d14819e9fd8524727dd8188f48d116373a4ff09dd7bfc75d94"
+        },
+        "unchecked": {
+          "path": "collect_singed_ring_unchecked.png",
+          "sha256": "aa202004c4e9ce029a93ebfb09c83fc034689785cec3484d11e81242b441d067"
+        },
+        "unavailable": {
+          "path": "collect_singed_ring_unavailable.png",
+          "sha256": "a10cdf13b3c6421d1a4b68af9ccb776c963ac434daf684ecad0c909728cface7"
+        }
+      }
+    },
+    {
+      "check_key": "collect_moonbell_ring",
+      "sprite_name": "lootsprite_moonbellRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/MoonbellRing:0",
+      "source_sha256": "be72fe0e5657890cff2673e49c1c9fe021f20754e0f9a8b841a472b9be78609e",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_moonbell_ring_checked.png",
+          "sha256": "eb072350b48dea0d052fd0cd68268205fdd58eacadcafd28a0ef293a2484e86d"
+        },
+        "unchecked": {
+          "path": "collect_moonbell_ring_unchecked.png",
+          "sha256": "df5bd97dea21fb76f599509121cc068d985ab2808a81867c0d43d0aa49f529c5"
+        },
+        "unavailable": {
+          "path": "collect_moonbell_ring_unavailable.png",
+          "sha256": "572b80f29c9def47489e64b9fd0e969a13fa00e5b0ba63bb9a01995c5a4f3791"
+        }
+      }
+    },
+    {
+      "check_key": "collect_infested_ring",
+      "sprite_name": "lootsprite_infestedRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/InfestedRing:0",
+      "source_sha256": "01666514dbf1d74eda9c3f78f7677baa8a0bbf38447d3823756d94a0940b9b5a",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_infested_ring_checked.png",
+          "sha256": "02f56aa16d4cec73d9f9f568d783b6411906c4bbf56cb0f28ab4db4981da298e"
+        },
+        "unchecked": {
+          "path": "collect_infested_ring_unchecked.png",
+          "sha256": "4cf8b0ded19161e24507397672984e4a853052f0f10ee5a89b7ee9668769bc18"
+        },
+        "unavailable": {
+          "path": "collect_infested_ring_unavailable.png",
+          "sha256": "3a9e0e696c5dcb1364b52d2e90a8d60be35de466eed7002338330c16e3e99d15"
+        }
+      }
+    },
+    {
+      "check_key": "collect_scaled_ring",
+      "sprite_name": "lootsprite_scaledRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/ScaledRing:0",
+      "source_sha256": "911b68a5d222e78e6780b13754b777ebe6c15c035fc041cc9d639391a38c5eec",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_scaled_ring_checked.png",
+          "sha256": "6ab71d19ce55b951844423f17013a154bb359aff78b1f4b99844e3cb2c33a9df"
+        },
+        "unchecked": {
+          "path": "collect_scaled_ring_unchecked.png",
+          "sha256": "d5a93bf589f7d97a6a291c4b2dc0fa04b7a58e2c3a391f75b37938e572afb0fc"
+        },
+        "unavailable": {
+          "path": "collect_scaled_ring_unavailable.png",
+          "sha256": "bb56b28d724771b51fc43af43c2460adcc337833be20a85aa74d078a9cb2cb5d"
+        }
+      }
+    },
+    {
+      "check_key": "collect_bubble_ring",
+      "sprite_name": "lootsprite_bubbleRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/BubbleRing:0",
+      "source_sha256": "8817caa795ce12ae0337d356c8c9cd915b4a1787767bdbfc21e6da05792f5879",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_bubble_ring_checked.png",
+          "sha256": "575fff52e6204072a89824fce5b3feee2473e6b8edd47f39182e05d0f01b2d24"
+        },
+        "unchecked": {
+          "path": "collect_bubble_ring_unchecked.png",
+          "sha256": "34cdfa03d167ed862ad890dd2341b07651541c7bbdd91ccab8561792c7b3ca6b"
+        },
+        "unavailable": {
+          "path": "collect_bubble_ring_unavailable.png",
+          "sha256": "e6c4fe1fbea98cf12d21ceac667318389ebc29850cab9c82258a2e9d5dce626f"
+        }
+      }
+    },
+    {
+      "check_key": "collect_brimstone_shard_ring",
+      "sprite_name": "lootsprite_shardRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/BrimstoneShardRing:0",
+      "source_sha256": "3158d2ef0ffa3e5dc34cebbbc6f70d4c96c7b4843a574ba3bbf29b09ec48e1c4",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_brimstone_shard_ring_checked.png",
+          "sha256": "0f001e1ef0a445bea33eb435ed25f8bc52161c9ddfb53662445cefd53927887a"
+        },
+        "unchecked": {
+          "path": "collect_brimstone_shard_ring_unchecked.png",
+          "sha256": "8b81dff3a40bbeef945e1933b7f4867542934ad6f61e7a05ae2b826a01348bb0"
+        },
+        "unavailable": {
+          "path": "collect_brimstone_shard_ring_unavailable.png",
+          "sha256": "04412c4a4ae3fae407ef09422e62188d90ac5b9dd8c8241c83b25b722921efc6"
+        }
+      }
+    },
+    {
+      "check_key": "collect_sacred_ring",
+      "sprite_name": "lootsprite_sacredRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/SacredRing:0",
+      "source_sha256": "e9982bd5062c1fb5cfd014c674ba1b2ec5ac99a6ae2bc4cea6aeb98afe2c04ae",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_sacred_ring_checked.png",
+          "sha256": "c31eb609c4c32e92de94f5ee2e09a7dbfac962cd1788eaaa5af849d8b400d491"
+        },
+        "unchecked": {
+          "path": "collect_sacred_ring_unchecked.png",
+          "sha256": "e7d430bf8ea996e9b2610ca005cadb7ad4cb954093387f7e6a9f4601a6a461e2"
+        },
+        "unavailable": {
+          "path": "collect_sacred_ring_unavailable.png",
+          "sha256": "1f425c2858847960f1ba5f93a10886a5c8c53ddfaccb5f049583600a17aa57ab"
+        }
+      }
+    },
+    {
+      "check_key": "collect_lava_spike_ring",
+      "sprite_name": "lootsprite_eruptiveRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/LavaSpikeRing:0",
+      "source_sha256": "e6f0b213f3cc768e632e6340b4915f8c366be7fa09f835dddf2b6ea7956f3c1f",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_lava_spike_ring_checked.png",
+          "sha256": "a81809c70254c0fad05e970c15b8302d2981f99f7d5f7d2a792ac910ab96b91b"
+        },
+        "unchecked": {
+          "path": "collect_lava_spike_ring_unchecked.png",
+          "sha256": "fa3571b334edc726fcb95c1503bd2681cc7a4e7c8fe0787c3a1cf0a161641bb1"
+        },
+        "unavailable": {
+          "path": "collect_lava_spike_ring_unavailable.png",
+          "sha256": "539eb7dd0a51925373621a4e6924dddc1f08debe16518aa99e3236ba7a0645a4"
+        }
+      }
+    },
+    {
+      "check_key": "collect_power_ring",
+      "sprite_name": "lootsprite_warmRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/PowerRing:0",
+      "source_sha256": "884e2778668ed1815d43b60d75914c2b1c4e86a5cee249467e34287f70ba7471",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_power_ring_checked.png",
+          "sha256": "7488b4837aa8ac084be87d2e39cd3a40f335b044390eafc4e8bf9039c20ce520"
+        },
+        "unchecked": {
+          "path": "collect_power_ring_unchecked.png",
+          "sha256": "db3de5e6533c205eb5602760c705bcea4a16cd4f8fdfbffde50a9c56949ed118"
+        },
+        "unavailable": {
+          "path": "collect_power_ring_unavailable.png",
+          "sha256": "b7ef2548e2da08514c15d4de5d79af7e127d8599ca11f719e98f437986c94c69"
+        }
+      }
+    },
+    {
+      "check_key": "collect_clarity_ring",
+      "sprite_name": "lootsprite_crystalRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/ClarityRing:0",
+      "source_sha256": "3006c894731b348fbf58bc3a3072f7d164b2e29ad87627be88685094b53fcba1",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_clarity_ring_checked.png",
+          "sha256": "3d16ef76fc42e53f028194fcf2810a7881fb708ea0ffdb26cc2d46b68f5cbd46"
+        },
+        "unchecked": {
+          "path": "collect_clarity_ring_unchecked.png",
+          "sha256": "b7b5284a027ecfe6da8dc39205efffbfd9785ceac1157bb568a369cd99825853"
+        },
+        "unavailable": {
+          "path": "collect_clarity_ring_unavailable.png",
+          "sha256": "38e3af6d76a46f5a00c272524f25d1ee57b439f942582a3be3671d5447ddfffe"
+        }
+      }
+    },
+    {
+      "check_key": "collect_brimstone_ring",
+      "sprite_name": "lootsprite_mineralRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/BrimstoneRing:0",
+      "source_sha256": "8521d19a37446cf02aa1644e59d6f19c6b0ca53172e9f233623dd768e6f155d4",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_brimstone_ring_checked.png",
+          "sha256": "fd24a4b7e5249f4c9b79931bf44af2625bedaf96d52830c59798c0d726a28657"
+        },
+        "unchecked": {
+          "path": "collect_brimstone_ring_unchecked.png",
+          "sha256": "0813092029157c0f80c1000b7d116ba9e594744c307f6bfcc0d3a41e1e8ca7ba"
+        },
+        "unavailable": {
+          "path": "collect_brimstone_ring_unavailable.png",
+          "sha256": "f6d302441c2674650a244ddb1151cd5617a95487351c8c03dbf493c29cf6647c"
+        }
+      }
+    },
+    {
+      "check_key": "collect_warped_ring",
+      "sprite_name": "lootsprite_corruptedRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/WarpedRing:0",
+      "source_sha256": "3f5ad05d6e29a2f39703c6241a11392a4691ebf26c037769f474fcac1f783f61",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_warped_ring_checked.png",
+          "sha256": "cc2158904d74440137f23ec8d9c501347b1cd5ce9f09930a9c5ebea1a2bab880"
+        },
+        "unchecked": {
+          "path": "collect_warped_ring_unchecked.png",
+          "sha256": "81bab41632b4106722603cfad70ee29cf160ac70a4e6f9663794b31899d37713"
+        },
+        "unavailable": {
+          "path": "collect_warped_ring_unavailable.png",
+          "sha256": "bd7b642db724f49ab3624a44e11c949c57392f2f6794cc801f5420221a5d2bd0"
+        }
+      }
+    },
+    {
+      "check_key": "collect_jailor_s_ring",
+      "sprite_name": "lootsprite_cagedRing",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/JailorsRing:0",
+      "source_sha256": "28a9342c240e1e2060c7db5815b1aa2bf94211e91edde12972a0e0cbbce32974",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_jailor_s_ring_checked.png",
+          "sha256": "ccb500998ae2cf4e8f78bf925357f3b95c902229526c41bcc354cd5bf7297cf3"
+        },
+        "unchecked": {
+          "path": "collect_jailor_s_ring_unchecked.png",
+          "sha256": "4068b68cc1ef4a4065446f102165aaa467200b8903f684b6536c49728e95fea9"
+        },
+        "unavailable": {
+          "path": "collect_jailor_s_ring_unavailable.png",
+          "sha256": "7fc7125213823b261e5e742458ee5b0263e27c5a603330f5e705376e1b6c1107"
+        }
+      }
+    },
+    {
+      "check_key": "collect_azure_necklace",
+      "sprite_name": "lootsprite_azureNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/AzureNecklace:0",
+      "source_sha256": "3e2d531d6941c5dbcc1daf20b188ce7f927ce71c9c83bbcb5e3564db24dc98b3",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_azure_necklace_checked.png",
+          "sha256": "eb58dcc0208a8c125826de773a742c8b584e0b80d9b33a6569fdfe665aaa6c45"
+        },
+        "unchecked": {
+          "path": "collect_azure_necklace_unchecked.png",
+          "sha256": "8c8e1974779ff85bf7f4ffe80022914cb138dcfafa42b2204e6b16a160711983"
+        },
+        "unavailable": {
+          "path": "collect_azure_necklace_unavailable.png",
+          "sha256": "e64e3d8c8ac53116a81522a913a7604886014d9549ef527b7de3b5e5f57c12d2"
+        }
+      }
+    },
+    {
+      "check_key": "collect_orb_necklace",
+      "sprite_name": "lootsprite_orbNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/OrbNecklace:0",
+      "source_sha256": "e663c960025314ba533fc751cd909c5120e3b410f8ee7ba919694516713dc10d",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_orb_necklace_checked.png",
+          "sha256": "76659fffdc78c0ac942595e9706fc25e8c67562d5ae6027913686a933fe1264e"
+        },
+        "unchecked": {
+          "path": "collect_orb_necklace_unchecked.png",
+          "sha256": "c569c13cb2f4afba67b331b810ed293b4a64d295638ccd3cdd794db5c5d2eda2"
+        },
+        "unavailable": {
+          "path": "collect_orb_necklace_unavailable.png",
+          "sha256": "24ced50c6e1b99278292799670c3a86413154d40c8cb6ed95796a014dda3a536"
+        }
+      }
+    },
+    {
+      "check_key": "collect_singed_necklace",
+      "sprite_name": "lootsprite_sootyNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/SingedNecklace:0",
+      "source_sha256": "ba1c9ca14bf3cd55718dc43040039cb78493ffa10910e83447b55d2f3233e37b",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_singed_necklace_checked.png",
+          "sha256": "c349cd4ae90e8f073fa508f029b6e0736fea9d5d46dcb467c40fa2e9187c77a0"
+        },
+        "unchecked": {
+          "path": "collect_singed_necklace_unchecked.png",
+          "sha256": "43c513a8afc389ebe121406fc3961d840c7afeb6ad7b79e9503f807bbb4ccbd9"
+        },
+        "unavailable": {
+          "path": "collect_singed_necklace_unavailable.png",
+          "sha256": "3758b8da7727ce02f351311d012d93f51c23b154ead4e0395d29903a474971af"
+        }
+      }
+    },
+    {
+      "check_key": "collect_moonbell_necklace",
+      "sprite_name": "lootsprite_moonbellNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/MoonbellNecklace:0",
+      "source_sha256": "042b29b755ee5a8e4079632731c29d6ccea3d516a89d24a1c3dd846170cfc6e5",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_moonbell_necklace_checked.png",
+          "sha256": "064234387a66eea273e121300b411e63ab2bea2922f1178a1b7a9677ac35a37a"
+        },
+        "unchecked": {
+          "path": "collect_moonbell_necklace_unchecked.png",
+          "sha256": "41acd27839e4400eb80b88053ad0315c5a20c7373c89fa21c9a3a4c1dee22d48"
+        },
+        "unavailable": {
+          "path": "collect_moonbell_necklace_unavailable.png",
+          "sha256": "a5186ab00a35ce809cbd2b9241aa80fe81d4e7735607dcddebbdb9b91c98d605"
+        }
+      }
+    },
+    {
+      "check_key": "collect_thorn_necklace",
+      "sprite_name": "lootsprite_prickleNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/ThornNecklace:0",
+      "source_sha256": "8963e5ba93230e552c30b88a80c993c137210c0a29ba898e4fe6dba9adcae990",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_thorn_necklace_checked.png",
+          "sha256": "48263920ad302a5c534ce6b5857cb18ab97f55f41d2518583cee6476fa035c94"
+        },
+        "unchecked": {
+          "path": "collect_thorn_necklace_unchecked.png",
+          "sha256": "c5bcd150e2fdb3d885cb848d2f8e29cc5718dd6d6d6e2b706ddc55dd2ffc50e4"
+        },
+        "unavailable": {
+          "path": "collect_thorn_necklace_unavailable.png",
+          "sha256": "b9a47bb6fc8a3d77ae111dfd6e811c540f7ad6fce5378d1d0a7cbe87df0c2a59"
+        }
+      }
+    },
+    {
+      "check_key": "collect_codex_necklace",
+      "sprite_name": "lootsprite_dredgedNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/CodexNecklace:0",
+      "source_sha256": "73618634337bc565c8f24727f2b1656bf344229c2050fcf565a6c80b4c55b7e7",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_codex_necklace_checked.png",
+          "sha256": "7c6fdde590ad5ebf7e6cdba7ab042abd2ec264f50001ea3fa4fb9b0784108e93"
+        },
+        "unchecked": {
+          "path": "collect_codex_necklace_unchecked.png",
+          "sha256": "320233c3a72bdd2de0c7e31a90c6f895fc7b81c0e76ee7967a3cd35879ff5dbc"
+        },
+        "unavailable": {
+          "path": "collect_codex_necklace_unavailable.png",
+          "sha256": "fa44739c42575ab31f35beec95925d52399838689dd3dcc55630d8b30c24a1e5"
+        }
+      }
+    },
+    {
+      "check_key": "collect_smoke_pearl_necklace",
+      "sprite_name": "lootsprite_smokePearlNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/SmokePearlNecklace:0",
+      "source_sha256": "22e1823790d1899df184e47bd9f033abeb0388c5b147f11fa57311e64e72a600",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_smoke_pearl_necklace_checked.png",
+          "sha256": "b50c36bea330886e59b96d639200b67eb5a2c702eb508f1ff520242a555cdd7f"
+        },
+        "unchecked": {
+          "path": "collect_smoke_pearl_necklace_unchecked.png",
+          "sha256": "00594356e1a272c184caa756dc5b7aaaa7f6bec864e3c1cfdc0f857504511f64"
+        },
+        "unavailable": {
+          "path": "collect_smoke_pearl_necklace_unavailable.png",
+          "sha256": "1ca8332dad7703575867aea4ea0ca9c4e9d78cebb8e4372bca20a7560792a0f3"
+        }
+      }
+    },
+    {
+      "check_key": "collect_knight_s_necklace",
+      "sprite_name": "lootsprite_knightNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/KnightsNecklace:0",
+      "source_sha256": "d5ed4e19d7f44bc842f450e368332eabaa19907dab2b28cd519c726b9e479dbf",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_knight_s_necklace_checked.png",
+          "sha256": "c95fafa7537055cacecf5f8df0c75efc549e269201f87c371ec682d16639c7f0"
+        },
+        "unchecked": {
+          "path": "collect_knight_s_necklace_unchecked.png",
+          "sha256": "fbd6225dc6262272bfbb2043022a87543ffca4076e11b7d3af61b709bc832236"
+        },
+        "unavailable": {
+          "path": "collect_knight_s_necklace_unavailable.png",
+          "sha256": "70c7d22459534be28de626e861c15864562fa38ebd181b8655d0d4f0b564f7fd"
+        }
+      }
+    },
+    {
+      "check_key": "collect_chime_necklace",
+      "sprite_name": "lootsprite_jadeNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/ChimeNecklace:0",
+      "source_sha256": "649fdc2d940c7e7fbbefe8e78b23588aafee77fa9547bc760d01d5384243aac1",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_chime_necklace_checked.png",
+          "sha256": "c08cdae1a73c705e576d0e2f0d730ac243764a9eb7e2e0b7c7123aac1a90b1f4"
+        },
+        "unchecked": {
+          "path": "collect_chime_necklace_unchecked.png",
+          "sha256": "c165a3335654a5c9b32f50f51a45820778aac6442c31411196d57823a592ec1e"
+        },
+        "unavailable": {
+          "path": "collect_chime_necklace_unavailable.png",
+          "sha256": "54843b4144ec78fa6c76d244c405d9e208f90ba6700eaebc36b741d237509660"
+        }
+      }
+    },
+    {
+      "check_key": "collect_enigmatic_necklace",
+      "sprite_name": "lootsprite_sacredNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/EnigmaticNecklace:0",
+      "source_sha256": "80eb62bbaecaab84a8685f40b36f37f2c805c2ba8980148e935356f9ad85bd31",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_enigmatic_necklace_checked.png",
+          "sha256": "36ddc8f5cff63036a3692e00aea89193f7c8906eeea83e30083dfaa8ee1ae772"
+        },
+        "unchecked": {
+          "path": "collect_enigmatic_necklace_unchecked.png",
+          "sha256": "d18144f8319f0ac3e8ca6ca65e4c761a983f6789a9433c2cf1f135741286cd46"
+        },
+        "unavailable": {
+          "path": "collect_enigmatic_necklace_unavailable.png",
+          "sha256": "15932e9229f72255393b9a74987bfed3a3ad5a8a47c6c412e6d75c0353c290af"
+        }
+      }
+    },
+    {
+      "check_key": "collect_eruptive_necklace",
+      "sprite_name": "lootsprite_eruptiveNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/EruptiveNecklace:0",
+      "source_sha256": "d598f7d78893818f3891551686adfe592730c98fd1b6b1773d0b4de20e7b8ecf",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_eruptive_necklace_checked.png",
+          "sha256": "e6ccbfe18ac788f05daca8c4287b919fe254ea1ff33f8fa05ed23b61ed4c53d5"
+        },
+        "unchecked": {
+          "path": "collect_eruptive_necklace_unchecked.png",
+          "sha256": "11530137199f0439eedd14378856a9210bd572bcfa2555e30032c15784b9a848"
+        },
+        "unavailable": {
+          "path": "collect_eruptive_necklace_unavailable.png",
+          "sha256": "31929dbbb28c7efc326d86347098d9b7e481e318ccbec6f7a3eb85cdaeaaa08f"
+        }
+      }
+    },
+    {
+      "check_key": "collect_helio_necklace",
+      "sprite_name": "lootsprite_helioNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/HelioNecklace:0",
+      "source_sha256": "db4a778370d292e84d0731cf908cc4fcc6d691986033c13077e6571a742d0ca8",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_helio_necklace_checked.png",
+          "sha256": "8cecbd4a08ddf6d08a6816fe6484913266cf4e1df25daec58001754028e7998e"
+        },
+        "unchecked": {
+          "path": "collect_helio_necklace_unchecked.png",
+          "sha256": "01d383b8e3ce7b6f9920528667df8fd5ac97b379376c3b6e09a4d8c2f35237a6"
+        },
+        "unavailable": {
+          "path": "collect_helio_necklace_unavailable.png",
+          "sha256": "e6a6681f711f404f339d1a3205b0b0c91e54c61f843c6cd679831410a3905dd9"
+        }
+      }
+    },
+    {
+      "check_key": "collect_needle_necklace",
+      "sprite_name": "lootsprite_needleNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/NeedleNecklace:0",
+      "source_sha256": "948faed882aa6bb7bb5d150f75d9b45987791bb040b06a241822c4a49bc591ae",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_needle_necklace_checked.png",
+          "sha256": "5773d9ad80b6cee190538b3891403293e148977d0b5f3d0b1bd1f8b8ccfa19e9"
+        },
+        "unchecked": {
+          "path": "collect_needle_necklace_unchecked.png",
+          "sha256": "fc8c8e717b19719c8bac136e367cd59f1e2eb9fd8aafa2ff638b91f59e268e92"
+        },
+        "unavailable": {
+          "path": "collect_needle_necklace_unavailable.png",
+          "sha256": "b9a7d636e2f351c1f80a430c631830e29776d6aa9ac7c86e2f8d78470b017d1d"
+        }
+      }
+    },
+    {
+      "check_key": "collect_warped_necklace",
+      "sprite_name": "lootsprite_corruptedNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/WarpedNecklace:0",
+      "source_sha256": "ea2a67b962570e5d30cfd2ad6d19670c711e6a5102ae1d48c979aed0de0690dc",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_warped_necklace_checked.png",
+          "sha256": "702ddc68adcccb4b21e7a7419a8a7d55827a016f359e7b5b6d32f691628adcbf"
+        },
+        "unchecked": {
+          "path": "collect_warped_necklace_unchecked.png",
+          "sha256": "78305f08ec41955e0e1ee7fe25dcd2b0e1b1047df68f010b6fdeea093dfdf99b"
+        },
+        "unavailable": {
+          "path": "collect_warped_necklace_unavailable.png",
+          "sha256": "f07a14c97fadf584378a2ed273b14beecd54b559c7f931374754a5260650fe5e"
+        }
+      }
+    },
+    {
+      "check_key": "collect_bombshell_necklace",
+      "sprite_name": "lootsprite_bombshellNecklace",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/BombshellNecklace:0",
+      "source_sha256": "8f0c354a4a8869e51c2323cf6dac82bc27af804c203df5060dc05ba50259a27c",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_bombshell_necklace_checked.png",
+          "sha256": "76f4a1d6d046e6753c4eb66beb853d2b124ad8de673da45d5bd3cb49dc1cb592"
+        },
+        "unchecked": {
+          "path": "collect_bombshell_necklace_unchecked.png",
+          "sha256": "c0883ccfca42af60df2c84a8e40f3c6acf8125e2c54e119d4d8927e004c4498e"
+        },
+        "unavailable": {
+          "path": "collect_bombshell_necklace_unavailable.png",
+          "sha256": "f2c6f9e44ae58e0c1da9e02b1d3e6acd3167e502bd373dcd7085cbd8ecb4d903"
+        }
+      }
+    },
+    {
+      "check_key": "collect_warrior_helmet",
+      "sprite_name": "lootsprite_warriorHelm",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/WarriorHelmet:0",
+      "source_sha256": "3cc6f07daf9536fd4b5fcef7a8569b0f9a96279c4d2135a425ecd2d04a785b79",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_warrior_helmet_checked.png",
+          "sha256": "770fcf4f2b2803f0add8c99e4a0b4eb9bc721506434d5f48ccb917c0b86ef9b9"
+        },
+        "unchecked": {
+          "path": "collect_warrior_helmet_unchecked.png",
+          "sha256": "1e48dadd33ade9be5664b0102d2a75eb89cb1a8ef3c21195a43ed8b709b1f2df"
+        },
+        "unavailable": {
+          "path": "collect_warrior_helmet_unavailable.png",
+          "sha256": "9840a6290d83469bbc8e59f2884fe08c13ebfad4bf65fc64f145ead5c18deee0"
+        }
+      }
+    },
+    {
+      "check_key": "collect_warrior_chestplate",
+      "sprite_name": "lootsprite_warriorChest",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/WarriorChestplate:0",
+      "source_sha256": "19823ee830a31f7525f50a543642a30453dae9326c9b24fd5ebaacc4427c3d0e",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_warrior_chestplate_checked.png",
+          "sha256": "062b6ce1d0e082486e4e82c2a146f1230d4710b01d9cf237a9a003a0c65be1a4"
+        },
+        "unchecked": {
+          "path": "collect_warrior_chestplate_unchecked.png",
+          "sha256": "3405da5ea8496baa090e5a922011abb27c1f223b3650af22370097ceb2980182"
+        },
+        "unavailable": {
+          "path": "collect_warrior_chestplate_unavailable.png",
+          "sha256": "d78c7d406acf81365f19017a57aaeb014bffb60f15eaa87fd65d0cd4b7647252"
+        }
+      }
+    },
+    {
+      "check_key": "collect_warrior_greaves",
+      "sprite_name": "lootsprite_warriorPants",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/WarriorGreaves:0",
+      "source_sha256": "141aab0e35f0d94dc0afb611aa0e9170903cf0d0ed7d0aa82969b804097c20c2",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_warrior_greaves_checked.png",
+          "sha256": "e3a80795d3c73d022ee0846e2107640354aa7ce9232de6bef5d041c13f1c272c"
+        },
+        "unchecked": {
+          "path": "collect_warrior_greaves_unchecked.png",
+          "sha256": "777fededb28441d2ad01bb634e9407b2380bd9a1807d332934a4c3db54af55a1"
+        },
+        "unavailable": {
+          "path": "collect_warrior_greaves_unavailable.png",
+          "sha256": "93e05e029b179db69eba2d0ee2b4870c56b65cfa0fd01ab87a9dc44b5ac59119"
+        }
+      }
+    },
+    {
+      "check_key": "collect_skirmisher_harness",
+      "sprite_name": "lootsprite_skirmisherChest",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/SkirmisherQuiver:0",
+      "source_sha256": "933492a783998457d23b970e81ad5320130cea3ce99ff5379151fb4827a78913",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_skirmisher_harness_checked.png",
+          "sha256": "63ba330b2a9636d32dcb64b1d10029a1f9fb4873ebf261df1ad63748bcaeceff"
+        },
+        "unchecked": {
+          "path": "collect_skirmisher_harness_unchecked.png",
+          "sha256": "ff479a92250839c6173e1b411f866c3d3fadf09247e7c46a5c89187bbb5f879d"
+        },
+        "unavailable": {
+          "path": "collect_skirmisher_harness_unavailable.png",
+          "sha256": "72af0ab7dbae9c0ae2435a7225f24abd34a872de5587ea8a66316441c30595ad"
+        }
+      }
+    },
+    {
+      "check_key": "collect_bomb_scarab_visor",
+      "sprite_name": "lootsprite_bombScarabHelm",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/BombScarabVisor:0",
+      "source_sha256": "38c962c1d81c08d6f06034f06a277d0b5a035143067810c4763ac710256d5dc2",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_bomb_scarab_visor_checked.png",
+          "sha256": "8f31c5cca10dc7529e64edb3dbd74232b7aa2e58fa2423cbd9a32fa799420771"
+        },
+        "unchecked": {
+          "path": "collect_bomb_scarab_visor_unchecked.png",
+          "sha256": "64a0be68b3b53c854b4a1d479341a1ffd4b5a01067ae3383a338f49b63b53dae"
+        },
+        "unavailable": {
+          "path": "collect_bomb_scarab_visor_unavailable.png",
+          "sha256": "3aec3d9cbd8329287001ee8a15c9c2c063f0313aa1544abe94572cf5ab40902e"
+        }
+      }
+    },
+    {
+      "check_key": "collect_bomb_scarab_harness",
+      "sprite_name": "lootsprite_bombScarabChest",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/BombScarabHarness:0",
+      "source_sha256": "28d2882fd7eb13476ca62cf3cb41d604f43ac0d2cbc426b951de58780fd15ec0",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_bomb_scarab_harness_checked.png",
+          "sha256": "10fa6253dd7db0b782b02fd64664c42eb42d46015a74a90e3dd65990fe3ca385"
+        },
+        "unchecked": {
+          "path": "collect_bomb_scarab_harness_unchecked.png",
+          "sha256": "e8d955c84cda67c13851c5853684d387259cb45c7cd439768eaa58f0c1a989aa"
+        },
+        "unavailable": {
+          "path": "collect_bomb_scarab_harness_unavailable.png",
+          "sha256": "917a66e482be3d9b2843114eada74325a29a131145da2efd13de24232195a155"
+        }
+      }
+    },
+    {
+      "check_key": "collect_bomb_scarab_legs",
+      "sprite_name": "lootsprite_bombScarabPants",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/BombScarabLegs:0",
+      "source_sha256": "771a25d96ca8961b5541ce9eb50c4cc3be6e1674811290884e8d792d5a6ebf91",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_bomb_scarab_legs_checked.png",
+          "sha256": "4d341cf06648327424ffd95761872214ff78a0be7487ec08e7f9c9f04ac28473"
+        },
+        "unchecked": {
+          "path": "collect_bomb_scarab_legs_unchecked.png",
+          "sha256": "7f1b50b6d0e41a7a0b7ff726c7af45e566af968994c86c1b1884f9decc8dd530"
+        },
+        "unavailable": {
+          "path": "collect_bomb_scarab_legs_unavailable.png",
+          "sha256": "844de338e8f9a1b07a75b977f1d675c4710b904973ef9d057ec98e3a3c7f0c40"
+        }
+      }
+    },
+    {
+      "check_key": "collect_moss_mask",
+      "sprite_name": "lootsprite_mossHelm",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/MossHelm:0",
+      "source_sha256": "99a37fe35094dcd50681b2187c10d997c195cbb9206490bfe2bfa3be025647a0",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_moss_mask_checked.png",
+          "sha256": "031e38380f23499d6fe5557bf2b40b15c053094911383e6bd0c3d1cdc37c56ac"
+        },
+        "unchecked": {
+          "path": "collect_moss_mask_unchecked.png",
+          "sha256": "6697c933f72e4f40e489fa3bc619f633eaa578014d4dff377d30067049d9a021"
+        },
+        "unavailable": {
+          "path": "collect_moss_mask_unavailable.png",
+          "sha256": "c98d826f081fd07d278cf5f04edd3f123b3725a1bb71a8e2617c6a6da44f02bc"
+        }
+      }
+    },
+    {
+      "check_key": "collect_moss_chestpiece",
+      "sprite_name": "lootsprite_mossChest",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/MossBreastArmor:0",
+      "source_sha256": "5f668327b8904146e757f7ca1e44677f1ffdff4099204d616e7bf3d308efe257",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_moss_chestpiece_checked.png",
+          "sha256": "d69004da7ae4d29266c6cc1ad66e6f8880be5f8d920c2a8da6165cdaa7732096"
+        },
+        "unchecked": {
+          "path": "collect_moss_chestpiece_unchecked.png",
+          "sha256": "ac178ad51b0b85c067120e5b61031205ab4a4f2a2bf2d5f572ac63e4b20eec0e"
+        },
+        "unavailable": {
+          "path": "collect_moss_chestpiece_unavailable.png",
+          "sha256": "72e0412a238038b94e00bcfc8d2b4a4cc66162d50a4fa8976112475d555c8081"
+        }
+      }
+    },
+    {
+      "check_key": "collect_moss_leggings",
+      "sprite_name": "lootsprite_mossPants",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/MossPants:0",
+      "source_sha256": "84fa473c22bd1abd0da12bdeeaf362bc2c68176a05f5fd785c293268425d1b80",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_moss_leggings_checked.png",
+          "sha256": "28b32f42085df2672a83525737be7e52cd4bc71ea0b2d2a6e78033ca21d4206d"
+        },
+        "unchecked": {
+          "path": "collect_moss_leggings_unchecked.png",
+          "sha256": "a0704ee7e7dc93d46d4cb4779dc2165fb78695994d945702aac8d7e8a3b516a4"
+        },
+        "unavailable": {
+          "path": "collect_moss_leggings_unavailable.png",
+          "sha256": "3083033f4551de9e8889769dac5604eb12f0d40a43273fc30c3b67acf35c3f1e"
+        }
+      }
+    },
+    {
+      "check_key": "collect_hoppy_egg",
+      "sprite_name": "lootsprite_petEggFrog",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/PetFrogEgg:0",
+      "source_sha256": "f6fb12c79e15fc59053c17e47e9b02919bcba98769e3dda56fedd6cf5733536b",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_hoppy_egg_checked.png",
+          "sha256": "7b4ac62a443f7ff372d174f579ad31cec4529dcecdd9c76770c8afce1bc7a813"
+        },
+        "unchecked": {
+          "path": "collect_hoppy_egg_unchecked.png",
+          "sha256": "216cd626bad1f74f1cfdcdd3fe4142a264097fa56d8f4b35f02beb0e7d938bdd"
+        },
+        "unavailable": {
+          "path": "collect_hoppy_egg_unavailable.png",
+          "sha256": "b6b13bc601c912f4beb61912a8af563c88bb4014e86fc8314d4f04db8df3571f"
+        }
+      }
+    },
+    {
+      "check_key": "hatch_hoppet",
+      "sprite_name": "frog_icon",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/PetFrog:0",
+      "source_sha256": "cab46dd4de464d323c91a3cde5311caf8da13990a3111e563f5ceabb344f26a5",
+      "usage_status": "verified_exact_local_game_pet_skin_gradient",
+      "outputs": {
+        "checked": {
+          "path": "hatch_hoppet_checked.png",
+          "sha256": "b26bf99af74d99bbdd38921e52c3192d562cfcd924fafc256ea708a071ad3c24"
+        },
+        "unchecked": {
+          "path": "hatch_hoppet_unchecked.png",
+          "sha256": "2ab0415017776063cb0e1b451cbefceced3843ad80e78c8482be0d1230084961"
+        },
+        "unavailable": {
+          "path": "hatch_hoppet_unavailable.png",
+          "sha256": "4b1e45d6bd1bc8197ebf1f237602b9cff21cf18e5ebbd53e67241b7d1d0a6f14"
+        }
+      }
+    },
+    {
+      "check_key": "collect_lazy_egg",
+      "sprite_name": "lootsprite_petEggCattiva",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/PetMeleeCatEgg:0",
+      "source_sha256": "6c3aad06487454f2a99d9e95a6bed084b2fd00d080d71bad3338d7fbe706b3db",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_lazy_egg_checked.png",
+          "sha256": "d87f50243cb1b89386078ba56f5e6c4457fcc736e5fc11af311133dc1dd277fd"
+        },
+        "unchecked": {
+          "path": "collect_lazy_egg_unchecked.png",
+          "sha256": "c614345025404296118e3cbbbca74c6927c218be18e3ac96359f643b2714c9d1"
+        },
+        "unavailable": {
+          "path": "collect_lazy_egg_unavailable.png",
+          "sha256": "ecfa4f860969e9d89d4091480a7d46a84503ad4084f53ec1ab409cd14db90752"
+        }
+      }
+    },
+    {
+      "check_key": "hatch_cattiva",
+      "sprite_name": "cattiva_icon",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/PetMeleeCat:0",
+      "source_sha256": "27da2a48e74e918098df510ef279b9edc1f14c6ae6079e4d234bb4b11a4a5344",
+      "usage_status": "verified_exact_local_game_pet_skin_gradient",
+      "outputs": {
+        "checked": {
+          "path": "hatch_cattiva_checked.png",
+          "sha256": "cbf5c1537511ceae611c1f6197b9854c05643944bfbbea06980bb1050caa9600"
+        },
+        "unchecked": {
+          "path": "hatch_cattiva_unchecked.png",
+          "sha256": "246681087ed746bd0134a3e0f6848267a76010384ac352c1865dc5b167441136"
+        },
+        "unavailable": {
+          "path": "hatch_cattiva_unavailable.png",
+          "sha256": "74867442a80208eb829894a650b924ca59ecb79f33e8d717d710113bb055ac57"
+        }
+      }
+    },
+    {
+      "check_key": "collect_glimmering_egg",
+      "sprite_name": "lootsprite_petEggBabyAzeos",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/PetBirdBossEgg:0",
+      "source_sha256": "168c6298ce265a17f86685a2c58a9ec2aa1913e29a1cf532c410c9f6d984380f",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_glimmering_egg_checked.png",
+          "sha256": "41c4488deca74ea1a8c3e1773a724bcfd13e4c1894f81a214b1b46184fdcdc11"
+        },
+        "unchecked": {
+          "path": "collect_glimmering_egg_unchecked.png",
+          "sha256": "51ea8c56f674a0efb1e5bc2640995a8a6220fadaae76ca97ff1bd1f545789617"
+        },
+        "unavailable": {
+          "path": "collect_glimmering_egg_unavailable.png",
+          "sha256": "5f21c11e64b6b062e55afda757a5a16878ee444825bdd22ad13e806e4b819a6a"
+        }
+      }
+    },
+    {
+      "check_key": "hatch_azeos_jr",
+      "sprite_name": "babyAzeos_icon",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/PetBirdBoss:0",
+      "source_sha256": "1b252aff451b3c821739acb8fe7dfdfa327692ebbbaab27a6d337f52a16e4351",
+      "usage_status": "verified_exact_local_game_pet_skin_gradient",
+      "outputs": {
+        "checked": {
+          "path": "hatch_azeos_jr_checked.png",
+          "sha256": "38b2707fab5474f4b0099b48c658a97e7d1bfa204d415a0b55b5aabb8c9a6aa9"
+        },
+        "unchecked": {
+          "path": "hatch_azeos_jr_unchecked.png",
+          "sha256": "46f8423d8d48bab2015757019106da1f8de6288b7ff96e6aa9f592249c696a4e"
+        },
+        "unavailable": {
+          "path": "hatch_azeos_jr_unavailable.png",
+          "sha256": "0d754a2cd9b10e96a0652f825554dcbf5403dada428e71f2adbeb1039eda61f4"
+        }
+      }
+    },
+    {
+      "check_key": "slay_wingling",
+      "sprite_name": "lootsprite_wingling",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_creature_icon/Wingling:0",
+      "source_sha256": "296ec8ea0eb0f1f9181d2b77534c0e111b7c76fa0340a36bb0f985a2ad0452c2",
+      "usage_status": "verified_exact_game_creature_loot_sprite",
+      "outputs": {
+        "checked": {
+          "path": "slay_wingling_checked.png",
+          "sha256": "9d5448d13432875d84e86e7ce57f20a1b1a3089c594eec5af18fa1d4562473d8"
+        },
+        "unchecked": {
+          "path": "slay_wingling_unchecked.png",
+          "sha256": "5916531eb0435826cc81c4aa153a45a4f20822c526d254a2a429dee554341de8"
+        },
+        "unavailable": {
+          "path": "slay_wingling_unavailable.png",
+          "sha256": "098c17580b25a54df55b1835837aa234105a8480170895717a249a8b982c874e"
+        }
+      }
+    },
+    {
+      "check_key": "slay_searpent",
+      "sprite_name": "lootsprite_waterSerpent",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_creature_icon/SerpentWormSegment:0",
+      "source_sha256": "0503720b4937f13a8d8d2d02b2463f29dc38c22121546129099ce730835096ce",
+      "usage_status": "verified_exact_game_creature_loot_sprite",
+      "outputs": {
+        "checked": {
+          "path": "slay_searpent_checked.png",
+          "sha256": "cbc2e75a76b363398d31f2d02f408d3027880eb9297b24f804df27e871675b9c"
+        },
+        "unchecked": {
+          "path": "slay_searpent_unchecked.png",
+          "sha256": "52357fc0c314fc01b2488948a338a782a3b098448fee054ed15c65e5ac44dd93"
+        },
+        "unavailable": {
+          "path": "slay_searpent_unavailable.png",
+          "sha256": "3c3f9d8d6b1eae6f52c4eb7f4fd8f3b8d2a68e7670f1abc76177bdb1655314c5"
+        }
+      }
+    },
+    {
+      "check_key": "collect_wingling_figurine",
+      "sprite_name": "lootsprite_winglingTrophy",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/WinglingTrophy:0",
+      "source_sha256": "7458f2b831d8c087444301a4a57e571ec7cc726edbbe4e98ea825888ae51c83a",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_wingling_figurine_checked.png",
+          "sha256": "3114dec82402755a4de2d880fcc445f35b14a7782e18a930259e4a85304c8183"
+        },
+        "unchecked": {
+          "path": "collect_wingling_figurine_unchecked.png",
+          "sha256": "2566e26d06425a2f416c8965b57019cd061b7c481a5748464ce72bed11571316"
+        },
+        "unavailable": {
+          "path": "collect_wingling_figurine_unavailable.png",
+          "sha256": "459a92d41b178c26530381affc6c194ccf4ce04bb1915fbb8d7c795cb3d6f40d"
+        }
+      }
+    },
+    {
+      "check_key": "collect_searpent_figurine",
+      "sprite_name": "lootsprite_waterSerpentTrophy",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/SerpentTrophy:0",
+      "source_sha256": "b87e0039beef2ca1dc427356cc5e5a31e33994e725776be80dd711524ec707f5",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_searpent_figurine_checked.png",
+          "sha256": "4eccb0aa4d2a8937209e3e09fe2a6475f782a5aa2f79feb087ad15f0beba0c98"
+        },
+        "unchecked": {
+          "path": "collect_searpent_figurine_unchecked.png",
+          "sha256": "e5b4d67000ba8da86baee548c5745540d7f5fe0093391fdbceb10f8e47a26ee7"
+        },
+        "unavailable": {
+          "path": "collect_searpent_figurine_unavailable.png",
+          "sha256": "9c0f1580bccff2acc470d5f116f7338f86b46d06419ecbe3de8c270940afeaee"
+        }
+      }
+    },
+    {
+      "check_key": "collect_moss_block",
+      "sprite_name": "lootsprite_mossBlock",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/WallMossBlock:0",
+      "source_sha256": "0440557eebc8dc21cc3fe09596c88a958642906ad3eee473bc7b54921e144b1a",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_moss_block_checked.png",
+          "sha256": "0fc984e523912d25bde000fed6b87d53d72ad25ed4a9db638699d68f888b1e49"
+        },
+        "unchecked": {
+          "path": "collect_moss_block_unchecked.png",
+          "sha256": "6b118fcce1f31d95fb52a0db1976ad326532f56909a9c4371e14de32ee00286f"
+        },
+        "unavailable": {
+          "path": "collect_moss_block_unavailable.png",
+          "sha256": "59ea6912940b9146921ab657c0cb93854c7e85b40655b0f13eabc0f3fe46cb43"
+        }
+      }
+    },
+    {
+      "check_key": "collect_moorshroom",
+      "sprite_name": "lootsprite_mossMushroom",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/MossMushroom:0",
+      "source_sha256": "620aa5dea653fcc159cfc2892f138cbce17d70c813f72e59c48c3638bb08520a",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_moorshroom_checked.png",
+          "sha256": "5c21f238f37bc32e7dc5bf089b1779c9e6882bc73cf7b5bf4709160ffab4616d"
+        },
+        "unchecked": {
+          "path": "collect_moorshroom_unchecked.png",
+          "sha256": "c8dd8c395f83b294875f779303a837cf81b289a2d7545b028076b9fb972aeb6d"
+        },
+        "unavailable": {
+          "path": "collect_moorshroom_unavailable.png",
+          "sha256": "a483027548fa07ab1dc8f4a877f3ed61e198ccd33f2d375a1d2efef03ae80fdf"
+        }
+      }
+    },
+    {
+      "check_key": "collect_saddle",
+      "sprite_name": "lootsprite_saddle",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/Saddle:0",
+      "source_sha256": "7707375bca168a1984d02b42fbf97f0acb86cf844ee18036f490fc05156af00b",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_saddle_checked.png",
+          "sha256": "baa244f4873f19831c8e3899f40b7f15717de8fef1576bdec6547728bee17dce"
+        },
+        "unchecked": {
+          "path": "collect_saddle_unchecked.png",
+          "sha256": "e861b4cc8792f6e7a675ba7d8982f034f671c57a67dd32e5f7d91fae0c43a247"
+        },
+        "unavailable": {
+          "path": "collect_saddle_unavailable.png",
+          "sha256": "d536cc46e7b82b31f6bfd879d8b3438bd667750c5aa1d072a853f325b8f8fa19"
+        }
+      }
+    },
+    {
+      "check_key": "collect_racing_saddle",
+      "sprite_name": "lootsprite_saddleImproved",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/ImprovedSaddle:0",
+      "source_sha256": "fb5399c38f3bb3f62ea440f96e96a56ab3b15cddd11ffb6403d15d4dc932ad29",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_racing_saddle_checked.png",
+          "sha256": "afbd6eb287b34a231423b59c2c304d27790cd530a0e952249c7184f14fa812d2"
+        },
+        "unchecked": {
+          "path": "collect_racing_saddle_unchecked.png",
+          "sha256": "16fd95fea899a18ff481416ec8491afef9bd590b47cfa5968079bd744b58bafa"
+        },
+        "unavailable": {
+          "path": "collect_racing_saddle_unavailable.png",
+          "sha256": "862aeda1c3c862137adda56ffab4cba1e768b4f61c4ed5b948f47c501e44cf86"
+        }
+      }
+    },
+    {
+      "check_key": "slay_orex",
+      "sprite_name": "raptorMountBody_icon",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_creature_icon/Raptor:0",
+      "source_sha256": "c3e93d0cb7800fd20d7b2e95d3783dca43911e2f80cb9b1f6c1f73268190516a",
+      "usage_status": "verified_exact_game_creature_loot_sprite",
+      "outputs": {
+        "checked": {
+          "path": "slay_orex_checked.png",
+          "sha256": "0c9a62a10f0e7df43b1afb0913f8609f0f7564d797414ffcd2014ae1e9b78333"
+        },
+        "unchecked": {
+          "path": "slay_orex_unchecked.png",
+          "sha256": "4d4fecdf99077906aa1498f23cddb804b184ebe3cc092a329a752541b3e439fe"
+        },
+        "unavailable": {
+          "path": "slay_orex_unavailable.png",
+          "sha256": "3faf39d57d1148db081b1e733ac0a1d7165af3b8fe8cfc2bb7fd6fb502606da1"
+        }
+      }
+    },
+    {
+      "check_key": "collect_orex_truffle",
+      "sprite_name": "lootsprite_raptorTruffle",
+      "unity_object_type": "ObjectInfo.icon",
+      "source": "local_game_object_icon/RaptorTruffle:0",
+      "source_sha256": "f404f443a81cded830c046dd0ec088f382976cf19c6d00431455fc6747f95633",
+      "usage_status": "verified_exact_local_game_object_icon",
+      "outputs": {
+        "checked": {
+          "path": "collect_orex_truffle_checked.png",
+          "sha256": "c6ce5947deb165fa942f911a666c6c6b68e5a8803732dcb17dc5b057eaaafc32"
+        },
+        "unchecked": {
+          "path": "collect_orex_truffle_unchecked.png",
+          "sha256": "d34e98df583b3c0f677330579381dad6a941b32ef56efecaf5fdabfab0ebd93b"
+        },
+        "unavailable": {
+          "path": "collect_orex_truffle_unavailable.png",
+          "sha256": "0da88555712713754c15ca97c6628b11bca2cc6d2e9a1a7776c9ac649029b573"
         }
       }
     }

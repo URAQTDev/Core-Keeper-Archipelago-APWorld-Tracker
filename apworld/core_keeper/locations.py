@@ -1118,6 +1118,73 @@ LOCATION_NAME_TO_ID = {
     "Collect Drape Ray": 8407226,
     "Collect Sniffling": 8407227,
     "Collect Void Larvlet": 8407228,
+    "Collect Hookshot": 8407300,
+    "Collect Gilded Hookshot": 8407301,
+    "Collect Withered Scepter": 8407302,
+    "Collect Runestone Scepter": 8407303,
+    "Collect Blightbloom Scepter": 8407304,
+    "Collect Abyssal Scepter": 8407305,
+    "Collect Hollowcore Scepter": 8407306,
+    "Collect Pandoric Scepter": 8407307,
+    "Collect Corrosion Staff": 8407308,
+    "Collect Blizzard Staff": 8407309,
+    "Collect Sniper Rifle": 8407310,
+    "Collect Toothed Ring": 8407311,
+    "Collect Azure Ring": 8407312,
+    "Collect Singed Ring": 8407313,
+    "Collect Moonbell Ring": 8407314,
+    "Collect Infested Ring": 8407315,
+    "Collect Scaled Ring": 8407316,
+    "Collect Bubble Ring": 8407317,
+    "Collect Brimstone Shard Ring": 8407318,
+    "Collect Sacred Ring": 8407319,
+    "Collect Lava Spike Ring": 8407320,
+    "Collect Power Ring": 8407321,
+    "Collect Clarity Ring": 8407322,
+    "Collect Brimstone Ring": 8407323,
+    "Collect Warped Ring": 8407324,
+    "Collect Jailor's Ring": 8407325,
+    "Collect Azure Necklace": 8407326,
+    "Collect Orb Necklace": 8407327,
+    "Collect Singed Necklace": 8407328,
+    "Collect Moonbell Necklace": 8407329,
+    "Collect Thorn Necklace": 8407330,
+    "Collect Codex Necklace": 8407331,
+    "Collect Smoke Pearl Necklace": 8407332,
+    "Collect Knight's Necklace": 8407333,
+    "Collect Chime Necklace": 8407334,
+    "Collect Enigmatic Necklace": 8407335,
+    "Collect Eruptive Necklace": 8407336,
+    "Collect Helio Necklace": 8407337,
+    "Collect Needle Necklace": 8407338,
+    "Collect Warped Necklace": 8407339,
+    "Collect Bombshell Necklace": 8407340,
+    "Collect Warrior Helmet": 8407341,
+    "Collect Warrior Chestplate": 8407342,
+    "Collect Warrior Greaves": 8407343,
+    "Collect Skirmisher Harness": 8407344,
+    "Collect Bomb Scarab Visor": 8407345,
+    "Collect Bomb Scarab Harness": 8407346,
+    "Collect Bomb Scarab Legs": 8407347,
+    "Collect Moss Mask": 8407348,
+    "Collect Moss Chestpiece": 8407349,
+    "Collect Moss Leggings": 8407350,
+    "Collect Hoppy Egg": 8407351,
+    "Hatch Hoppet": 8407352,
+    "Collect Lazy Egg": 8407353,
+    "Hatch Cattiva": 8407354,
+    "Collect Glimmering Egg": 8407355,
+    "Hatch Azeos Jr.": 8407356,
+    "Slay Wingling": 8407357,
+    "Slay Searpent": 8407358,
+    "Collect Wingling Figurine": 8407359,
+    "Collect Searpent Figurine": 8407360,
+    "Collect Moss Block": 8407361,
+    "Collect Moorshroom": 8407362,
+    "Collect Saddle": 8407363,
+    "Collect Racing Saddle": 8407364,
+    "Slay Orex": 8407365,
+    "Collect Orex Truffle": 8407366,
 }
 
 LOCATION_METADATA = {
@@ -2661,10 +2728,8 @@ LOCATION_METADATA = {
     ),
     "Collect Meadow Block": (
         "blocksanity",
-        "defeat_core_commander",
-        (
-            "lower_wall",
-        ),
+        "lower_wall",
+        (),
     ),
     "Collect Clay Block": (
         "blocksanity",
@@ -8549,7 +8614,7 @@ LOCATION_METADATA = {
     ),
     "Collect Purple Glowbug": (
         "critters",
-        "defeat_core_commander",
+        "defeat_sahabar",
         (
             "defeat_nimruza",
         ),
@@ -8691,6 +8756,458 @@ LOCATION_METADATA = {
         (
             "defeat_sahabar",
         ),
+    ),
+    "Collect Hookshot": (
+        "accessanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Gilded Hookshot": (
+        "accessanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Withered Scepter": (
+        "weaponsanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Runestone Scepter": (
+        "weaponsanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Blightbloom Scepter": (
+        "weaponsanity",
+        "defeat_core_commander",
+        (
+            "lower_wall",
+        ),
+    ),
+    "Collect Abyssal Scepter": (
+        "weaponsanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Hollowcore Scepter": (
+        "weaponsanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+            "defeat_omoroth",
+            "defeat_ra_akar",
+        ),
+    ),
+    "Collect Pandoric Scepter": (
+        "weaponsanity",
+        "defeat_sahabar",
+        (
+            "defeat_core_commander",
+            "rift_statue_license",
+            "progressive_furnace_license",
+            "progressive_furnace_license",
+            "progressive_furnace_license",
+        ),
+    ),
+    "Collect Corrosion Staff": (
+        "weaponsanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Blizzard Staff": (
+        "weaponsanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Collect Sniper Rifle": (
+        "weaponsanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Collect Toothed Ring": (
+        "jewelrysanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Azure Ring": (
+        "jewelrysanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Singed Ring": (
+        "jewelrysanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Moonbell Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "lower_wall",
+        ),
+    ),
+    "Collect Infested Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "lower_wall",
+        ),
+    ),
+    "Collect Scaled Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Bubble Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Brimstone Shard Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Sacred Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Collect Lava Spike Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Collect Power Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Collect Clarity Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+            "defeat_omoroth",
+            "defeat_ra_akar",
+        ),
+    ),
+    "Collect Brimstone Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+            "defeat_omoroth",
+            "defeat_ra_akar",
+        ),
+    ),
+    "Collect Warped Ring": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+            "defeat_omoroth",
+            "defeat_ra_akar",
+        ),
+    ),
+    "Collect Jailor's Ring": (
+        "jewelrysanity",
+        "defeat_sahabar",
+        (
+            "defeat_nimruza",
+        ),
+    ),
+    "Collect Azure Necklace": (
+        "jewelrysanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Orb Necklace": (
+        "jewelrysanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Singed Necklace": (
+        "jewelrysanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Moonbell Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "lower_wall",
+        ),
+    ),
+    "Collect Thorn Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "lower_wall",
+        ),
+    ),
+    "Collect Codex Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Smoke Pearl Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Knight's Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Chime Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Enigmatic Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Collect Eruptive Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Collect Helio Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+            "defeat_omoroth",
+            "defeat_ra_akar",
+        ),
+    ),
+    "Collect Needle Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+            "defeat_omoroth",
+            "defeat_ra_akar",
+        ),
+    ),
+    "Collect Warped Necklace": (
+        "jewelrysanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+            "defeat_omoroth",
+            "defeat_ra_akar",
+        ),
+    ),
+    "Collect Bombshell Necklace": (
+        "jewelrysanity",
+        "defeat_sahabar",
+        (
+            "defeat_nimruza",
+        ),
+    ),
+    "Collect Warrior Helmet": (
+        "armorsanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Warrior Chestplate": (
+        "armorsanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Warrior Greaves": (
+        "armorsanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Skirmisher Harness": (
+        "armorsanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Bomb Scarab Visor": (
+        "armorsanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Collect Bomb Scarab Harness": (
+        "armorsanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Collect Bomb Scarab Legs": (
+        "armorsanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Collect Moss Mask": (
+        "armorsanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Moss Chestpiece": (
+        "armorsanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Moss Leggings": (
+        "armorsanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Hoppy Egg": (
+        "petsanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Hatch Hoppet": (
+        "petsanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+            "egg_incubator_license",
+        ),
+    ),
+    "Collect Lazy Egg": (
+        "petsanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+        ),
+    ),
+    "Hatch Cattiva": (
+        "petsanity",
+        "defeat_core_commander",
+        (
+            "defeat_omoroth",
+            "egg_incubator_license",
+        ),
+    ),
+    "Collect Glimmering Egg": (
+        "petsanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Hatch Azeos Jr.": (
+        "petsanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+            "egg_incubator_license",
+        ),
+    ),
+    "Slay Wingling": (
+        "enemies",
+        "lower_wall",
+        (),
+    ),
+    "Slay Searpent": (
+        "enemies",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Wingling Figurine": (
+        "figurinesanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Searpent Figurine": (
+        "figurinesanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+        ),
+    ),
+    "Collect Moss Block": (
+        "blocksanity",
+        "lower_wall",
+        (),
+    ),
+    "Collect Moorshroom": (
+        "food",
+        "lower_wall",
+        (),
+    ),
+    "Collect Saddle": (
+        "toolsanity",
+        "lower_wall",
+        (
+            "livestock_workbench_license",
+            "progressive_furnace_license",
+            "progressive_furnace_license",
+        ),
+    ),
+    "Collect Racing Saddle": (
+        "toolsanity",
+        "defeat_core_commander",
+        (
+            "defeat_azeos",
+            "defeat_omoroth",
+            "defeat_ra_akar",
+            "livestock_workbench_license",
+            "progressive_furnace_license",
+            "progressive_furnace_license",
+            "progressive_furnace_license",
+        ),
+    ),
+    "Slay Orex": (
+        "cattle_mutilation",
+        "lower_wall",
+        (),
+    ),
+    "Collect Orex Truffle": (
+        "food",
+        "lower_wall",
+        (),
     ),
 }
 

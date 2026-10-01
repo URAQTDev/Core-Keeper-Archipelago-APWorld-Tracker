@@ -156,7 +156,7 @@ class PopTrackerTests(unittest.TestCase):
     def test_every_variant_lays_out_every_check_exactly_once(self):
         catalog = json.loads((ROOT / "data" / "canonical_catalog.json").read_text())
         expected = [check["key"] for check in catalog["checks"]]
-        self.assertEqual(1115, len(expected))
+        self.assertEqual(1182, len(expected))
         for variant in ("medium", "small", "large", "xl"):
             layout = json.loads(
                 (ROOT / "poptracker" / variant / "layouts" / "tracker.json").read_text()
@@ -254,7 +254,7 @@ class PopTrackerTests(unittest.TestCase):
             self.assertEqual("ObjectInfo.icon", manifest[key]["unity_object_type"], key)
             self.assertTrue(manifest[key]["source"].startswith("local_game_"), key)
         pets = {key for key in manifest if key.startswith("hatch_")}
-        self.assertEqual(14, len(pets))
+        self.assertEqual(17, len(pets))
         for key in pets:
             self.assertEqual("ObjectInfo.icon", manifest[key]["unity_object_type"], key)
             self.assertTrue(manifest[key]["usage_status"].startswith("verified_exact_local_game_"), key)

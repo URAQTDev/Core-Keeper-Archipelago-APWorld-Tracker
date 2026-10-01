@@ -22234,5 +22234,1276 @@
     "visibility_rules": [
       "option_food"
     ]
+  },
+  {
+    "name": "Collect Hookshot",
+    "chest_unopened_img": "images/check-icons/8407300.png",
+    "chest_opened_img": "images/check-icons-disabled/8407300.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_accessanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_accessanity"
+    ]
+  },
+  {
+    "name": "Collect Gilded Hookshot",
+    "chest_unopened_img": "images/check-icons/8407301.png",
+    "chest_opened_img": "images/check-icons-disabled/8407301.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_accessanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_accessanity"
+    ]
+  },
+  {
+    "name": "Collect Withered Scepter",
+    "chest_unopened_img": "images/check-icons/8407302.png",
+    "chest_opened_img": "images/check-icons-disabled/8407302.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_weaponsanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_weaponsanity"
+    ]
+  },
+  {
+    "name": "Collect Runestone Scepter",
+    "chest_unopened_img": "images/check-icons/8407303.png",
+    "chest_opened_img": "images/check-icons-disabled/8407303.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_weaponsanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_weaponsanity"
+    ]
+  },
+  {
+    "name": "Collect Blightbloom Scepter",
+    "chest_unopened_img": "images/check-icons/8407304.png",
+    "chest_opened_img": "images/check-icons-disabled/8407304.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_weaponsanity"
+        ],
+        "access_rules": [
+          "defeat_glurch,defeat_ghorm,defeat_malugaz"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_weaponsanity"
+    ]
+  },
+  {
+    "name": "Collect Abyssal Scepter",
+    "chest_unopened_img": "images/check-icons/8407305.png",
+    "chest_opened_img": "images/check-icons-disabled/8407305.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_weaponsanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_weaponsanity"
+    ]
+  },
+  {
+    "name": "Collect Hollowcore Scepter",
+    "chest_unopened_img": "images/check-icons/8407306.png",
+    "chest_opened_img": "images/check-icons-disabled/8407306.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_weaponsanity"
+        ],
+        "access_rules": [
+          "defeat_azeos,defeat_omoroth,defeat_ra_akar"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_weaponsanity"
+    ]
+  },
+  {
+    "name": "Collect Pandoric Scepter",
+    "chest_unopened_img": "images/check-icons/8407307.png",
+    "chest_opened_img": "images/check-icons-disabled/8407307.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_2,option_weaponsanity"
+        ],
+        "access_rules": [
+          "defeat_core_commander,rift_statue_license,progressive_furnace_license,progressive_furnace_license,progressive_furnace_license"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_weaponsanity"
+    ]
+  },
+  {
+    "name": "Collect Corrosion Staff",
+    "chest_unopened_img": "images/check-icons/8407308.png",
+    "chest_opened_img": "images/check-icons-disabled/8407308.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_weaponsanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_weaponsanity"
+    ]
+  },
+  {
+    "name": "Collect Blizzard Staff",
+    "chest_unopened_img": "images/check-icons/8407309.png",
+    "chest_opened_img": "images/check-icons-disabled/8407309.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_weaponsanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_weaponsanity"
+    ]
+  },
+  {
+    "name": "Collect Sniper Rifle",
+    "chest_unopened_img": "images/check-icons/8407310.png",
+    "chest_opened_img": "images/check-icons-disabled/8407310.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_weaponsanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_weaponsanity"
+    ]
+  },
+  {
+    "name": "Collect Toothed Ring",
+    "chest_unopened_img": "images/check-icons/8407311.png",
+    "chest_opened_img": "images/check-icons-disabled/8407311.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_jewelrysanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Azure Ring",
+    "chest_unopened_img": "images/check-icons/8407312.png",
+    "chest_opened_img": "images/check-icons-disabled/8407312.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_jewelrysanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Singed Ring",
+    "chest_unopened_img": "images/check-icons/8407313.png",
+    "chest_opened_img": "images/check-icons-disabled/8407313.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_jewelrysanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Moonbell Ring",
+    "chest_unopened_img": "images/check-icons/8407314.png",
+    "chest_opened_img": "images/check-icons-disabled/8407314.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_glurch,defeat_ghorm,defeat_malugaz"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Infested Ring",
+    "chest_unopened_img": "images/check-icons/8407315.png",
+    "chest_opened_img": "images/check-icons-disabled/8407315.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_glurch,defeat_ghorm,defeat_malugaz"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Scaled Ring",
+    "chest_unopened_img": "images/check-icons/8407316.png",
+    "chest_opened_img": "images/check-icons-disabled/8407316.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Bubble Ring",
+    "chest_unopened_img": "images/check-icons/8407317.png",
+    "chest_opened_img": "images/check-icons-disabled/8407317.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Brimstone Shard Ring",
+    "chest_unopened_img": "images/check-icons/8407318.png",
+    "chest_opened_img": "images/check-icons-disabled/8407318.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Sacred Ring",
+    "chest_unopened_img": "images/check-icons/8407319.png",
+    "chest_opened_img": "images/check-icons-disabled/8407319.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Lava Spike Ring",
+    "chest_unopened_img": "images/check-icons/8407320.png",
+    "chest_opened_img": "images/check-icons-disabled/8407320.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Power Ring",
+    "chest_unopened_img": "images/check-icons/8407321.png",
+    "chest_opened_img": "images/check-icons-disabled/8407321.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Clarity Ring",
+    "chest_unopened_img": "images/check-icons/8407322.png",
+    "chest_opened_img": "images/check-icons-disabled/8407322.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos,defeat_omoroth,defeat_ra_akar"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Brimstone Ring",
+    "chest_unopened_img": "images/check-icons/8407323.png",
+    "chest_opened_img": "images/check-icons-disabled/8407323.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos,defeat_omoroth,defeat_ra_akar"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Warped Ring",
+    "chest_unopened_img": "images/check-icons/8407324.png",
+    "chest_opened_img": "images/check-icons-disabled/8407324.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos,defeat_omoroth,defeat_ra_akar"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Jailor's Ring",
+    "chest_unopened_img": "images/check-icons/8407325.png",
+    "chest_opened_img": "images/check-icons-disabled/8407325.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_2,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_nimruza"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Azure Necklace",
+    "chest_unopened_img": "images/check-icons/8407326.png",
+    "chest_opened_img": "images/check-icons-disabled/8407326.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_jewelrysanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Orb Necklace",
+    "chest_unopened_img": "images/check-icons/8407327.png",
+    "chest_opened_img": "images/check-icons-disabled/8407327.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_jewelrysanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Singed Necklace",
+    "chest_unopened_img": "images/check-icons/8407328.png",
+    "chest_opened_img": "images/check-icons-disabled/8407328.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_jewelrysanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Moonbell Necklace",
+    "chest_unopened_img": "images/check-icons/8407329.png",
+    "chest_opened_img": "images/check-icons-disabled/8407329.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_glurch,defeat_ghorm,defeat_malugaz"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Thorn Necklace",
+    "chest_unopened_img": "images/check-icons/8407330.png",
+    "chest_opened_img": "images/check-icons-disabled/8407330.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_glurch,defeat_ghorm,defeat_malugaz"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Codex Necklace",
+    "chest_unopened_img": "images/check-icons/8407331.png",
+    "chest_opened_img": "images/check-icons-disabled/8407331.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Smoke Pearl Necklace",
+    "chest_unopened_img": "images/check-icons/8407332.png",
+    "chest_opened_img": "images/check-icons-disabled/8407332.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Knight's Necklace",
+    "chest_unopened_img": "images/check-icons/8407333.png",
+    "chest_opened_img": "images/check-icons-disabled/8407333.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Chime Necklace",
+    "chest_unopened_img": "images/check-icons/8407334.png",
+    "chest_opened_img": "images/check-icons-disabled/8407334.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Enigmatic Necklace",
+    "chest_unopened_img": "images/check-icons/8407335.png",
+    "chest_opened_img": "images/check-icons-disabled/8407335.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Eruptive Necklace",
+    "chest_unopened_img": "images/check-icons/8407336.png",
+    "chest_opened_img": "images/check-icons-disabled/8407336.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Helio Necklace",
+    "chest_unopened_img": "images/check-icons/8407337.png",
+    "chest_opened_img": "images/check-icons-disabled/8407337.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos,defeat_omoroth,defeat_ra_akar"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Needle Necklace",
+    "chest_unopened_img": "images/check-icons/8407338.png",
+    "chest_opened_img": "images/check-icons-disabled/8407338.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos,defeat_omoroth,defeat_ra_akar"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Warped Necklace",
+    "chest_unopened_img": "images/check-icons/8407339.png",
+    "chest_opened_img": "images/check-icons-disabled/8407339.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_azeos,defeat_omoroth,defeat_ra_akar"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Bombshell Necklace",
+    "chest_unopened_img": "images/check-icons/8407340.png",
+    "chest_opened_img": "images/check-icons-disabled/8407340.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_2,option_jewelrysanity"
+        ],
+        "access_rules": [
+          "defeat_nimruza"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_jewelrysanity"
+    ]
+  },
+  {
+    "name": "Collect Warrior Helmet",
+    "chest_unopened_img": "images/check-icons/8407341.png",
+    "chest_opened_img": "images/check-icons-disabled/8407341.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_armorsanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_armorsanity"
+    ]
+  },
+  {
+    "name": "Collect Warrior Chestplate",
+    "chest_unopened_img": "images/check-icons/8407342.png",
+    "chest_opened_img": "images/check-icons-disabled/8407342.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_armorsanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_armorsanity"
+    ]
+  },
+  {
+    "name": "Collect Warrior Greaves",
+    "chest_unopened_img": "images/check-icons/8407343.png",
+    "chest_opened_img": "images/check-icons-disabled/8407343.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_armorsanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_armorsanity"
+    ]
+  },
+  {
+    "name": "Collect Skirmisher Harness",
+    "chest_unopened_img": "images/check-icons/8407344.png",
+    "chest_opened_img": "images/check-icons-disabled/8407344.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_armorsanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_armorsanity"
+    ]
+  },
+  {
+    "name": "Collect Bomb Scarab Visor",
+    "chest_unopened_img": "images/check-icons/8407345.png",
+    "chest_opened_img": "images/check-icons-disabled/8407345.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_armorsanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_armorsanity"
+    ]
+  },
+  {
+    "name": "Collect Bomb Scarab Harness",
+    "chest_unopened_img": "images/check-icons/8407346.png",
+    "chest_opened_img": "images/check-icons-disabled/8407346.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_armorsanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_armorsanity"
+    ]
+  },
+  {
+    "name": "Collect Bomb Scarab Legs",
+    "chest_unopened_img": "images/check-icons/8407347.png",
+    "chest_opened_img": "images/check-icons-disabled/8407347.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_armorsanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_armorsanity"
+    ]
+  },
+  {
+    "name": "Collect Moss Mask",
+    "chest_unopened_img": "images/check-icons/8407348.png",
+    "chest_opened_img": "images/check-icons-disabled/8407348.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_armorsanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_armorsanity"
+    ]
+  },
+  {
+    "name": "Collect Moss Chestpiece",
+    "chest_unopened_img": "images/check-icons/8407349.png",
+    "chest_opened_img": "images/check-icons-disabled/8407349.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_armorsanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_armorsanity"
+    ]
+  },
+  {
+    "name": "Collect Moss Leggings",
+    "chest_unopened_img": "images/check-icons/8407350.png",
+    "chest_opened_img": "images/check-icons-disabled/8407350.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_armorsanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_armorsanity"
+    ]
+  },
+  {
+    "name": "Collect Hoppy Egg",
+    "chest_unopened_img": "images/check-icons/8407351.png",
+    "chest_opened_img": "images/check-icons-disabled/8407351.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_petsanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_petsanity"
+    ]
+  },
+  {
+    "name": "Hatch Hoppet",
+    "chest_unopened_img": "images/check-icons/8407352.png",
+    "chest_opened_img": "images/check-icons-disabled/8407352.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_petsanity"
+        ],
+        "access_rules": [
+          "defeat_azeos,egg_incubator_license"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_petsanity"
+    ]
+  },
+  {
+    "name": "Collect Lazy Egg",
+    "chest_unopened_img": "images/check-icons/8407353.png",
+    "chest_opened_img": "images/check-icons-disabled/8407353.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_petsanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_petsanity"
+    ]
+  },
+  {
+    "name": "Hatch Cattiva",
+    "chest_unopened_img": "images/check-icons/8407354.png",
+    "chest_opened_img": "images/check-icons-disabled/8407354.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_petsanity"
+        ],
+        "access_rules": [
+          "defeat_omoroth,egg_incubator_license"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_petsanity"
+    ]
+  },
+  {
+    "name": "Collect Glimmering Egg",
+    "chest_unopened_img": "images/check-icons/8407355.png",
+    "chest_opened_img": "images/check-icons-disabled/8407355.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_petsanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_petsanity"
+    ]
+  },
+  {
+    "name": "Hatch Azeos Jr.",
+    "chest_unopened_img": "images/check-icons/8407356.png",
+    "chest_opened_img": "images/check-icons-disabled/8407356.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_petsanity"
+        ],
+        "access_rules": [
+          "defeat_azeos,egg_incubator_license"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_petsanity"
+    ]
+  },
+  {
+    "name": "Slay Wingling",
+    "chest_unopened_img": "images/check-icons/8407357.png",
+    "chest_opened_img": "images/check-icons-disabled/8407357.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_enemies"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_enemies"
+    ]
+  },
+  {
+    "name": "Slay Searpent",
+    "chest_unopened_img": "images/check-icons/8407358.png",
+    "chest_opened_img": "images/check-icons-disabled/8407358.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_enemies"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_enemies"
+    ]
+  },
+  {
+    "name": "Collect Wingling Figurine",
+    "chest_unopened_img": "images/check-icons/8407359.png",
+    "chest_opened_img": "images/check-icons-disabled/8407359.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_figurinesanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_figurinesanity"
+    ]
+  },
+  {
+    "name": "Collect Searpent Figurine",
+    "chest_unopened_img": "images/check-icons/8407360.png",
+    "chest_opened_img": "images/check-icons-disabled/8407360.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_figurinesanity"
+        ],
+        "access_rules": [
+          "defeat_azeos"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_figurinesanity"
+    ]
+  },
+  {
+    "name": "Collect Moss Block",
+    "chest_unopened_img": "images/check-icons/8407361.png",
+    "chest_opened_img": "images/check-icons-disabled/8407361.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_blocksanity"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_blocksanity"
+    ]
+  },
+  {
+    "name": "Collect Moorshroom",
+    "chest_unopened_img": "images/check-icons/8407362.png",
+    "chest_opened_img": "images/check-icons-disabled/8407362.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_food"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_food"
+    ]
+  },
+  {
+    "name": "Collect Saddle",
+    "chest_unopened_img": "images/check-icons/8407363.png",
+    "chest_opened_img": "images/check-icons-disabled/8407363.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_toolsanity"
+        ],
+        "access_rules": [
+          "livestock_workbench_license,progressive_furnace_license,progressive_furnace_license"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_toolsanity"
+    ]
+  },
+  {
+    "name": "Collect Racing Saddle",
+    "chest_unopened_img": "images/check-icons/8407364.png",
+    "chest_opened_img": "images/check-icons-disabled/8407364.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_1,option_toolsanity"
+        ],
+        "access_rules": [
+          "defeat_azeos,defeat_omoroth,defeat_ra_akar,livestock_workbench_license,progressive_furnace_license,progressive_furnace_license,progressive_furnace_license"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_toolsanity"
+    ]
+  },
+  {
+    "name": "Slay Orex",
+    "chest_unopened_img": "images/check-icons/8407365.png",
+    "chest_opened_img": "images/check-icons-disabled/8407365.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_cattle_mutilation"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_cattle_mutilation"
+    ]
+  },
+  {
+    "name": "Collect Orex Truffle",
+    "chest_unopened_img": "images/check-icons/8407366.png",
+    "chest_opened_img": "images/check-icons-disabled/8407366.png",
+    "sections": [
+      {
+        "name": "Checked",
+        "item_count": 1,
+        "visibility_rules": [
+          "goal_stage_0,option_food"
+        ]
+      }
+    ],
+    "visibility_rules": [
+      "option_food"
+    ]
   }
 ]

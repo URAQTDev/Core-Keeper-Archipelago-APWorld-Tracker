@@ -1,5 +1,5 @@
 param(
-    [string]$PopTrackerPath = 'poptracker',
+    [string]$PopTrackerPath = 'C:\Users\QT\Documents\Archipelago\PopTracker-0.35.3-win64\poptracker\poptracker.exe',
     [string]$PackPath = (Join-Path (Split-Path -Parent $PSScriptRoot) 'dist\core_keeper_poptracker.zip'),
     [string]$Variant = 'medium',
     [int]$ObservationSeconds = 5

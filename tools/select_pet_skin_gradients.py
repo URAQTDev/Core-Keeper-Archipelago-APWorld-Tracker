@@ -6,6 +6,9 @@ from pathlib import Path
 
 
 CHECK_TO_PET = {
+    "hatch_electro_pet": "PetElectric", "hatch_arcane_symbiote": "PetMagic",
+    "hatch_hoppet": "PetFrog", "hatch_cattiva": "PetMeleeCat",
+    "hatch_azeos_jr": "PetBirdBoss",
     "hatch_subterrier": "PetDog", "hatch_embertail": "PetCat",
     "hatch_owlux": "PetBird", "hatch_jr_orange_slime": "PetSlimeBlob",
     "hatch_earie": "PetWarlock", "hatch_prince_slime": "PetPrinceSlimeBlob",
@@ -34,8 +37,7 @@ def main():
             "source": f"PetInfosTable/{pet_id}/skins/0/gradientMapRef",
         }
     selected = args.export / "pet-skins/selected-gradients.json"
-    # PetElectric and PetMagic use already-colored fixed ObjectInfo icons. They
-    # must not receive a selectable-pet gradient or an inferred second tint.
+    # In 1.3, Electric and Magic also use grayscale icons and selectable skins.
     selected.write_text(json.dumps(output, indent=2) + "\n")
     print(f"Selected {len(output)} deterministic pet gradients ({len(CHECK_TO_PET)} direct skin references).")
 

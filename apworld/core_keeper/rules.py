@@ -381,7 +381,7 @@ def set_rules(world) -> None:
             metadata = LOCATION_METADATA.get(location_name)
             if metadata is None or metadata[0] != "valuablesanity":
                 continue
-            required = {milestone_items[key] for key in metadata[2]}
+            required = {milestone_items[key] for key in metadata[2] if key in milestone_items}
             set_rule(
                 world.get_location(location_name),
                 lambda state, required=required: state.has_all(required, world.player),
@@ -428,7 +428,7 @@ def set_rules(world) -> None:
             metadata = LOCATION_METADATA.get(location_name)
             if metadata is None or metadata[0] != "toolsanity":
                 continue
-            required = {milestone_items[key] for key in metadata[2]}
+            required = {milestone_items[key] for key in metadata[2] if key in milestone_items}
             workbench_stage, furnace_stage, table_saw = license_stages.get(
                 location_name, (0, 0, False))
             set_rule(
@@ -492,7 +492,7 @@ def set_rules(world) -> None:
             metadata = LOCATION_METADATA.get(location_name)
             if metadata is None or metadata[0] != "weaponsanity":
                 continue
-            required = {milestone_items[key] for key in metadata[2]}
+            required = {milestone_items[key] for key in metadata[2] if key in milestone_items}
             anvil_stage, furnace_stage, distillery, rift_statue, smithing_stage = (
                 license_stages.get(location_name, (0, 0, False, False, 0)))
             set_rule(
@@ -553,7 +553,7 @@ def set_rules(world) -> None:
             metadata = LOCATION_METADATA.get(location_name)
             if metadata is None or metadata[0] != "accessanity":
                 continue
-            required = {milestone_items[key] for key in metadata[2]}
+            required = {milestone_items[key] for key in metadata[2] if key in milestone_items}
             workbench, furnace, anvil, pouch, distillery, hologram = license_stages.get(
                 location_name, (0, 0, 0, False, False, False))
             set_rule(
@@ -597,7 +597,7 @@ def set_rules(world) -> None:
             metadata = LOCATION_METADATA.get(location_name)
             if metadata is None or metadata[0] != "jewelrysanity":
                 continue
-            required = {milestone_items[key] for key in metadata[2]}
+            required = {milestone_items[key] for key in metadata[2] if key in milestone_items}
             furnace, jewelry = license_stages.get(location_name, (0, 0))
             set_rule(
                 world.get_location(location_name),
@@ -750,6 +750,7 @@ def set_rules(world) -> None:
         "rift_statue_license": "Rift Statue License",
         "table_saw_license": "Table Saw License",
     }
+    license_items["livestock_workbench_license"] = "Livestock Workbench License"
     for location in world.multiworld.get_locations(world.player):
         metadata = LOCATION_METADATA.get(location.name)
         if metadata is None:

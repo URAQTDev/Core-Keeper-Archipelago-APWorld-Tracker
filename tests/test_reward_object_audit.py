@@ -32,11 +32,11 @@ class RewardObjectAuditTests(unittest.TestCase):
         for reward in rewards:
             counts[reward["option"]] = counts.get(reward["option"], 0) + 1
         self.assertEqual({
-            "reward_tools": 41,
-            "reward_weapons": 75,
-            "reward_jewelry": 97,
-            "reward_accessories": 59,
-            "reward_armor": 188,
+            "reward_tools": 43,
+            "reward_weapons": 84,
+            "reward_jewelry": 127,
+            "reward_accessories": 61,
+            "reward_armor": 198,
         }, counts)
         audited = {record["internal_name"] for record in catalog["objects"]}
         self.assertFalse([

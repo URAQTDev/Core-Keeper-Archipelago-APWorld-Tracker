@@ -21,47 +21,6 @@ class CoreKeeperWorld(World):
     item_name_to_id = items.ITEM_NAME_TO_ID
     location_name_to_id = LOCATION_NAME_TO_ID
 
-    def generate_early(self) -> None:
-        required_items = sum(
-            copies for _, option_name, copies in LICENSE_OPTIONS
-            if getattr(self.options, option_name)
-        )
-        if required_items == 0:
-            return
-        boss_count = {3: 3, 2: 10, 1: 12, 0: 20}[int(self.options.goal)]
-        location_count = (
-            boss_count
-            + ({3: 13, 2: 29, 1: 34, 0: 34}[int(self.options.goal)] if self.options.raw_materials else 0)
-            + ({3: 6, 2: 12, 1: 14, 0: 14}[int(self.options.goal)] if self.options.refined_materials else 0)
-            + ({3: 1, 2: 15, 1: 18, 0: 19}[int(self.options.goal)] if self.options.unique_materials else 0)
-            + ({3: 3, 2: 7, 1: 9, 0: 9}[int(self.options.goal)] if self.options.key_items else 0)
-            + ({3: 6, 2: 14, 1: 14, 0: 14}[int(self.options.goal)] if self.options.seeds else 0)
-            + ({3: 10, 2: 18, 1: 20, 0: 20}[int(self.options.goal)] if self.options.food else 0)
-            + ({3: 4, 2: 11, 1: 11, 0: 11}[int(self.options.goal)] if self.options.goldensanity else 0)
-            + ({3: 3, 2: 10, 1: 10, 0: 10}[int(self.options.goal)] if self.options.cardsanity else 0)
-            + ({3: 7, 2: 18, 1: 23, 0: 23}[int(self.options.goal)] if self.options.blocksanity else 0)
-            + ({3: 12, 2: 39, 1: 44, 0: 44}[int(self.options.goal)] if self.options.fishsanity else 0)
-            + ({3: 22, 2: 55, 1: 71, 0: 71}[int(self.options.goal)] if self.options.figurinesanity else 0)
-            + ({3: 41, 2: 115, 1: 118, 0: 118}[int(self.options.goal)] if self.options.valuablesanity else 0)
-            + ({3: 23, 2: 41, 1: 41, 0: 41}[int(self.options.goal)] if self.options.toolsanity else 0)
-            + ({3: 32, 2: 69, 1: 75, 0: 75}[int(self.options.goal)] if self.options.weaponsanity else 0)
-            + ({3: 25, 2: 59, 1: 60, 0: 60}[int(self.options.goal)] if self.options.accessanity else 0)
-            + ({3: 45, 2: 101, 1: 104, 0: 104}[int(self.options.goal)] if self.options.jewelrysanity else 0)
-            + ({3: 60, 2: 170, 1: 188, 0: 188}[int(self.options.goal)] if self.options.armorsanity else 0)
-            + ({3: 16, 2: 26, 1: 28, 0: 28}[int(self.options.goal)] if self.options.petsanity else 0)
-            + ({3: 2, 2: 4, 1: 4, 0: 5}[int(self.options.goal)] if self.options.merchantsanity else 0)
-            + ({3: 18, 2: 38, 1: 50, 0: 50}[int(self.options.goal)] if self.options.enemies else 0)
-            + ({3: 3, 2: 6, 1: 6, 0: 6}[int(self.options.goal)] if self.options.cattle_mutilation else 0)
-            + ({3: 4, 2: 12, 1: 14, 0: 14}[int(self.options.goal)] if self.options.locked_chests else 0)
-            + ({3: 36, 2: 72, 1: 108, 0: 120}[int(self.options.goal)] if self.options.skillsanity else 0)
-        )
-        if location_count < required_items:
-            raise OptionError(
-                "The selected license rewards require at least "
-                f"{required_items} enabled Core Keeper checks, but this configuration has "
-                f"{location_count}. Enable more check sections or disable some licenses."
-            )
-
     def create_item(self, name: str) -> Item:
         return items.create_item(self, name)
 
@@ -72,6 +31,18 @@ class CoreKeeperWorld(World):
         regions.create_regions(self)
 
     def create_items(self) -> None:
+        # Count the actual enabled locations after regions are built. Static
+        # per-group counts become incorrect whenever the catalog grows.
+        required = sum(copies for _, option, copies in LICENSE_OPTIONS
+                       if getattr(self.options, option))
+        available = sum(location.address is not None
+                        for location in self.multiworld.get_locations(self.player))
+        if available < required:
+            raise OptionError(
+                f"The selected license rewards require at least {required} enabled "
+                f"Core Keeper checks, but this configuration has {available}. "
+                "Enable more check sections or disable some licenses."
+            )
         items.create_items(self)
 
     def allow_priority_overflow(self, item_names: list[str]) -> None:
@@ -212,7 +183,7 @@ class CoreKeeperWorld(World):
         ).digest()[:4], "little")
         return {
             "slot_data_version": 1,
-            "core_keeper_steam_build_id": 23543556,
+            "core_keeper_steam_build_id": 25625027,
             "enabled_licenses": [
                 item_name for item_name, option_name, _ in LICENSE_OPTIONS
                 if getattr(self.options, option_name)
@@ -225,6 +196,7 @@ class CoreKeeperWorld(World):
             "rune_song_cache": bool(self.options.rune_song_cache),
             "credence_of_ruin_cache": bool(self.options.credence_of_ruin_cache),
             "stormbringer_cache": bool(self.options.stormbringer_cache),
+            "veil_crux_cache": bool(self.options.veil_crux_cache),
             "reward_tools": bool(self.options.reward_tools),
             "reward_weapons": bool(self.options.reward_weapons),
             "reward_jewelry": bool(self.options.reward_jewelry),

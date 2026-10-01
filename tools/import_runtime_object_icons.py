@@ -12,7 +12,7 @@ from PIL import Image, ImageEnhance, ImageOps
 
 SUPPORTED_TRIGGER_KINDS = {"natural_acquisition", "unlock", "interact"}
 MIRROR_KEYS = {"talk_to_brave_merchant", "talk_to_otherworldly_merchant"}
-FIXED_COLORED_PET_KEYS = {"hatch_electro_pet", "hatch_arcane_symbiote"}
+FIXED_COLORED_PET_KEYS: set[str] = set()
 
 
 def apply_gradient(image: Image.Image, palette: list[list[int]]) -> Image.Image:

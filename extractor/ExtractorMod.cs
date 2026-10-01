@@ -14,7 +14,7 @@ namespace CoreKeeperArchipelago.Extractor;
 
 public sealed class ExtractorMod : IMod
 {
-    private const int SteamBuildId = 23543556;
+    private const int SteamBuildId = 25625027;
     private static readonly HashSet<string> SkillSpriteNames = new(StringComparer.Ordinal)
     {
         "skill_icons_mining",
@@ -168,6 +168,7 @@ public sealed class ExtractorMod : IMod
                     ["icon_file"] = iconFile,
                     ["small_icon_sprite_name"] = managedInfo?.smallIcon?.name,
                     ["small_icon_file"] = smallIconFile,
+                    ["icon_gradient"] = ExportCreatureIconGradient(world, database, info.objectID, info.variation, managedInfo),
                 };
             }
             var ingredients = new JArray();
@@ -228,7 +229,7 @@ public sealed class ExtractorMod : IMod
             }
             catch
             {
-                displayName = internalName;
+                displayName = I2.Loc.LocalizationManager.GetTranslation("Items/" + internalName) ?? internalName;
             }
 
             records.Add(new JObject
@@ -301,9 +302,16 @@ public sealed class ExtractorMod : IMod
         string skillIconDirectory = Path.Combine(directory, "skill-icons");
         Directory.CreateDirectory(skillIconDirectory);
         var skillIcons = new JObject();
-        foreach (Sprite sprite in Resources.FindObjectsOfTypeAll<Sprite>())
+        // Most skill sprites are not instantiated at the main menu. Load the
+        // game's icon tables and follow their sprite references explicitly.
+        IEnumerable<Sprite> skillSprites = Resources.LoadAll<SkillIconsTable>(string.Empty)
+            .Concat(Resources.FindObjectsOfTypeAll<SkillIconsTable>())
+            .SelectMany(table => table.skillIcons)
+            .Select(entry => entry.icon)
+            .Concat(Resources.FindObjectsOfTypeAll<Sprite>());
+        foreach (Sprite sprite in skillSprites)
         {
-            if (!SkillSpriteNames.Contains(sprite.name) || skillIcons.ContainsKey(sprite.name))
+            if (sprite == null || !SkillSpriteNames.Contains(sprite.name) || skillIcons.ContainsKey(sprite.name))
             {
                 continue;
             }
@@ -311,12 +319,45 @@ public sealed class ExtractorMod : IMod
             ExportSprite(sprite, Path.Combine(skillIconDirectory, file));
             skillIcons[sprite.name] = file;
         }
+        string[] missingSkills = SkillSpriteNames.Where(name => !skillIcons.ContainsKey(name)).ToArray();
+        if (missingSkills.Length != 0)
+            throw new InvalidOperationException("Skill icon export incomplete: " + string.Join(", ", missingSkills));
         File.WriteAllText(
             Path.Combine(skillIconDirectory, "manifest.json"),
             skillIcons.ToString(Formatting.Indented));
         ExportPetSkinEvidence(directory);
         File.WriteAllText(destination, output.ToString(Formatting.None) + Environment.NewLine);
         Debug.Log($"[Core Keeper Archipelago Extractor] Exported {records.Count} records to {destination}");
+    }
+
+    private static JToken ExportCreatureIconGradient(World world, PugDatabase.DatabaseBankCD database,
+        ObjectID objectId, int variation, ObjectInfo? info)
+    {
+        Entity prefab = PugDatabase.GetPrimaryPrefabEntity(objectId, database.databaseBankBlob, variation);
+        if (prefab == Entity.Null || !world.EntityManager.Exists(prefab)
+            || !world.EntityManager.HasComponent<IconSkinGradientFromVisualPrefabCD>(prefab))
+            return JValue.CreateNull();
+        GameObject? graphical = info?.prefabInfo.GetGraphical()?.gameObject;
+        if (graphical == null || !graphical.TryGetComponent<SpriteSkinFromEntityAndSeason>(out var skin))
+            throw new InvalidOperationException("Missing icon skin for " + objectId);
+        // Match UIManager.ApplyAnyIconGradientMap, using the ordinary season
+        // and first skin so tracker artwork is deterministic year-round.
+        foreach (var condition in skin.reskinConditions)
+        {
+            if ((condition.objectID != ObjectID.None && condition.objectID != objectId)
+                || (condition.dependsOnVariation && condition.variation != variation)
+                || condition.season != Season.None || condition.reskin.Count == 0) continue;
+            var gradient = condition.reskin[0].gradientMapRef.Get();
+            if (gradient == null || !gradient.hasData) break;
+            var colors = new JArray();
+            for (int i = 0; i < gradient.textureWidth; i++)
+            {
+                Color32 color = gradient.GetPixel(i);
+                colors.Add(new JArray(color.r, color.g, color.b));
+            }
+            return colors;
+        }
+        throw new InvalidOperationException("Missing ordinary icon gradient for " + objectId);
     }
 
     private static void ExportPetSkinEvidence(string directory)

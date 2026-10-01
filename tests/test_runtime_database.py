@@ -24,7 +24,7 @@ class RuntimeDatabaseTests(unittest.TestCase):
             ROOT / "data" / "source_manifest.json",
         )
         checked_in = json.loads(source.read_text(encoding="utf-8"))
-        self.assertEqual(2876, len(checked_in["records"]))
+        self.assertEqual(3020, len(checked_in["records"]))
         self.assertEqual(checked_in["records"], normalized["records"])
         self.assertEqual([4600], checked_in["unresolved_internal_station_recipe_ids"])
 

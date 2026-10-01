@@ -1,5 +1,5 @@
 param(
-    [string]$PythonPath = 'python'
+    [string]$PythonPath = 'C:\Users\QT\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -38,10 +38,15 @@ Copy-Item -LiteralPath (Join-Path $root 'LICENSE') -Destination (Join-Path $rele
 
 $pythonRoot = Split-Path -Parent $PythonPath
 Copy-Item -LiteralPath (Join-Path $pythonRoot 'LICENSE.txt') -Destination (Join-Path $releaseDirectory 'licenses\Python-LICENSE.txt')
-$sitePackages = Join-Path $pythonRoot 'Lib\site-packages'
-Copy-Item -LiteralPath (Get-ChildItem $sitePackages -Recurse -File -Filter LICENSE | Where-Object FullName -like '*pillow-*.dist-info*' | Select-Object -First 1).FullName -Destination (Join-Path $releaseDirectory 'licenses\Pillow-LICENSE.txt')
-Copy-Item -LiteralPath (Get-ChildItem $sitePackages -Recurse -File -Filter COPYING.txt | Where-Object FullName -like '*pyinstaller-*.dist-info*' | Select-Object -First 1).FullName -Destination (Join-Path $releaseDirectory 'licenses\PyInstaller-COPYING.txt')
-Copy-Item -LiteralPath (Get-ChildItem $sitePackages -Recurse -File -Filter LICENSE | Where-Object FullName -like '*pyinstaller_hooks_contrib-*.dist-info*' | Select-Object -First 1).FullName -Destination (Join-Path $releaseDirectory 'licenses\PyInstaller-hooks-contrib-LICENSE.txt')
+function Copy-PackageLicense([string]$Package, [string]$Filename, [string]$OutputName) {
+    # Resolve through the selected interpreter; dependencies may be in PYTHONPATH.
+    $licenseFile = & $PythonPath -c 'import importlib.metadata as m, pathlib, sys; d=m.distribution(sys.argv[1]); print(next(str(d.locate_file(f)) for f in d.files if pathlib.Path(f).name == sys.argv[2]))' $Package $Filename
+    if ($LASTEXITCODE -ne 0) { throw "Cannot locate license for $Package" }
+    Copy-Item -LiteralPath $licenseFile -Destination (Join-Path $releaseDirectory "licenses\$OutputName")
+}
+Copy-PackageLicense 'pillow' 'LICENSE' 'Pillow-LICENSE.txt'
+Copy-PackageLicense 'pyinstaller' 'COPYING.txt' 'PyInstaller-COPYING.txt'
+Copy-PackageLicense 'pyinstaller-hooks-contrib' 'LICENSE' 'PyInstaller-hooks-contrib-LICENSE.txt'
 
 $hash = (Get-FileHash -LiteralPath (Join-Path $releaseDirectory 'Install-Core-Keeper-Archipelago-Tracker.exe') -Algorithm SHA256).Hash.ToLowerInvariant()
 Set-Content -LiteralPath (Join-Path $releaseDirectory 'SHA256SUMS.txt') -Value "$hash  Install-Core-Keeper-Archipelago-Tracker.exe" -Encoding ascii

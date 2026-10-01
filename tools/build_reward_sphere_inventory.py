@@ -123,7 +123,7 @@ def reward_record(name: str) -> dict[str, object]:
                 "placement": "Seed-generated logic sphere; no additional placement constraint"}
     if name in {
         "Soul Seeker Cache", "Titan Breath Cache", "Phantom Spark Cache",
-        "Rune Song Cache", "Credence of Ruin Cache", "Stormbringer Cache",
+        "Rune Song Cache", "Credence of Ruin Cache", "Stormbringer Cache", "Veil Crux Cache",
     }:
         return {"category": "Legendary Caches", "copies": "1",
                 "enabled": f"{name} toggle",

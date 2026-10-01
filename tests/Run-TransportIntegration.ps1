@@ -1,8 +1,6 @@
 param(
     [int]$Port = 38406,
-    [string]$Slot = "Player",
-    [string]$ArchipelagoRoot = $env:ARCHIPELAGO_ROOT,
-    [string]$PythonPath = "python"
+    [string]$Slot = "Arin"
 )
 
 $ErrorActionPreference = "Stop"
@@ -13,6 +11,8 @@ $Multidata = Join-Path $ServerRoot "AP_90428350886166383246.archipelago"
 # MultiServer 0.7 derives its save name from the multidata filename; its
 # parsed --savefile value is currently not forwarded into Context.init_save.
 $SaveFile = Join-Path $ServerRoot "AP_90428350886166383246.apsave"
+$ArchipelagoRoot = "C:\Users\QT\Documents\Archipelago\Archipelago-main"
+$PythonPath = "C:\Users\QT\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe"
 $Dependencies = Join-Path $MainlineRoot ".deps"
 $Catalog = Join-Path $MainlineRoot "data\canonical_catalog.json"
 

@@ -20,7 +20,7 @@ class CheckGroupMetadataTests(unittest.TestCase):
             ROOT / "data" / "check_candidates.json",
         )
         self.assertEqual(expected, self.actual)
-        self.assertEqual(1122, sum(group["check_count"] for group in self.actual["groups"]))
+        self.assertEqual(1189, sum(group["check_count"] for group in self.actual["groups"]))
 
     def test_all_opt_in_check_groups_default_off(self):
         by_key = {group["key"]: group for group in self.actual["groups"]}

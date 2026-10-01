@@ -88,15 +88,15 @@ class ReleasePackageTests(unittest.TestCase):
             self.assertNotIn("CoreKeeperArchipelago/ModManifest.json", names)
 
     def test_component_versions_are_aligned(self) -> None:
+        manifest = json.loads((ROOT / "apworld/core_keeper/archipelago.json").read_text())
+        # Archipelago's Version parser accepts three integers, not SemVer RC suffixes.
+        self.assertRegex(manifest["world_version"], r"^\d+\.\d+\.\d+$")
+        self.assertEqual(manifest["world_version"], RELEASE.VERSION.split("-", 1)[0])
         self.assertIn(
-            '"world_version": "1.1.0"',
-            (ROOT / "apworld" / "core_keeper" / "archipelago.json").read_text(encoding="utf-8"),
-        )
-        self.assertIn(
-            '"package_version": "1.1.0"',
+            '"package_version": "1.2.0-rc.2"',
             (ROOT / "poptracker" / "manifest.json").read_text(encoding="utf-8"),
         )
-        self.assertEqual("1.1.0", RELEASE.VERSION)
+        self.assertEqual("1.2.0-rc.2", RELEASE.VERSION)
 
     def test_release_uses_texture_free_tracker_distribution(self) -> None:
         packaging = (ROOT / "tools" / "package_release.py").read_text(encoding="utf-8")

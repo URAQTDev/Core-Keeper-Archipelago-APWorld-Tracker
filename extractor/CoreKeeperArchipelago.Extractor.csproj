@@ -8,6 +8,9 @@
     <Deterministic>true</Deterministic>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="PugSprite"><HintPath>C:\Program Files (x86)\Steam\steamapps\common\Core Keeper\CoreKeeper_Data\Managed\PugSprite.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ScriptableData"><HintPath>C:\Program Files (x86)\Steam\steamapps\common\Core Keeper\CoreKeeper_Data\Managed\ScriptableData.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="I2"><HintPath>C:\Program Files (x86)\Steam\steamapps\common\Core Keeper\CoreKeeper_Data\Managed\I2.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Newtonsoft.Json"><HintPath>C:\Program Files (x86)\Steam\steamapps\common\Core Keeper\CoreKeeper_Data\Managed\Newtonsoft.Json.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="PugMod.SDK"><HintPath>C:\Program Files (x86)\Steam\steamapps\common\Core Keeper\CoreKeeper_Data\Managed\PugMod.SDK.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="PugMod.SDK.Runtime"><HintPath>C:\Program Files (x86)\Steam\steamapps\common\Core Keeper\CoreKeeper_Data\Managed\PugMod.SDK.Runtime.dll</HintPath><Private>false</Private></Reference>

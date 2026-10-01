@@ -14,7 +14,7 @@ class CheckCandidateTests(unittest.TestCase):
             (ROOT / "data" / "check_candidates.json").read_text(encoding="utf-8")
         )
         checks = data["checks"]
-        self.assertEqual(1122, len(checks))
+        self.assertEqual(1189, len(checks))
         self.assertEqual(len(checks), len({check["stable_id"] for check in checks}))
         self.assertEqual(len(checks), len({check["display_name"] for check in checks}))
         self.assertTrue(all(check["normal_logic"] is None for check in checks))

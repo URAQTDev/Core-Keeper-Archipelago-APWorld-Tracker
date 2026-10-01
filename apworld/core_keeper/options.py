@@ -291,6 +291,12 @@ class StormbringerCache(Toggle):
     default = 1
 
 
+class VeilCruxCache(Toggle):
+    """Adds one cache that always awards Veil Crux."""
+    display_name = "Veil Crux Cache"
+    default = 1
+
+
 class RewardTools(Toggle):
     """Adds all tools as rewards, randomly cuts access."""
     display_name = "Tools"
@@ -463,10 +469,10 @@ class Seeds(Toggle):
 
 class Food(Toggle):
     """Adds food checks such as Mushroom, Sunrice, and Atlantean Worm Heart.
-    All Bosses - 22 Checks
-    SAHABAR - 22 Checks
-    Core Commander - 20 Checks
-    Lower Wall - 10 Checks"""
+    All Bosses - 24 Checks
+    SAHABAR - 24 Checks
+    Core Commander - 22 Checks
+    Lower Wall - 12 Checks"""
 
     display_name = "Food"
     default = 1
@@ -507,10 +513,10 @@ class Cardsanity(Toggle):
 
 class Blocksanity(Toggle):
     """Adds wall-block check such as Dirt Block, Metropolis Block, and Fossil Block.
-    All Bosses - 23 Checks
-    SAHABAR - 23 Checks
-    Core Commander - 18 Checks
-    Lower Wall - 7 Checks"""
+    All Bosses - 24 Checks
+    SAHABAR - 24 Checks
+    Core Commander - 19 Checks
+    Lower Wall - 8 Checks"""
 
     display_name = "Blocks"
     default = 0
@@ -529,10 +535,10 @@ class Fishsanity(Toggle):
 
 class Figurinesanity(Toggle):
     """Adds enemy and boss figurine checks.
-    All Bosses - 71 Checks
-    SAHABAR - 71 Checks
-    Core Commander - 55 Checks
-    Lower Wall - 22 Checks"""
+    All Bosses - 73 Checks
+    SAHABAR - 73 Checks
+    Core Commander - 57 Checks
+    Lower Wall - 23 Checks"""
 
     display_name = "Figurinesanity"
     default = 0
@@ -551,10 +557,10 @@ class Valuablesanity(Toggle):
 
 class Toolsanity(Toggle):
     """Adds tool checks such as Wood Pickaxe, Bug Net, and Octarine Fishing Pole.
-    All Bosses - 41 Checks
-    SAHABAR - 41 Checks
-    Core Commander - 41 Checks
-    Lower Wall - 23 Checks"""
+    All Bosses - 43 Checks
+    SAHABAR - 43 Checks
+    Core Commander - 43 Checks
+    Lower Wall - 24 Checks"""
 
     display_name = "Toolsanity"
     default = 0
@@ -562,10 +568,10 @@ class Toolsanity(Toggle):
 
 class Weaponsanity(Toggle):
     """Adds weapon checks such as Rusty Dagger, Burnzooka, and Tome of the Deep.
-    All Bosses - 75 Checks
-    SAHABAR - 75 Checks
-    Core Commander - 69 Checks
-    Lower Wall - 32 Checks"""
+    All Bosses - 84 Checks
+    SAHABAR - 84 Checks
+    Core Commander - 77 Checks
+    Lower Wall - 35 Checks"""
 
     display_name = "Weaponsanity"
     default = 0
@@ -573,10 +579,10 @@ class Weaponsanity(Toggle):
 
 class Accessanity(Toggle):
     """Adds accessory checks such as Small Backpack, Medium Potion Pouch, and Royal Gel.
-    All Bosses - 59 Checks
-    SAHABAR - 59 Checks
-    Core Commander - 58 Checks
-    Lower Wall - 25 Checks"""
+    All Bosses - 61 Checks
+    SAHABAR - 61 Checks
+    Core Commander - 60 Checks
+    Lower Wall - 26 Checks"""
 
     display_name = "Accessanity"
     default = 0
@@ -584,10 +590,10 @@ class Accessanity(Toggle):
 
 class Jewelrysanity(Toggle):
     """Adds necklace and ring checks such as Cave Guppy Necklace and Skull Ring.
-    All Bosses - 97 Checks
-    SAHABAR - 97 Checks
-    Core Commander - 94 Checks
-    Lower Wall - 40 Checks"""
+    All Bosses - 127 Checks
+    SAHABAR - 127 Checks
+    Core Commander - 122 Checks
+    Lower Wall - 46 Checks"""
 
     display_name = "Jewelrysanity"
     default = 0
@@ -595,10 +601,10 @@ class Jewelrysanity(Toggle):
 
 class Armorsanity(Toggle):
     """Adds armor checks such as Wood Helm, Magma Torso Armor, and Welder Leggings.
-    All Bosses - 188 Checks
-    SAHABAR - 188 Checks
-    Core Commander - 170 Checks
-    Lower Wall - 60 Checks"""
+    All Bosses - 198 Checks
+    SAHABAR - 198 Checks
+    Core Commander - 180 Checks
+    Lower Wall - 67 Checks"""
 
     display_name = "Armorsanity"
     default = 0
@@ -606,9 +612,9 @@ class Armorsanity(Toggle):
 
 class Petsanity(Toggle):
     """Adds egg collection and pet hatching checks such as Collect Loyal Egg and Hatch Pheromoth.
-    All Bosses - 28 Checks
-    SAHABAR - 28 Checks
-    Core Commander - 26 Checks
+    All Bosses - 34 Checks
+    SAHABAR - 34 Checks
+    Core Commander - 32 Checks
     Lower Wall - 14 Checks"""
 
     display_name = "Pets"
@@ -628,21 +634,21 @@ class Merchantsanity(Toggle):
 
 class Enemies(Toggle):
     """Adds enemy checks for slaying each of the basic enemies.
-    All Bosses - 49 Checks
-    SAHABAR - 49 Checks
-    Core Commander - 37 Checks
-    Lower Wall - 18 Checks"""
+    All Bosses - 51 Checks
+    SAHABAR - 51 Checks
+    Core Commander - 39 Checks
+    Lower Wall - 19 Checks"""
 
     display_name = "Enemies"
     default = 1
 
 
 class CattleMutilation(Toggle):
-    """Adds checks for slaying the 7 livestock types such as Moolin, Dodo, and Crystal Snail.
-    All Bosses - 7 Checks
-    SAHABAR - 7 Checks
-    Core Commander - 7 Checks
-    Lower Wall - 3 Checks"""
+    """Adds checks for slaying the 8 livestock types such as Moolin, Dodo, and Crystal Snail.
+    All Bosses - 8 Checks
+    SAHABAR - 8 Checks
+    Core Commander - 8 Checks
+    Lower Wall - 4 Checks"""
 
     display_name = "Cattle Mutilation"
     default = 0
@@ -842,6 +848,7 @@ class CoreKeeperOptions(PerGameCommonOptions):
     rune_song_cache: RuneSongCache
     credence_of_ruin_cache: CredenceOfRuinCache
     stormbringer_cache: StormbringerCache
+    veil_crux_cache: VeilCruxCache
     raw_material_cache_weight: RawMaterialCacheWeight
     refined_material_cache_weight: RefinedMaterialCacheWeight
     potions_cache_weight: PotionsCacheWeight
@@ -945,6 +952,7 @@ option_groups = [
         RuneSongCache,
         CredenceOfRuinCache,
         StormbringerCache,
+        VeilCruxCache,
     ]),
     OptionGroup("Game Options", [DeathLink]),
     OptionGroup("Quality of Life", [

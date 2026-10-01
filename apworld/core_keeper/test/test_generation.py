@@ -38,14 +38,14 @@ class TestMainVersionSlice(CoreKeeperTestBase):
     def test_slot_data_is_plain_json_data(self) -> None:
         slot_data = self.world.fill_slot_data()
         self.assertEqual(1, slot_data["slot_data_version"])
-        self.assertEqual(23543556, slot_data["core_keeper_steam_build_id"])
+        self.assertEqual(25625027, slot_data["core_keeper_steam_build_id"])
         self.assertEqual(10, len(slot_data["enabled_licenses"]))
         self.assertEqual(3.0, slot_data["skill_xp_multiplier"])
         self.assertFalse(slot_data["skill_points"])
         self.assertTrue(slot_data["core_rewards"])
         for key in (
             "soul_seeker_cache", "titan_breath_cache", "phantom_spark_cache",
-            "rune_song_cache", "credence_of_ruin_cache", "stormbringer_cache",
+            "rune_song_cache", "credence_of_ruin_cache", "stormbringer_cache", "veil_crux_cache",
         ):
             self.assertTrue(slot_data[key])
         self.assertEqual(0, slot_data["empty_cache_weight"])
@@ -171,6 +171,7 @@ class TestAllOptionalChecksDisabled(CoreKeeperTestBase):
         "rune_song_cache": False,
         "credence_of_ruin_cache": False,
         "stormbringer_cache": False,
+        "veil_crux_cache": False,
     }
 
     def test_only_required_boss_check_remains(self) -> None:
@@ -274,7 +275,7 @@ class TestCoreCommanderBossChain(CoreKeeperTestBase):
         self.assertNotIn("Collect Oblidra's Heart", names)
         self.assertIn("Collect Paradise Fruit Basket", names)
         self.assertIn("Collect Splendid Amalgam", names)
-        self.assertEqual(20, sum(
+        self.assertEqual(22, sum(
             LOCATION_METADATA.get(location.name, (None,))[0] == "food"
             for location in self.multiworld.get_locations(self.player)
             if location.address is not None
@@ -305,7 +306,7 @@ class TestSahabarBossChain(CoreKeeperTestBase):
             for location in self.multiworld.get_locations(self.player)
             if location.address is not None
         ))
-        self.assertEqual(22, sum(
+        self.assertEqual(24, sum(
             LOCATION_METADATA.get(location.name, (None,))[0] == "food"
             for location in self.multiworld.get_locations(self.player)
             if location.address is not None
@@ -370,8 +371,8 @@ class TestLowerWallGoal(CoreKeeperTestBase):
             if location.address is not None
         ))
 
-    def test_food_stops_at_the_ten_prewall_varieties(self) -> None:
-        self.assertEqual(10, sum(
+    def test_food_stops_at_the_eleven_prewall_varieties(self) -> None:
+        self.assertEqual(12, sum(
             LOCATION_METADATA.get(location.name, (None,))[0] == "food"
             for location in self.multiworld.get_locations(self.player)
             if location.address is not None
@@ -507,11 +508,11 @@ class TestBlocksanityEnabled(CoreKeeperTestBase):
 class TestLowerWallBlocksanity(CoreKeeperTestBase):
     options = {"goal": "lower_wall", "blocksanity": True}
 
-    def test_only_seven_early_blocks_are_present(self) -> None:
+    def test_eight_early_blocks_are_present(self) -> None:
         names = {location.name for location in self.multiworld.get_locations(self.player)}
         self.assertEqual({
             "Collect Dirt Block", "Collect Turf Block", "Collect Sand Block", "Collect Meadow Block",
-            "Collect Clay Block", "Collect Larva Hive Block", "Collect Stone Block",
+            "Collect Clay Block", "Collect Larva Hive Block", "Collect Stone Block", "Collect Moss Block",
         }, {name for name in names if name.endswith(" Block")})
 
 
@@ -564,7 +565,7 @@ class TestFigurinesanityEnabled(CoreKeeperTestBase):
 
     def test_core_commander_scope_has_fifty_five_figurines(self) -> None:
         names = {location.name for location in self.multiworld.get_locations(self.player)}
-        self.assertEqual(55, sum(
+        self.assertEqual(57, sum(
             name.endswith(" Figurine") or name == "Collect S.A.H.A.B.A.R. Trophy"
             for name in names
         ))
@@ -1003,7 +1004,7 @@ class TestIndividualLegendaryCaches(CoreKeeperTestBase):
         names = [item.name for item in self.multiworld.itempool if item.player == self.player]
         expected = {
             "Soul Seeker Cache", "Titan Breath Cache", "Phantom Spark Cache",
-            "Rune Song Cache", "Credence of Ruin Cache", "Stormbringer Cache",
+            "Rune Song Cache", "Credence of Ruin Cache", "Stormbringer Cache", "Veil Crux Cache",
         }
         for name in expected:
             self.assertEqual(1, names.count(name), name)
@@ -1210,13 +1211,13 @@ class TestToolRewardPool(CoreKeeperTestBase):
         "automation_cache_weight": 0,
     }
 
-    def test_all_41_validated_tools_enter_the_filler_candidates(self) -> None:
+    def test_all_43_validated_tools_enter_the_filler_candidates(self) -> None:
         names = [item.name for item in self.multiworld.itempool if item.player == self.player]
         tool_names = {
             name for name, item_id in ITEM_NAME_TO_ID.items()
             if 8410000 <= item_id < 8411000
         }
-        self.assertEqual(41, len(tool_names))
+        self.assertEqual(43, len(tool_names))
         self.assertTrue(tool_names.issubset(names))
 
 
@@ -1393,3 +1394,77 @@ class TestCoreRewardsDisabled(CoreKeeperTestBase):
 
     def test_core_rewards_can_be_disabled(self) -> None:
         self.assertIs(self.world.fill_slot_data()["core_rewards"], False)
+
+
+ALL_CHECKS_1_3 = {group: True for group, _, _ in LOCATION_METADATA.values()}
+
+
+class TestUpdateAllContent(CoreKeeperTestBase):
+    options = ALL_CHECKS_1_3 | ALL_LICENSES | {"goal": "defeat_all_bosses"}
+
+    def test_new_content_is_present(self):
+        names = {location.name for location in self.multiworld.get_locations(self.player)}
+        self.assertTrue({"Slay Wingling", "Slay Searpent", "Collect Moss Block",
+                         "Hatch Hoppet", "Hatch Cattiva", "Hatch Azeos Jr.",
+                         "Collect Pandoric Scepter", "Collect Saddle",
+                         "Collect Racing Saddle", "Collect Moorshroom"} <= names)
+
+    def test_pandoric_scepter_requires_rift_statue_and_three_furnaces(self):
+        state = CollectionState(self.multiworld)
+        state.collect(self.multiworld.get_location("Defeated Core Commander", self.player).item, True)
+        for _ in range(3):
+            state.collect(self.world.create_item("Progressive Furnace License"), True)
+        rule = self.world.get_location("Collect Pandoric Scepter").access_rule
+        self.assertFalse(rule(state))
+        state.collect(self.world.create_item("Rift Statue License"), True)
+        self.assertTrue(rule(state))
+        state.remove(self.world.create_item("Progressive Furnace License"))
+        self.assertFalse(rule(state))
+
+
+class TestUpdateNoLicenses(TestUpdateAllContent):
+    options = ALL_CHECKS_1_3 | NO_LICENSES | {"goal": "defeat_all_bosses"}
+
+    def test_pandoric_scepter_requires_rift_statue_and_three_furnaces(self):
+        state = CollectionState(self.multiworld)
+        state.collect(self.multiworld.get_location("Defeated Core Commander", self.player).item, True)
+        self.assertTrue(self.world.get_location("Collect Pandoric Scepter").access_rule(state))
+
+
+class TestUpdateShortGoal(CoreKeeperTestBase):
+    options = ALL_CHECKS_1_3 | ALL_LICENSES | {"goal": "defeat_core_commander"}
+
+    def test_late_content_is_excluded(self):
+        names = {location.name for location in self.multiworld.get_locations(self.player)}
+        self.assertTrue({"Collect Purple Glowbug", "Collect Pandoric Scepter",
+                         "Collect Jailor's Ring", "Collect Bombshell Necklace"}.isdisjoint(names))
+
+
+class TestUpdateEquipmentRewards(TestUpdateNoLicenses):
+    options = TestUpdateNoLicenses.options | {
+        "reward_tools": True, "reward_weapons": True, "reward_jewelry": True,
+        "reward_accessories": True, "reward_armor": True,
+        "core_rewards": True, "death_link": "death_link_keep_inventory",
+    }
+
+
+class TestOrexBeforeWall(CoreKeeperTestBase):
+    options = {"goal": "lower_wall", "cattle_mutilation": True, "food": True}
+
+    def test_orex_and_truffle_need_no_wall_event(self):
+        state = CollectionState(self.multiworld)
+        for name in ("Slay Orex", "Collect Orex Truffle"):
+            self.assertTrue(self.world.get_location(name).can_reach(state), name)
+
+    def test_veil_crux_is_one_reward_even_on_lower_wall_goal(self):
+        names = [item.name for item in self.multiworld.itempool if item.player == self.player]
+        self.assertEqual(1, names.count("Veil Crux Cache"))
+        self.assertNotIn("Collect Veil Crux", self.world.location_name_to_id)
+
+
+class TestVeilCruxCacheDisabled(CoreKeeperTestBase):
+    options = {"veil_crux_cache": False}
+
+    def test_cache_can_be_disabled_without_adding_a_legendary_check(self):
+        self.assertNotIn("Veil Crux Cache", [item.name for item in self.multiworld.itempool])
+        self.assertNotIn("Collect Veil Crux", self.world.location_name_to_id)

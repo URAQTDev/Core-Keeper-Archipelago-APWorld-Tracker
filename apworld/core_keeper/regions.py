@@ -380,6 +380,20 @@ def create_regions(world) -> None:
             ))
         if int(world.options.goal) <= 1:
             enabled_locations.extend(("Collect Relucite Key", "Unlock Locked Relucite Chest"))
+    # These groups now grow with the catalog rather than a second name list.
+    catalog_groups = {"enemies", "blocksanity"}
+    enabled_locations = [name for name in enabled_locations
+                         if LOCATION_METADATA[name][0] not in catalog_groups]
+    scopes = {3: {"lower_wall"},
+              2: {"lower_wall", "defeat_core_commander"},
+              1: {"lower_wall", "defeat_core_commander", "defeat_sahabar"},
+              0: {"lower_wall", "defeat_core_commander", "defeat_sahabar", "defeat_all_bosses"}}[int(world.options.goal)]
+    enabled_locations.extend(name for name, (group, scope, _) in LOCATION_METADATA.items()
+                             if group in catalog_groups and scope in scopes
+                             and getattr(world.options, group))
+    enabled_locations.extend(name for name, (group, scope, _) in LOCATION_METADATA.items()
+                             if LOCATION_NAME_TO_ID[name] >= 8407300 and name not in enabled_locations
+                             and scope in scopes and getattr(world.options, group))
     dirt.add_locations({name: LOCATION_NAME_TO_ID[name] for name in enabled_locations}, CoreKeeperLocation)
     restricted_groups = set()
     if world.options.prevent_priority_in_optional_checks:

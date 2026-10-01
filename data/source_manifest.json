@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "source_timestamp": "2026-06-08T12:37:51.0000000Z",
+  "source_timestamp": "2026-09-30T15:25:03.0000000Z",
   "core_keeper": {
     "steam_app_id": 1621690,
-    "steam_build_id": 23543556,
-    "last_updated_unix": 1780922271,
+    "steam_build_id": 25625027,
+    "last_updated_unix": 1790781903,
     "object_id_catalog": {
       "path": "CoreKeeper_Data/StreamingAssets/Conf/ID/ObjectID.json",
-      "sha256": "bcbde003d05804db7b320fcd63aefc3f350abc9bb1570aea82009eb34aa098fe"
+      "sha256": "5eb8939a0855cf2ee6b073808563718f1a4b566cf3e44feee89317f7cb045a53"
     },
     "configuration_manifest": [
       {
@@ -387,8 +387,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/ID/ConditionID.json",
-        "length": 11920,
-        "sha256": "455f20cfef2e603fd1f1f1be2ceaa4197d447d12ea2c824256e1c8e0b60b699f"
+        "length": 12609,
+        "sha256": "0ea63feaf2666647bb5db00e0561027bde90bb571a12cde328470f59f96647c5"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/ID/FactionID.json",
@@ -397,18 +397,18 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/ID/LootTableID.json",
-        "length": 4229,
-        "sha256": "af208add07dfee0c08fb992dac7327528196245e504d0678ae7d636880cf76bb"
+        "length": 4315,
+        "sha256": "528bddb4f007d398341f24084f9068181ad95f64239bae982ce4c6d1be9f3496"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/ID/ObjectID.json",
-        "length": 57220,
-        "sha256": "bcbde003d05804db7b320fcd63aefc3f350abc9bb1570aea82009eb34aa098fe"
+        "length": 60124,
+        "sha256": "5eb8939a0855cf2ee6b073808563718f1a4b566cf3e44feee89317f7cb045a53"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/ID/PugTilemap.Tileset.json",
-        "length": 1496,
-        "sha256": "a7cc4ab22c7941a74a62b7983fa1b1a9eacb253a96695958fe8888271ba2b001"
+        "length": 1508,
+        "sha256": "3535f79a11323f580390d57ea587e41f6d9dfb8494912574a08b0a3fef2875e3"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/ID/PugTilemap.TileType.json",
@@ -447,18 +447,18 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/AlienChest.json",
-        "length": 5702,
-        "sha256": "c27002847eacf69b2bbd3261455c46131f0f90287b22fca9258c2ac1b832c7a5"
+        "length": 6235,
+        "sha256": "09198fb32a5fbb549af07add4b1fb50d4a278ba981f14926bd6b5699b8951a2b"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/AlienEventTerminal.json",
-        "length": 4108,
-        "sha256": "b8db177c0b7a5a97f1206dbff2bb940d572e23bdae71be2dc32f680c69c3c1e6"
+        "length": 4371,
+        "sha256": "5510b426f1b60d3f5d1e983b1e0646038bd3f8b6abc0acf40e47a615e7bcf1cd"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/AlienTechDestructible.json",
-        "length": 2507,
-        "sha256": "dea6836c4b7ee6ec72044e8366d4d5e9276161b9dcabeb8ebc7685041972e213"
+        "length": 3055,
+        "sha256": "ce18a6628d01691bb90fe42c039d4925d9d606e64411dcb55d0a38b74903a35d"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/AmoebaGiantWorm.json",
@@ -472,8 +472,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/AncientDestructible.json",
-        "length": 8067,
-        "sha256": "bfbbaf5f7b7eb68a069a579e3286d38a1a73b4bb2f79ab846ab4e60acd6a5a33"
+        "length": 8613,
+        "sha256": "c4458e41235510d25e0813bffa7c117115bd1bb57c7da5851eff7a62587267b1"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/AncientGolem.json",
@@ -493,22 +493,22 @@
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/Biglarva.json",
         "length": 4917,
-        "sha256": "1cf2012660cc50e2033dca24d96c7c0090e057cbfff5c57ca24380fe44274d95"
+        "sha256": "5d8524b5d0437eeea5ed3a2ed51327dd2ab3d13b15ec9804c1b945269ae7165a"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/BirdBoss.json",
-        "length": 4899,
-        "sha256": "7ffb794f17d0bdf5e297447a062b164f71fd7d044853ccdba4a43a0af9f3872e"
+        "length": 5426,
+        "sha256": "2f515c09a2c45e720ba75e3c1f458842f6db5077895450414fe41d5893b4d17d"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/BombScarab.json",
-        "length": 2756,
-        "sha256": "7d420a3aa7366ff9f95a607579aa03cb1b64e9b162f49939aff43b4b098fe4a8"
+        "length": 3554,
+        "sha256": "79d94fbe8678f8af33d8e3dc89ae50772d5e3e3038c8072f87b1a23cb0428ec5"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/Bosslarva.json",
-        "length": 5692,
-        "sha256": "c4d547c10cce3568774d7ef3943a9f8d2362e700637e287455ef0eef306ef678"
+        "length": 5689,
+        "sha256": "771f724cdaf6638ceacc68f6a02d53162bfc738bca77ab10b78f96c5fb1e526c"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/BrokenRobotDestructibleBig.json",
@@ -562,18 +562,18 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CavelingShaman.json",
-        "length": 5961,
-        "sha256": "5c9fb1a21eacf5e4fbb821ec31e82ce3f338beea130fc51d4cc686352cdec343"
+        "length": 6226,
+        "sha256": "6a6e5ef4368870b424614616ee5617b91cdb307c71d704f8a474b7366698ecec"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CavelingSkirmisher.json",
-        "length": 4383,
-        "sha256": "d52583301568cdf5f79e6793be74f3c31e4e959de4244cba15286a7944c97895"
+        "length": 4916,
+        "sha256": "5bec84e2e3acdd60b85f45c8ba752d7b0b66c527090a4e1693ae30c264c3cd19"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CavelingSpearman.json",
-        "length": 4383,
-        "sha256": "993ea766ccb3d87cabf5bdfe271efe98a053eb0df4e22524b93519eda700b11a"
+        "length": 4650,
+        "sha256": "0d0820b960436e1683e86064cc24133a5233e5520fff2e97aa995ef8cb085cdb"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/ChristmasLuxuryPresent.json",
@@ -587,8 +587,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CicadaDungeonChest.json",
-        "length": 3060,
-        "sha256": "18dbab89bf1c0728b7f8682d6d0623cc524bca0dc1b868e1fd4aab9531217ecb"
+        "length": 3327,
+        "sha256": "874318408e9de12a494eb1b59d1b0087f8f9a18b03510046b4be03f301755d8a"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CicadaNymph.json",
@@ -597,18 +597,18 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CityDestructible.json",
-        "length": 5444,
-        "sha256": "036c7264ea65b96c8a3eeed0a200994141ff489088d173c07cc828441887399c"
+        "length": 6245,
+        "sha256": "8de32ff7996de9b1f1e7dbcc9c405266209496e309cf7484db73987eaa9b9a26"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CityDungeonChest.json",
-        "length": 9722,
-        "sha256": "477cbcdbf3adf59ca53fe81934e9f790ceec7aad67bde7a56f6d8fff5b1fe4ce"
+        "length": 11058,
+        "sha256": "3aab32e7069e9346a5765994570a4da903cbc8bb5f2bd471ce9cbe7327d9bd5b"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/ClayPot.json",
-        "length": 6233,
-        "sha256": "094f16dad21d98ddb8f8e21120b24dae7364e70f1eed53e274339cd9711f0678"
+        "length": 7302,
+        "sha256": "ab9eef44592d6e99ceb9e43bf19768ba3a7e56fd079034c09795e5e1894adf07"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/ClayWall.json",
@@ -622,8 +622,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CopperChest.json",
-        "length": 10748,
-        "sha256": "2f335b956fd95058c2f0128ec0fa02f5c4262bd4a9331829148fb631a8b80d13"
+        "length": 12067,
+        "sha256": "8200553c1ceae5e0963a18c0bd0f8c45a79815fcff1df6b0ee05608cce951dce"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CoralWoodRoot.json",
@@ -633,7 +633,7 @@
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CoreCommander.json",
         "length": 3400,
-        "sha256": "8681ee301f7116c40a7c10e5e58ad262d0e8996045c1909678ddea672e233021"
+        "sha256": "073416c2228a7ed9739e5ed4433f744322dcede95957245d856befa8bbe15d0a"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CrabEnemy.json",
@@ -647,8 +647,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CrystalDestructible.json",
-        "length": 2789,
-        "sha256": "dd131dafca01b14db3b821992d0a995981e19bcde422145b39cfdc223871c7ac"
+        "length": 4383,
+        "sha256": "80839159f4c3c97c17abcefd3f30d4b0da4a3b4c1f073cb1f8d707b9791d3194"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/CrystalFishes.json",
@@ -672,8 +672,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/DesertDungeonChest.json",
-        "length": 9406,
-        "sha256": "80405d2d8149f6b4f052ab8455beafeb97acae642faf106d926810bf3bee2f8b"
+        "length": 10202,
+        "sha256": "ca220d2676b418d1380ce42652757474f3b3029b45522d8fa5bdc231e1e067a2"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/DesertFishes.json",
@@ -717,8 +717,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/DiggingSpotSea.json",
-        "length": 3592,
-        "sha256": "3ce05964bc31570717c21328e6b6584c25407f7fac801f896e7c1053a0a6ebf5"
+        "length": 3593,
+        "sha256": "8fb5c8d7f768aaaf7cc50460d9a0ed6e39ed08dbe828008194e592bda9876b06"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/DirtFishes.json",
@@ -742,8 +742,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/ExcavationDestructible.json",
-        "length": 3581,
-        "sha256": "cebb7f1d9bb586fa6169268cb97ce605a6ed43ac17b08242fa919f8f4119daa8"
+        "length": 4112,
+        "sha256": "619fcceb172d57f7a708dc2adf51cc0a0ea258401426e58ae55d55b17f70f07b"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/FallExcavationRockDestructible.json",
@@ -757,8 +757,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/GalaxiteChest.json",
-        "length": 7581,
-        "sha256": "24e5a6060ecfeeab4d96385d04f581706e4a165c215421987b85becb0e2c7dd8"
+        "length": 8079,
+        "sha256": "2866384ea29de2a18efadc2e4471db0e4ceff3699ab6cf9c974f278ef2e75ad7"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/GiantCicadaBoss.json",
@@ -772,8 +772,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/GoldenBombScarab.json",
-        "length": 1979,
-        "sha256": "4d54ab9d4d5eec3e3da282e49628aaf77b10c49632cd8156be78e6fe759d4be4"
+        "length": 3042,
+        "sha256": "baa2c900e79e7ba8dbb6359364be81a2a6959a4f3b68923faf3e136032dd1fc0"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/Grass.json",
@@ -782,13 +782,13 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/GreenDesertDestructible.json",
-        "length": 4588,
-        "sha256": "c9356cf8c3e049ad88a9ded396a6d6ed9a1218cf28418163af115cd9b5360838"
+        "length": 5384,
+        "sha256": "104a7cee09bdf4142c6b69ba2934665207fb358b3284dbeeec16c0693ef52391"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/GreenLargeDesertDestructible.json",
-        "length": 5561,
-        "sha256": "30efdbfef924290afcc0fabac50e0b3a4bb8f0c5c6d8450c01921dd5c4affffa"
+        "length": 6606,
+        "sha256": "d5e915849107bf1c0b371a4063bacd8b7291986d337c23f657653c863b7cc80b"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/HalloweenGoodieBag.json",
@@ -797,33 +797,33 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/HiveBoss.json",
-        "length": 6224,
-        "sha256": "6a2d2be2782d939b0af2c4fdc93248a754ce9c594a8a311a24306f461fe30f91"
+        "length": 6487,
+        "sha256": "669ad953c1bbee2c3d7151ed487aa301ee17a453c16cc2395a442970c79c1567"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/HiveDungeon.json",
-        "length": 8332,
-        "sha256": "3ce6537497da54e78099eb43e782b1c4cd8ea1ae1a7b0ecf259060bb475be892"
+        "length": 9657,
+        "sha256": "f3c6f6114c36ead9665b60fa60fe0efc29ac01a79803bf10b4b5d370373a4116"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/HydraBossDesert.json",
         "length": 5106,
-        "sha256": "41300648c045952737e96dcf1ce377335e94aa39e64244f8ab80fb04bd2f60bc"
+        "sha256": "ddffd51d0a372ed9f98b0fe289cfca7682590465f05fee245a6728979f1b6962"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/HydraBossNature.json",
         "length": 4861,
-        "sha256": "2cddfeb5edbfe641195674a5a43cb1e61a8544257098b88a11b268f0b99e5cd6"
+        "sha256": "a14b82eb891db1a00dd4733ad37f77c798f0348f0ffc65f3e8920d1c11db1ea2"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/HydraBossSea.json",
-        "length": 4861,
-        "sha256": "14b70b929bc64e2ba0789fe521b900db3a6292035aca4dc021386b9231aa0d2e"
+        "length": 5110,
+        "sha256": "b052b1024820806370ed2874d51ae6d3cddc917c56f57055a66e364682a097ad"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/HydraBossVoid.json",
         "length": 1992,
-        "sha256": "c247b3e6033e9cc49f7cce88586cbb95b72bc4fb881e97a8af0eab2ed2fdb73d"
+        "sha256": "18fe4faed584249e62de477296f99fdcd0beb5d55ff6d792040436a4f0bfab32"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/InfectedCaveling.json",
@@ -832,63 +832,63 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/IronChest.json",
-        "length": 9857,
-        "sha256": "b8744cb36f309e7c97498e9d9aabed4862d1c653ab3111e99a5973393a8c8e73"
+        "length": 10105,
+        "sha256": "645c895ba31b568979f722736258e23489d31d6527bbd0118941594ad1aaa858"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/JellyfishDestructible.json",
-        "length": 3335,
-        "sha256": "eefc3db9ae2c1a0e60f78c584e02eba89b39dda922fb131ee44d3eead19e49f9"
+        "length": 4406,
+        "sha256": "1b97990e7dba3ad32fc508feb17b17d7e6affcf6b2fda047012a9566501ae6f8"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeAlienTechDestructible.json",
-        "length": 5171,
-        "sha256": "6d7de5c953fc8a85b53c6c7b73f8489df256c6d75698c7344bfd150a439e359a"
+        "length": 5703,
+        "sha256": "bf398792b181dd82f98215a7070e405ebb59926c0f3e56ef0f381acae3ab5c75"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeAncientDestructible.json",
-        "length": 10728,
-        "sha256": "3f1ee807d104bc374227fedaa8504aad04abf89c64508f678b1e0f3956706009"
+        "length": 11258,
+        "sha256": "2f2475457b654be19b5fdc43017e5bc187f0e9ca857a4d24760ab8be65f2b90f"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeCityDestructible.json",
-        "length": 8372,
-        "sha256": "642590ad3f3b3aba8c596d4894783e9bacdf08848f404e207974c3e1e40d37c0"
+        "length": 9704,
+        "sha256": "13356f9bad6e7c75302f6888e3953a1bea480adcf03a2d4c958e10e719af805b"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeCrystalDestructible.json",
-        "length": 4908,
-        "sha256": "7e5eff06618c900bcee7ffe65067cb550d8881cf5ae708eb84c9a85d8dbf19d6"
+        "length": 6766,
+        "sha256": "15ebe85bf9fa19264057c21f535036acc2e34394e594928fa7d3af3ef121232a"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeDesertDestructible.json",
-        "length": 4986,
-        "sha256": "c30669f526c66ebd5e092cf15bcbb3345015faad65110bf1233799326b207d88"
+        "length": 5236,
+        "sha256": "0aa60797b0e522245e64b00858b235d39ae4821baeed470936e2fdfeff0efecc"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeDesertTempleDestructible.json",
-        "length": 6243,
-        "sha256": "b1a98be3be04a694deba22ea6d96804fd3248facc5f4394b642fdddfad898a3d"
+        "length": 6509,
+        "sha256": "8db72a9bd09ea37a7100b5feb98299b9ae4b648a7c7c0208d67a8c5a962df018"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeExcavationDestructible.json",
-        "length": 4901,
-        "sha256": "38ae58d54d08029caf24e21271ee3d6435352b2fbbd8cbaedf2632bb5216b390"
+        "length": 5433,
+        "sha256": "d5b5e4347bf7c8d6e4249ad43bca97c297e29b6b334a590090dc1a754e4752d4"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeJellyfishDestructible.json",
-        "length": 4928,
-        "sha256": "065dafb47b3d8b0f8c0d95f0c712361f047265536719fa2bffac591b00cf1a6f"
+        "length": 6263,
+        "sha256": "5b71384977e90a392f5aab0afe88eac189154c36b79b9540b2c7849e3d78155f"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeLavaWoodenDestructible.json",
-        "length": 5977,
-        "sha256": "1fe20171b016e1d28c96c45b0ef9fcc64ef03bf75d40faf6bad6ed01895f1537"
+        "length": 7041,
+        "sha256": "d014f6c30a6d0e011416842ee29eb716c7949cc6501a1af2cc42c506313d760b"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeMoldDestructable.json",
-        "length": 6200,
-        "sha256": "6bbc1c26db5ba7fc9e52df47291885dfae44800bc6afec06151b8120480d0b34"
+        "length": 7272,
+        "sha256": "33705a8893c50bad46226b0d049e66ec7d0883987507ded29e21a2309109373b"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeNatureDestructable.json",
@@ -907,13 +907,13 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeWoodenDestructible.json",
-        "length": 10465,
-        "sha256": "7cea17069cdd8cfa1dee43a4e5790fdb0988ce5199a25df5b6d616206cbd79af"
+        "length": 12060,
+        "sha256": "71ca7b14ddd080bc4369155145cf0577c0234628b49df406b36c22e7cf9e0f76"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LargeWoodenNatureDestructable.json",
-        "length": 8036,
-        "sha256": "5c5d5da2881e3d1684de359ba11100bc57f22444f6e9b13445b80a6772c8bb82"
+        "length": 9098,
+        "sha256": "311b6246964fa1f35099afce643a578c6e90e7d52a8e91d60fd6fcf22f5a353f"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/Larva.json",
@@ -927,13 +927,13 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LarvaFishingLoot.json",
-        "length": 4113,
-        "sha256": "d18c059ce00d7be16ce4bf87d0839886ef0ba661037a5e9d94771c86e2e949f7"
+        "length": 4379,
+        "sha256": "78543420237459747fd74e220d4045c542ac5d27c9971d621326a6bd7aaf7c66"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LarvaHiveDestructible.json",
-        "length": 3824,
-        "sha256": "c7b10cde05c593a3039973694df00d530a34ece6b49d29ced1f44f06634d71aa"
+        "length": 4089,
+        "sha256": "77b728bc071df727d62ed8e4a99181414ea4129c5ecb32f2629d05830f8e86dd"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LavaButterfly.json",
@@ -942,8 +942,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LavaDungeonChest.json",
-        "length": 8612,
-        "sha256": "cf7889ab4d995e59eb03b89061a3f9788b7e5ce4efc0f2ea7d636ca5e523af01"
+        "length": 9676,
+        "sha256": "aa9fd965412fc4022d74514f41e8e8dc38566350bfa432a63dfaf1e407b67d49"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LavaFishes.json",
@@ -962,13 +962,13 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LavaSlimeBoss.json",
-        "length": 4342,
-        "sha256": "4c206114104df2cc219d1d4c25b107149f0125df3a0807c3e9694ceb7cb6d9a1"
+        "length": 4615,
+        "sha256": "fe088bef38ae0fcb54c6d4be032dc4b8cd3d5e682073749b5a62376223556794"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/LavaWoodenDestructible.json",
-        "length": 5168,
-        "sha256": "4e6fef4e7bb94d9d81d2865b919087159d1b97496a8cf057f0a6654a48b880e4"
+        "length": 5967,
+        "sha256": "b5b9335bdad96172b197934fc59cf579eecb22d640c85f99592107e7320078bf"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/Mimite.json",
@@ -977,13 +977,13 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/MoldDestructable.json",
-        "length": 4622,
-        "sha256": "9a2421443c30764ef8c5c78194538df43a1c0b57c1b08011e81eec7d2379be43"
+        "length": 4903,
+        "sha256": "9ae9e386ab9a2bc1908dd239834a4eb1fb4fba56ec3f208de6282277824617bf"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/MoldDungeonChest.json",
-        "length": 6212,
-        "sha256": "fb935b3b04dae4b14ed0799189fc22caa818e9467e0e6d5474d24be36bc1741f"
+        "length": 6741,
+        "sha256": "4095b32aab22f50bc7b4340b7b24cb6c398009f57ec52c830bbcec0725c66b55"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/MoldFishes.json",
@@ -1001,14 +1001,24 @@
         "sha256": "f288854a172ffb1ab26a78b050d2542f43f186872c18540ebf3d0d144a1aa92d"
       },
       {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/MossDestructible.json",
+        "length": 5178,
+        "sha256": "cc7f7bbc430bddb6fe547c17974e5c9a47c63c76d4a285e16d2f201ca348ac19"
+      },
+      {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/MossDestructibleBig.json",
+        "length": 5178,
+        "sha256": "b6887990281c22033b239e11e680691dffd67ce0bf172eb6fb7faf597cd2661a"
+      },
+      {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/MushroomEnemy.json",
         "length": 3585,
         "sha256": "58d2425135a6b05484e857e3053efdebdbdec1f302d6e9ec74c997905afca8c2"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/NatureCicada.json",
-        "length": 2517,
-        "sha256": "d4c7fe0b5bc2bf3ef84d29517011ab5c164060953ed3e3f4021a9561280eae18"
+        "length": 2781,
+        "sha256": "5c5270ed1b6e8f903a3400a3869614eb0a058fcc6f00417eb9d0f7024f225787"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/NatureDestructible.json",
@@ -1037,23 +1047,23 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/OasisChest.json",
-        "length": 5969,
-        "sha256": "f714f11ce15b75d708d4775c1c8a4b3a1d65dbfe4e4b4221cc91148436790781"
+        "length": 6234,
+        "sha256": "950fce48a6b9a5565f6c0387dedb87ee98b314b142f0efef0f624d8a1ac1a3b5"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/OasisDestructible.json",
-        "length": 1467,
-        "sha256": "82eb35b59de989a80286ea05ed827147681e04c9d75570d6fe5003120dfe57e2"
+        "length": 1716,
+        "sha256": "bab4fd5be5f24c96aed8262a85ba1eb65fe35bdc99faa5d611022e46e3944434"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/OctarineChest.json",
-        "length": 10547,
-        "sha256": "3f03f005afa19353049d2a49061c0b062d61628858b3d637f9de7a4208661262"
+        "length": 11543,
+        "sha256": "e0f6c3746546b302b2784f8898445feeed88d22d18d4c84cf28e8ed1b221b5c0"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/OctopusBoss.json",
-        "length": 4109,
-        "sha256": "388b293b6ebe5dfa9c89498bdf666425984a2aea66005b1d33a9968bf8c01c8a"
+        "length": 4374,
+        "sha256": "ace6afa8090fd408f307fca17a919308c3e038bf2849da33ef0ef7a164db94af"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/OrbitalTurret.json",
@@ -1103,7 +1113,7 @@
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/PoisonSlimeBoss.json",
         "length": 4889,
-        "sha256": "6391dd481f04b986cb0166b03119e036660e8a4b17fce04a81de2c20232fc85f"
+        "sha256": "fe1a8b34a3748e2008ad2cf30bb38de6bf04ea3db8b9b6c766bb50c8b8812d8c"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/RedEnvelope.json",
@@ -1117,13 +1127,13 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/ReluciteChest.json",
-        "length": 5688,
-        "sha256": "acfeaf59de5b1fa8e750607fb1eb7bbe5cbbc5dfc93a2494b487e4b4e77ee27e"
+        "length": 6217,
+        "sha256": "f4e1546374e2dd3e893b4a549f8ac681f3b55679608ce7893eba9808df7a587e"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/RobotBoss.json",
         "length": 2520,
-        "sha256": "39ed04233d20126ffa67218a7a9cda8930205be1d56276ee36844803356e9bc2"
+        "sha256": "d98ab64c5ccaebd610c69c4e5607eefa2d876cc201fb3bc6d04c1158a74edbee"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/RobotMiner.json",
@@ -1142,18 +1152,18 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/ScarabBoss.json",
-        "length": 4380,
-        "sha256": "aa14691e2c7c972ac8f9c41f447e56845643c34f2940782f2008df31b0ad47da"
+        "length": 4646,
+        "sha256": "126382a91e61e0a777d8b2192ba2ecec96d02440bf5b3bff62b231c5d6f0a063"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/ScarletChest.json",
         "length": 8603,
-        "sha256": "cf60deb99a851521f7161bd8a58d2b44197ba7e21751c06dbc0aec1cfd7f09ac"
+        "sha256": "8024f03e161790b46c75c08719ebdc95340d7d5e922a8f7745cb9168e60bd725"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/SeaBiomeChest.json",
-        "length": 11831,
-        "sha256": "aefcb86728c1d8d6847123908f5d5776eb6f8012a784ec2960a1e3a82de56a6b"
+        "length": 12098,
+        "sha256": "555b52013550ea4aaead7f154d061222c70437a2cfe04f806e7eb05f98b25edd"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/SeaFishes.json",
@@ -1162,13 +1172,18 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/SeaFishingLoot.json",
-        "length": 4909,
-        "sha256": "eb493a89f366382ee6fde84ca9ed0680df05d94d523dbd03aaeaa8cdd0ae50d6"
+        "length": 5437,
+        "sha256": "2a0aeb103e4bf08f4dfa2d6ed233d80eb56b8eb12ba98fd3ae653c8b905dbb04"
+      },
+      {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/Serpent.json",
+        "length": 1737,
+        "sha256": "c44d886cc30d7b33cf6c075ea76a1a441083688372e77bb10553167b9d79d7af"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/ShamanBoss.json",
-        "length": 7293,
-        "sha256": "e8f61a2cd623cadf49571a9741b3fb0a9136093f23e045831547f4562556e5f0"
+        "length": 7822,
+        "sha256": "41adcdc6b3ad85f05f848a5db9f4dc0a40603e6931d1cbd70a19b0bfb22cb45b"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/ShroomanBrute.json",
@@ -1192,8 +1207,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/SlipperySlimeBoss.json",
-        "length": 5418,
-        "sha256": "7fc3b0fa3959474a47ca716d486330d007089ba3586092090a133b04de0ff1cc"
+        "length": 5417,
+        "sha256": "b5534987fa8dd4d43fb95af7cb9ce90e0c5814d1c51acb1027dc9eb24d29dd2f"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/SnarePlant.json",
@@ -1202,8 +1217,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/SolariteChest.json",
-        "length": 7280,
-        "sha256": "0bdf8db088a085dcee1df1657bbbc531db855331166fa5e82f3bf1208fbab9f9"
+        "length": 8610,
+        "sha256": "562ae656ba6a6fee0ef54bba93a1828f0f3327e3fbb1be1f99766bbebea75cf8"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/StarGrub.json",
@@ -1217,8 +1232,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/StoneFishingLoot.json",
-        "length": 4380,
-        "sha256": "e3ba0deca674b848c8c5c25e7a65ec53a57dd5d77e1d0e3b96472765375e39e1"
+        "length": 5444,
+        "sha256": "db05b1470b9df428d000acd0e80f7724b720851d819fbe30fb699cdfd42c99ce"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/StoneWall.json",
@@ -1247,18 +1262,18 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/VoidCavelingBrute.json",
-        "length": 1450,
-        "sha256": "51dd08e36c69f2a69a19cef2804aca107fd03eff00fbb05bb2d91c693fa3e796"
+        "length": 1451,
+        "sha256": "546b5cde6bb9bf411b2813ba42f4a692f42039acd18fbdf3ad9479a3ad0984c8"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/VoidCavelingMiner.json",
-        "length": 1450,
-        "sha256": "754f006e4658797f78ffa8c0c3902c68a10b084a3c660f83faa0bf07b0422aab"
+        "length": 1449,
+        "sha256": "26d76a8acbc13c23bea949ae2440918d7539aa057f3ab38a478b6d700afa0e87"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/VoidCavelingShaman.json",
         "length": 1450,
-        "sha256": "9b8317c86530c9c49e72c040bce9b11da6a6a2a74ae51ebc58e7272951dc86ec"
+        "sha256": "f3e2ce1839bfaa69a48c060dd045f24b27d2bdaed187c96ae11874e81b09a761"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/VoidLarva.json",
@@ -1267,8 +1282,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/VoidLarvaCocoon.json",
-        "length": 941,
-        "sha256": "953614cdd7a419d81ee81944338712b2d276d78ed43f2c75628f0f334326b167"
+        "length": 940,
+        "sha256": "2fb7a30ff1651c6c414b3a2a1be4053f50fcbbe2efbba85a3096f3fc2ab5fdf2"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/WallBoss.json",
@@ -1276,14 +1291,19 @@
         "sha256": "daef434fdb1a0106f803bd897450ed12a76eed4d5053faa94ff3015608e43f0f"
       },
       {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/Wingling.json",
+        "length": 3330,
+        "sha256": "b48b4cd33c50bc3019d1c518803ec0f5933c246339fdad65d5363ce3b450dd5f"
+      },
+      {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/WoodenDestructible.json",
-        "length": 9671,
-        "sha256": "4332089605dd070b9bee2f22d576965c7ffde2d27f2d123ec091f08d2c65d809"
+        "length": 11000,
+        "sha256": "c731ae31edb23607e313f12094c942c1d62b007e65110a80219b6f0bb9875d3e"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/WoodenNatureDestructable.json",
-        "length": 4588,
-        "sha256": "7028e3ee25f8c3db6103cb297b98ad244a11335016cb6dc7c79833860c6bb1a7"
+        "length": 5399,
+        "sha256": "658fbf7be7aa2508683c48336fd805877841249b208a28c07ae4b192fdef0a39"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/WoodRoomPedestal.json",
@@ -1297,13 +1317,13 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/WorldChest.json",
-        "length": 13372,
-        "sha256": "1ffd06ce1f42846cdf06a1d8db1bcebd44c53ae20b5937a93bd6c32b0d42ff3a"
+        "length": 14966,
+        "sha256": "8e5e2ec5a43112307a2a502f490cf9221e11451f036b37ec446e19aa947837fd"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Loot/WorldChestNature.json",
-        "length": 10462,
-        "sha256": "f34cf126c9f74ed5316650492c34b3de0efa41fc77dd4899d151a7dcf919eaf0"
+        "length": 11525,
+        "sha256": "23fc0dccd6125795e39fc152394565298d046aa7fdf46b07cde799e59e493e80"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/README.txt",
@@ -1319,6 +1339,11 @@
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Desert/Camel.json",
         "length": 1669,
         "sha256": "3f1a90ea092300cfd72421778e57ef803b30e93b29533a35fda2df9f17096b85"
+      },
+      {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Desert/CamelBaby.json",
+        "length": 1673,
+        "sha256": "f1e3aeb68ced4d3df7bd3b174f20d00d447b8a028fa6385cdd800668d6d8680b"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Desert/CavelingAssassin.json",
@@ -1381,6 +1406,11 @@
         "sha256": "eab727378056d3965362625106f29e5948b4bdc1c89d0be3d5a0ba9494f942ca"
       },
       {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Desert/DodoBaby.json",
+        "length": 1672,
+        "sha256": "a855684f803f25c1f3fb978d7363ae10fbf7dc2156465c4262f9170278f60a6d"
+      },
+      {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Desert/GalaxiteOreBoulder.json",
         "length": 1145,
         "sha256": "108211aa2dd78f39dd1d9adae702372b98626ade8a66f67dd4765e87078a5e1c"
@@ -1424,6 +1454,11 @@
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Desert/RolyPoly.json",
         "length": 1671,
         "sha256": "2355d09386847285220d4f28cffa040cb4c7ad55252bf7dd96e2ec4ff0cdadff"
+      },
+      {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Desert/RolyPolyBaby.json",
+        "length": 1676,
+        "sha256": "43c96d24671d63cd2c7619444212c75fcaa0dcbcc6af77024866c8d4183a5d8f"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Desert/RoofHole.json",
@@ -1809,6 +1844,11 @@
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Nature/Dodo.json",
         "length": 1641,
         "sha256": "e80c9ba80bf9c9829b6c3b25fe9af8f8b1b72a648d7f19b5d1f3a5d2482857f0"
+      },
+      {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Nature/DodoBaby.json",
+        "length": 1647,
+        "sha256": "976cf6b8c45d515877b4eb0970331e95cda28cf09342fdfbd30d1f03e75f0fcb"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Nature/GlowingTulipPlant.json",
@@ -2206,6 +2246,11 @@
         "sha256": "e5dc7fb35c42591e35fdea6aef3590c529b51521630e05035ac9aa84f76f6db5"
       },
       {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Sea/SerpentWormSegment.json",
+        "length": 1068,
+        "sha256": "80a5db706b8ab45af7c51b8186522d7bef16564411981bbc7fbfdf3bbb3daa54"
+      },
+      {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Sea/SlipperySlimeBlob.json",
         "length": 1042,
         "sha256": "643fe1cd060d63ea588d89bd9691bdcab7ebd7040c6f2de1a55eb37b844f8567"
@@ -2217,8 +2262,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Sea/SmallTentacle2.json",
-        "length": 1232,
-        "sha256": "48304b7672aaee63fe1e3bb87734ecc57c05fda4a72a77bf9a1322ba06df3ce6"
+        "length": 1233,
+        "sha256": "f5b1ba46d48a005520a4fa49382397128cef92ac48785908a7e347f7544fb8ea"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Sea/TallLandKelp.json",
@@ -2229,6 +2274,11 @@
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Sea/Turtle.json",
         "length": 1666,
         "sha256": "7464bbcbff5b481c2f9cc79efed24ba6249556f8e4c3513c7681a94e7dcc6456"
+      },
+      {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Sea/TurtleBaby.json",
+        "length": 1670,
+        "sha256": "957ec5d747fbd9214e769c3e2b42b03e1c2b93a5b242d269de673fc39bbba69d"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Sea/WallGrass.json",
@@ -2341,6 +2391,16 @@
         "sha256": "807464ee803891f35fb97fa7f3a1693f388a2666b39d7fca7a9809ad157d76e0"
       },
       {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Slime/Wingling.json",
+        "length": 1058,
+        "sha256": "56cfcc553c27d14de85a0365e54fcfb25c324427f57256f5b420738536c161ae"
+      },
+      {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Slime/WinglingMoss.json",
+        "length": 1221,
+        "sha256": "67d3b8fc917bf4039011b40db34cc951b0ed64c9d137db4458011359ea2691e4"
+      },
+      {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Slime/WoodenDestructible.json",
         "length": 1229,
         "sha256": "8ea96c8aeb108b6c67404d9bf877d12283760f909d3bf4a80d8f9ad03584d434"
@@ -2414,6 +2474,11 @@
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Stone/RolyPoly.json",
         "length": 1644,
         "sha256": "14ab91a69f4e165eb07dd67065eba5b0d7eac0fcf8a2a44b031c66175bb63761"
+      },
+      {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Stone/RolyPolyBaby.json",
+        "length": 1650,
+        "sha256": "27c717fd27cc80237e9e5d360492544f46b2eb6d7926abf74c99f01173f8bfa4"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Initial/Stone/SmallStones.json",
@@ -2576,6 +2641,11 @@
         "sha256": "85c02f4ea2f7d1b17e26ff8049f80c04f4a1750ed80a419f38b3c753e2ee96ef"
       },
       {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Respawn/MossMushroom.json",
+        "length": 1138,
+        "sha256": "90792b91817868c522a22f838e934cbb3b464784291f0dee0ed2ad497f0151f6"
+      },
+      {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Respawn/Mushroom.json",
         "length": 1134,
         "sha256": "fd234f9fa5582efe05b8c0985192fdf6f7abd3725e67eb58b6b7f8bbed33a230"
@@ -2642,8 +2712,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Respawn/SmallTentacle2.json",
-        "length": 1309,
-        "sha256": "e3ea3bc46f222cfa544386bff16365c91e8bfe15d81b6fb091a301c32c96ebb4"
+        "length": 1308,
+        "sha256": "f9ac6297518bb7e0b230df50263443373cdac8c29277863d864a8f88102c0f80"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Respawn/VoidCaveling.json",
@@ -2701,6 +2771,11 @@
         "sha256": "e37524a1c1fc4f6f61ddcc179e6a20b046422738fef432d8254f7eb234fea21f"
       },
       {
+        "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Respawn/Wingling.json",
+        "length": 1133,
+        "sha256": "8ac49cbfc073badedcd0f6deeb83f0666ea5826876b07f4f01f04614b30a7f77"
+      },
+      {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Spawn/Respawn/YellowFirefly.json",
         "length": 1139,
         "sha256": "4a163120efa608e869566c0aa467846dc09d4b6f1a8797fd11e953827831345e"
@@ -2722,8 +2797,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Talents/Explosives.json",
-        "length": 1225,
-        "sha256": "f36f3794c5008484f3a263410b6ba29087a13ba2145759c6e8bcf3a0cdc64b14"
+        "length": 1233,
+        "sha256": "19d9c7ccc5b43a64fb1779f990652b0f0df041ce45d8a7817587479488c77c3c"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Talents/Fishing.json",
@@ -2737,8 +2812,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Talents/Magic.json",
-        "length": 1162,
-        "sha256": "d78d46ab97a1e0e7e4dc1460753c78f8db602246e7ee04b323fbfcadd817032a"
+        "length": 1193,
+        "sha256": "d065997081779ed59b0531b638873d3bf947cb7066e8c0490d3408ebf48c4cdc"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Talents/Melee.json",
@@ -2762,8 +2837,8 @@
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Talents/Summoning.json",
-        "length": 1180,
-        "sha256": "2f0eefb19c2e4d933e0efeda46cb8222cdd10ce8bb6deb700495f2430b0933ed"
+        "length": 1199,
+        "sha256": "0a56540deda56f5c9c16dc50fa1242fe85213f701c23373b28eb2c31e25c9e4b"
       },
       {
         "path": "CoreKeeper_Data/StreamingAssets/Conf/Talents/Vitality.json",
@@ -2780,17 +2855,17 @@
       {
         "path": "CoreKeeper_Data/Managed/Assembly-CSharp.dll",
         "length": 11264,
-        "sha256": "5a74019048ccfd1cdcf6458bb43bcdd7191aa61e92d83d4a5a59f0bda40a279c"
+        "sha256": "d2e8e175b6d20f61c1bd4eaa8c4cec1143dc1cdaee8e52e9a3c37895100438e6"
       },
       {
         "path": "CoreKeeper_Data/Managed/Interaction.CoreKeeper.dll",
-        "length": 40448,
-        "sha256": "6a0dd66af06e001a8fbab1f8f54071a6561f7e6232e8f7ddffd103f753f2de56"
+        "length": 38912,
+        "sha256": "08f8c2dd27cd47c64e4fc3a04a1da2dd33a5cc1ac052188c334e847c2e4dc60b"
       },
       {
         "path": "CoreKeeper_Data/Managed/Interaction.CoreKeeper.Components.dll",
-        "length": 4608,
-        "sha256": "5aaf8ed6db8ee2687f0116a6b6c5a55a92d6d4821810e58c49700ba17b33dc78"
+        "length": 5120,
+        "sha256": "b206aaf731d7e9d6aa9bf387bcdfe4fb08cb5f4e757cdb6839897e881ae44957"
       },
       {
         "path": "CoreKeeper_Data/Managed/Newtonsoft.Json.dll",
@@ -2800,87 +2875,87 @@
       {
         "path": "CoreKeeper_Data/Managed/ObjectLookup.dll",
         "length": 29696,
-        "sha256": "9bc68e9ece2b6d50b8f50e3dc71767b35192939a3ff409fe007ff41cab9e35fe"
+        "sha256": "76dbd214eb6abc1e0f1bc2b50081a3729cc9e8906cfcc814fcd112bf3dc78781"
       },
       {
         "path": "CoreKeeper_Data/Managed/ObjectLookup.Components.dll",
         "length": 10240,
-        "sha256": "753dfa31192b4cd05033ea1016806c6328bf3e77b0dbacbf6ac9fdbe4136d2ce"
+        "sha256": "f8b5c16350d1b9f57cc9742cd25e91b886df9d1c9ed4adeb18601109731535af"
       },
       {
         "path": "CoreKeeper_Data/Managed/Pug.Automation.dll",
         "length": 233984,
-        "sha256": "ba4b3435109e4ad63df134eaaecb0ac9f5c86b56a3870b070d1be9772c293bb0"
+        "sha256": "f8af2cafc2aa67bc72113880e9c0865be67e2c1b7218d12d49a39ea61b90c27c"
       },
       {
         "path": "CoreKeeper_Data/Managed/Pug.Base.dll",
-        "length": 493568,
-        "sha256": "2e588a4f7b0331cbdcb2e4dc9986bacde04c994693b53846098e38c5ebb9bd2b"
+        "length": 554496,
+        "sha256": "6344c6654c44c1a8253affab697519d4dc5a83054a5540a3fa17e3fde63c17bf"
       },
       {
         "path": "CoreKeeper_Data/Managed/Pug.ECS.Components.dll",
-        "length": 1307136,
-        "sha256": "3a2244c327109fcc7f675fcdd887012a12444c45aa42edae4cf7df5f703a72a8"
+        "length": 1362432,
+        "sha256": "797af7498e567d912582ce1a0219fbb787856f62100be1658dcca497eeff8e4b"
       },
       {
         "path": "CoreKeeper_Data/Managed/Pug.ECS.Conversion.dll",
-        "length": 230400,
-        "sha256": "a4d5fb26eb708e77d5a5cc1813f837ee9b3acc666ed6504f1738ced01ec3177f"
+        "length": 235520,
+        "sha256": "26f83695661132bc60eba810e4730d1e9b8d41eeba8c4bfebc8ae3b5318890bc"
       },
       {
         "path": "CoreKeeper_Data/Managed/Pug.Objects.dll",
-        "length": 508928,
-        "sha256": "dc407ad01403a747af41bb44c217f9fc4f4bc2f7b88512962de222859e080b9a"
+        "length": 525824,
+        "sha256": "e15d0cd8b7b1d57dc71106104843bdbeb46d931818620d9e59468b580484c3a2"
       },
       {
         "path": "CoreKeeper_Data/Managed/Pug.Other.dll",
-        "length": 6078464,
-        "sha256": "cc2c3f2b43f50343f7502db24255de9ce982a4ce5b128daa2ee7ce3f46857906"
+        "length": 6358016,
+        "sha256": "ad6c4f56ece662cfcf7498483f53546e1ba02b387b6ede284a8927016736a847"
       },
       {
         "path": "CoreKeeper_Data/Managed/PugMod.Integration.dll",
         "length": 6144,
-        "sha256": "3da01f8715586655d00069c578de76af3e9680187afcf42fa4e6e89ac7c1e39e"
+        "sha256": "57000e222aa377b68971fcc4914a9122f56379b10e85452292f3a9544f6766c2"
       },
       {
         "path": "CoreKeeper_Data/Managed/PugMod.Loader.dll",
-        "length": 59392,
-        "sha256": "3211f040610712a4ca85c385055af0ad69053b1bb2b5502047e677123fc4ea01"
+        "length": 64512,
+        "sha256": "0caa5bee07b1a6ed078a12b3c9cfae2a39dc964ad708c21ac5b1fa58dcb591cd"
       },
       {
         "path": "CoreKeeper_Data/Managed/PugMod.SDK.dll",
         "length": 5632,
-        "sha256": "841e4b2adab89f99d0a12ed51e54f48cae508ee5fb49d443a0dff1c74da801d4"
+        "sha256": "f429eed1bd8adc9e36cafb83ee827be29b594312a1f47328ea708002d1645894"
       },
       {
         "path": "CoreKeeper_Data/Managed/PugMod.SDK.Runtime.dll",
-        "length": 25600,
-        "sha256": "4abafa7306fb607cad21994a94562831b092856950fa15717ad9d57fd66fa71c"
+        "length": 26624,
+        "sha256": "bf90974c28c9a3dc5efec7f92536873308b4099d6df4a71572816385bab191d7"
       },
       {
         "path": "CoreKeeper_Data/Managed/Unity.Collections.dll",
         "length": 451072,
-        "sha256": "093b2a45cd4c3e022f775e5963b350713e3a6b0954b680b0c0c48131f2659779"
+        "sha256": "3cdcf45ee2deb2b457d61bba1c169a5ae1b94661e0561fc4b0af3a99b0e34ad1"
       },
       {
         "path": "CoreKeeper_Data/Managed/Unity.Entities.dll",
         "length": 1281024,
-        "sha256": "38fda1d3c2c21be263a022166ced3801b12af33828c85d16b2fed58c23a5e531"
+        "sha256": "c5fa1093689bcb93f77911cc8508ca2ff5b022d400e65338b7383048ff4c52df"
       },
       {
         "path": "CoreKeeper_Data/Managed/Unity.Mathematics.dll",
         "length": 752640,
-        "sha256": "62edb2c9538144eed97d8332819e2b44aab58f02658ede79cb4251030a880e86"
+        "sha256": "1c4ba2ee8e75b0ed891de7064d86461890fcba84f8e5a473b8a2bfba079b8569"
       },
       {
         "path": "CoreKeeper_Data/Managed/Unity.NetCode.dll",
         "length": 613376,
-        "sha256": "9d7e5d640aeeff97046f832fa8697a00b291c8f1ec7e70c29ef63df480b7402b"
+        "sha256": "544d2cc76ac5148c789fa669221e121d77932fce57fb8f0987d984445f456197"
       },
       {
         "path": "CoreKeeper_Data/Managed/Unity.Transforms.dll",
         "length": 33280,
-        "sha256": "bf01fd06c6389dd060bff8689e2c909cc7aa7a06f48b07ca3ecd0b671ea10377"
+        "sha256": "9a4922e9081dd4f65fb57cff65dd4aba0bb44e9a2ad85b47d11d809a8f423b30"
       },
       {
         "path": "CoreKeeper_Data/Managed/UnityEngine.CoreModule.dll",

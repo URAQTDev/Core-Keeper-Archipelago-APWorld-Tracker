@@ -23,7 +23,7 @@ class DeterministicExtractTests(unittest.TestCase):
                 str(GAME_ROOT),
                 "placeholder",
                 "--steam-build-id",
-                "23543556",
+                "25625027",
             ]
             for output in (first, second):
                 invocation = command.copy()
