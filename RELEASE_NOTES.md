@@ -11,8 +11,6 @@ Prerelease for Core Keeper 1.3.0.4 (Steam build 25625027).
 
 Generate a new AP room to include the new checks. Existing published item and location IDs are preserved. Back up saves before testing.
 
-For this prerelease, download the manual mod ZIP from the matching mod release and extract its CoreKeeperArchipelago folder into CoreKeeper_Data/StreamingAssets/Mods. Remove or disable any other copy of the mod first. The mod.io stable release has not been updated by this GitHub publication.
-
 Install core_keeper.apworld through Archipelago's Install APWorld option. The texture-free tracker works directly; the optional Windows tracker installer generates game artwork locally. Close Core Keeper before running it.
 
 Validation: mod and extractor compile; catalog, generation, client-state and tracker checks passed during candidate preparation. The packaged tracker installer was tested against a fresh game export, including all twelve skill sprites and cattle palettes. The APWorld passes Archipelago's manifest parser. Most gameplay tests have been confirmed by the maintainer; remaining gameplay coverage is why this release is marked prerelease.
